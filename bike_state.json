@@ -290,9 +290,11 @@
     "https://www.mikesbikes.com/products/liv-tempt-2-2027",
     "https://www.mikesbikes.com/products/liv-tempt-4-2027",
     "https://www.marinbikes.com/products/bobcat-trail-3-new",
-    "https://www.craigslist.org/view/d/ann-arbor-rei-drt-11-mountain-bike/vLbkdvXNyA971eRNzJw6RG"
+    "https://www.craigslist.org/view/d/ann-arbor-rei-drt-11-mountain-bike/vLbkdvXNyA971eRNzJw6RG",
+    "https://www.trailheadcycling.com/product/giant-talon-2-830062-1.htm",
+    "https://88cycling.com/products/marlin-4-s-27-5-purple-flip-black-fade"
   ],
-  "last_run": "2026-11-28T03:45:27.694424+00:00",
+  "last_run": "2026-11-28T19:32:52.470244+00:00",
   "deals_found": [
     {
       "title": "Talon 4 (2026)",
@@ -3128,14 +3130,32 @@
       "reason": "Co-op Cycles DRT 1.1 is a Tier 2 standout (hydraulic brakes, 1x10 Deore, $699 MSRP) at $350 (50% off), located in Ann Arbor (~40 miles from East Lansing), but size is not stated\u2014verify Small/Medium fits before committing.",
       "url": "https://www.craigslist.org/view/d/ann-arbor-rei-drt-11-mountain-bike/vLbkdvXNyA971eRNzJw6RG",
       "found_at": "2026-11-27T04:00:30.982431+00:00"
+    },
+    {
+      "title": "Giant",
+      "price": 637.5,
+      "source": "Trailhead Cycling",
+      "score": 7,
+      "reason": "Giant Talon 2 is a Tier 2 hardtail with 27.5\" wheels and hydraulic disc brakes; $637.50 is 15% off MSRP ($750) and within ideal budget\u2014verify Small size is in stock and that frame fits 5'5\" rider before purchase.",
+      "url": "https://www.trailheadcycling.com/product/giant-talon-2-830062-1.htm",
+      "found_at": "2026-11-28T19:32:52.470250+00:00"
+    },
+    {
+      "title": "Marlin 4 S 27.5 Purple Flip/Black Fade",
+      "price": 599.99,
+      "source": "88 Cycling",
+      "score": 8,
+      "reason": "Tier 2 Trek Marlin 4 in correct Small size and 27.5\" wheels at $599.99 (below ideal budget ceiling); verify drivetrain (Deore 1x expected on this model) and brake type (hydraulic disc standard on current Marlin 4) before purchase, but spec and price strongly suggest solid value for a beginner-intermediate rider.",
+      "url": "https://88cycling.com/products/marlin-4-s-27-5-purple-flip-black-fade",
+      "found_at": "2026-11-28T19:32:52.470254+00:00"
     }
   ],
   "source_checks": {
     "The Pro's Closet": {
-      "last_checked": "2026-11-28T03:43:13.483701+00:00",
+      "last_checked": "2026-11-28T19:30:25.050129+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 201,
+      "zero_streak": 202,
       "error": null
     },
     "Jenson USA": {
@@ -3144,42 +3164,42 @@
       "status": "ok"
     },
     "Worldwide Cyclery": {
-      "last_checked": "2026-11-28T03:43:21.196129+00:00",
+      "last_checked": "2026-11-28T19:30:37.409827+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 203,
+      "zero_streak": 204,
       "error": null
     },
     "Fanatik Bike": {
-      "last_checked": "2026-11-28T03:43:21.723723+00:00",
+      "last_checked": "2026-11-28T19:30:38.311260+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 214,
+      "zero_streak": 215,
       "error": null
     },
     "Cambria Bike": {
-      "last_checked": "2026-11-28T03:43:22.191066+00:00",
+      "last_checked": "2026-11-28T19:30:38.927046+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 190,
+      "zero_streak": 191,
       "error": null
     },
     "Bicycle Warehouse": {
-      "last_checked": "2026-11-28T03:43:15.353083+00:00",
+      "last_checked": "2026-11-28T19:30:27.425423+00:00",
       "count_evaluated": 110,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Mike's Bikes": {
-      "last_checked": "2026-11-28T03:43:22.992822+00:00",
-      "count_evaluated": 11,
+      "last_checked": "2026-11-28T19:30:40.093821+00:00",
+      "count_evaluated": 10,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "ERIK'S Bike Shop": {
-      "last_checked": "2026-11-28T03:43:23.521095+00:00",
+      "last_checked": "2026-11-28T19:30:40.897167+00:00",
       "count_evaluated": 9,
       "status": "ok",
       "zero_streak": 0,
@@ -3191,10 +3211,10 @@
       "status": "ok"
     },
     "Velomine": {
-      "last_checked": "2026-11-28T03:43:24.077213+00:00",
+      "last_checked": "2026-11-28T19:30:41.663703+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 190,
+      "zero_streak": 191,
       "error": null
     },
     "Bicycle Blue Book": {
@@ -3213,56 +3233,56 @@
       "status": "ok"
     },
     "Incycle": {
-      "last_checked": "2026-11-28T03:43:16.636686+00:00",
+      "last_checked": "2026-11-28T19:30:29.747415+00:00",
       "count_evaluated": 39,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Colorado Cyclist": {
-      "last_checked": "2026-11-28T03:43:17.333860+00:00",
+      "last_checked": "2026-11-28T19:30:30.802248+00:00",
       "count_evaluated": 26,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "BikesOnline": {
-      "last_checked": "2026-11-28T03:43:18.145354+00:00",
+      "last_checked": "2026-11-28T19:30:32.095951+00:00",
       "count_evaluated": 10,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Kona (Direct)": {
-      "last_checked": "2026-11-28T03:43:19.023885+00:00",
+      "last_checked": "2026-11-28T19:30:33.661404+00:00",
       "count_evaluated": 13,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Fuji (Direct)": {
-      "last_checked": "2026-11-28T03:43:19.043799+00:00",
+      "last_checked": "2026-11-28T19:30:33.838971+00:00",
       "count_evaluated": 0,
       "status": "error",
       "zero_streak": 0,
       "error": "no working Shopify collection found"
     },
     "GT Bicycles (Direct)": {
-      "last_checked": "2026-11-28T03:43:20.108782+00:00",
+      "last_checked": "2026-11-28T19:30:35.760811+00:00",
       "count_evaluated": 2,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Diamondback (Direct)": {
-      "last_checked": "2026-11-28T03:43:20.821049+00:00",
+      "last_checked": "2026-11-28T19:30:36.797063+00:00",
       "count_evaluated": 17,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Ari Bikes": {
-      "last_checked": "2026-11-28T03:43:24.859730+00:00",
+      "last_checked": "2026-11-28T19:30:42.677896+00:00",
       "count_evaluated": 1,
       "status": "ok",
       "zero_streak": 0,
@@ -3284,7 +3304,7 @@
       "status": "ok"
     },
     "Marin": {
-      "last_checked": "2026-11-28T03:43:33.072536+00:00",
+      "last_checked": "2026-11-28T19:30:48.654295+00:00",
       "count_evaluated": 11,
       "status": "ok",
       "zero_streak": 0,
@@ -3303,10 +3323,10 @@
       "status": "error"
     },
     "Pinkbike Deals": {
-      "last_checked": "2026-11-28T03:44:29.620322+00:00",
+      "last_checked": "2026-11-28T19:31:51.161743+00:00",
       "count_evaluated": 0,
       "status": "ok",
-      "zero_streak": 2,
+      "zero_streak": 3,
       "error": null
     },
     "Pinkbike Buy/Sell": {
@@ -3322,14 +3342,14 @@
       "error": null
     },
     "Trailhead Cycling": {
-      "last_checked": "2026-11-28T03:44:40.061025+00:00",
-      "count_evaluated": 30,
+      "last_checked": "2026-11-28T19:32:02.055685+00:00",
+      "count_evaluated": 29,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "88 Cycling": {
-      "last_checked": "2026-11-28T03:44:59.040848+00:00",
+      "last_checked": "2026-11-28T19:32:23.431106+00:00",
       "count_evaluated": 31,
       "status": "ok",
       "zero_streak": 0,
@@ -3343,7 +3363,7 @@
       "error": null
     },
     "Batch Bicycles": {
-      "last_checked": "2026-11-28T03:43:33.897115+00:00",
+      "last_checked": "2026-11-28T19:30:50.022979+00:00",
       "count_evaluated": 12,
       "status": "ok",
       "zero_streak": 0,
@@ -3362,14 +3382,14 @@
       "error": null
     },
     "Giant Clearance": {
-      "last_checked": "2026-11-28T03:44:05.278691+00:00",
+      "last_checked": "2026-11-28T19:31:26.642344+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 190,
+      "zero_streak": 191,
       "error": null
     },
     "Specialized Sale": {
-      "last_checked": "2026-11-28T03:44:23.696756+00:00",
+      "last_checked": "2026-11-28T19:31:45.153129+00:00",
       "count_evaluated": 2,
       "status": "ok",
       "zero_streak": 0,
@@ -3386,8 +3406,8 @@
       "status": "ok"
     },
     "Bike Mart": {
-      "last_checked": "2026-11-28T03:43:32.027500+00:00",
-      "count_evaluated": 148,
+      "last_checked": "2026-11-28T19:30:46.673128+00:00",
+      "count_evaluated": 152,
       "status": "ok",
       "zero_streak": 0,
       "error": null
@@ -3403,7 +3423,7 @@
       "status": "ok"
     },
     "Slickdeals": {
-      "last_checked": "2026-11-28T03:45:27.694349+00:00",
+      "last_checked": "2026-11-28T19:32:52.470145+00:00",
       "count_evaluated": 26,
       "status": "ok",
       "zero_streak": 0,
@@ -3452,31 +3472,31 @@
       "error": null
     },
     "Craigslist (hardtail)": {
-      "last_checked": "2026-11-28T03:45:06.029751+00:00",
-      "count_evaluated": 25,
+      "last_checked": "2026-11-28T19:32:33.127016+00:00",
+      "count_evaluated": 24,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Craigslist (27.5)": {
-      "last_checked": "2026-11-28T03:45:12.975219+00:00",
-      "count_evaluated": 22,
+      "last_checked": "2026-11-28T19:32:40.130037+00:00",
+      "count_evaluated": 23,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Trek Mountain": {
-      "last_checked": "2026-11-28T03:44:00.773670+00:00",
+      "last_checked": "2026-11-28T19:31:21.281109+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 42,
+      "zero_streak": 43,
       "error": null
     },
     "Pinkbike Buy/Sell (hardtail 27.5)": {
-      "last_checked": "2026-11-28T03:44:35.690720+00:00",
+      "last_checked": "2026-11-28T19:31:57.243466+00:00",
       "count_evaluated": 0,
       "status": "ok",
-      "zero_streak": 1,
+      "zero_streak": 2,
       "error": null
     },
     "Pinkbike Buy/Sell (marlin)": {
@@ -3508,28 +3528,28 @@
       "error": null
     },
     "Craigslist (models)": {
-      "last_checked": "2026-11-28T03:45:19.946029+00:00",
-      "count_evaluated": 23,
+      "last_checked": "2026-11-28T19:32:47.154187+00:00",
+      "count_evaluated": 24,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "D&D Bicycles & Hockey": {
-      "last_checked": "2026-11-28T03:43:43.208145+00:00",
+      "last_checked": "2026-11-28T19:31:01.426191+00:00",
       "count_evaluated": 13,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Village Bike Shop": {
-      "last_checked": "2026-11-28T03:43:52.704645+00:00",
+      "last_checked": "2026-11-28T19:31:13.166233+00:00",
       "count_evaluated": 4,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "eBay API": {
-      "last_checked": "2026-11-28T03:43:55.803381+00:00",
+      "last_checked": "2026-11-28T19:31:16.385818+00:00",
       "count_evaluated": 369,
       "status": "ok",
       "zero_streak": 0,
@@ -6793,6 +6813,33 @@
       "reject": true,
       "size_confirmed": false,
       "cached_at": "2026-11-28T03:45:19.948915+00:00",
+      "eval_version": 2
+    },
+    "https://www.trailheadcycling.com/product/giant-talon-2-830062-1.htm": {
+      "score": 7,
+      "verdict": "good_deal",
+      "reason": "Giant Talon 2 is a Tier 2 hardtail with 27.5\" wheels and hydraulic disc brakes; $637.50 is 15% off MSRP ($750) and within ideal budget\u2014verify Small size is in stock and that frame fits 5'5\" rider before purchase.",
+      "reject": false,
+      "size_confirmed": false,
+      "cached_at": "2026-11-28T19:32:02.069504+00:00",
+      "eval_version": 2
+    },
+    "https://88cycling.com/products/marlin-4-s-27-5-purple-flip-black-fade": {
+      "score": 8,
+      "verdict": "good_deal",
+      "reason": "Tier 2 Trek Marlin 4 in correct Small size and 27.5\" wheels at $599.99 (below ideal budget ceiling); verify drivetrain (Deore 1x expected on this model) and brake type (hydraulic disc standard on current Marlin 4) before purchase, but spec and price strongly suggest solid value for a beginner-intermediate rider.",
+      "reject": false,
+      "size_confirmed": true,
+      "cached_at": "2026-11-28T19:32:23.436547+00:00",
+      "eval_version": 2
+    },
+    "https://www.craigslist.org/view/d/howell-bobcat-grapple-cylinder-new/wNkbQFvijGd4Frjoo52JEz": {
+      "score": 0,
+      "verdict": "reject",
+      "reason": "This is not a mountain bike \u2014 it is a Bobcat construction equipment grapple cylinder attachment, not a bicycle.",
+      "reject": true,
+      "size_confirmed": false,
+      "cached_at": "2026-11-28T19:32:47.156334+00:00",
       "eval_version": 2
     }
   }

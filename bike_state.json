@@ -294,7 +294,7 @@
     "https://www.trailheadcycling.com/product/giant-talon-2-830062-1.htm",
     "https://88cycling.com/products/marlin-4-s-27-5-purple-flip-black-fade"
   ],
-  "last_run": "2026-11-29T19:56:51.727590+00:00",
+  "last_run": "2026-11-30T03:10:25.385447+00:00",
   "deals_found": [
     {
       "title": "Talon 4 (2026)",
@@ -3152,10 +3152,10 @@
   ],
   "source_checks": {
     "The Pro's Closet": {
-      "last_checked": "2026-11-29T19:54:48.350546+00:00",
+      "last_checked": "2026-11-30T03:08:21.968414+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 204,
+      "zero_streak": 205,
       "error": null
     },
     "Jenson USA": {
@@ -3164,42 +3164,42 @@
       "status": "ok"
     },
     "Worldwide Cyclery": {
-      "last_checked": "2026-11-29T19:54:57.194089+00:00",
+      "last_checked": "2026-11-30T03:08:33.407717+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 206,
+      "zero_streak": 207,
       "error": null
     },
     "Fanatik Bike": {
-      "last_checked": "2026-11-29T19:54:57.832192+00:00",
+      "last_checked": "2026-11-30T03:08:34.164159+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 217,
+      "zero_streak": 218,
       "error": null
     },
     "Cambria Bike": {
-      "last_checked": "2026-11-29T19:54:58.331507+00:00",
+      "last_checked": "2026-11-30T03:08:34.785821+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 193,
+      "zero_streak": 194,
       "error": null
     },
     "Bicycle Warehouse": {
-      "last_checked": "2026-11-29T19:54:50.225091+00:00",
+      "last_checked": "2026-11-30T03:08:24.054479+00:00",
       "count_evaluated": 109,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Mike's Bikes": {
-      "last_checked": "2026-11-29T19:54:59.160472+00:00",
+      "last_checked": "2026-11-30T03:08:35.823859+00:00",
       "count_evaluated": 10,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "ERIK'S Bike Shop": {
-      "last_checked": "2026-11-29T19:54:59.742481+00:00",
+      "last_checked": "2026-11-30T03:08:36.637993+00:00",
       "count_evaluated": 9,
       "status": "ok",
       "zero_streak": 0,
@@ -3211,10 +3211,10 @@
       "status": "ok"
     },
     "Velomine": {
-      "last_checked": "2026-11-29T19:55:00.395196+00:00",
+      "last_checked": "2026-11-30T03:08:37.565028+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 193,
+      "zero_streak": 194,
       "error": null
     },
     "Bicycle Blue Book": {
@@ -3233,56 +3233,56 @@
       "status": "ok"
     },
     "Incycle": {
-      "last_checked": "2026-11-29T19:54:52.059387+00:00",
+      "last_checked": "2026-11-30T03:08:26.207108+00:00",
       "count_evaluated": 39,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Colorado Cyclist": {
-      "last_checked": "2026-11-29T19:54:52.810656+00:00",
-      "count_evaluated": 25,
+      "last_checked": "2026-11-30T03:08:27.325576+00:00",
+      "count_evaluated": 24,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "BikesOnline": {
-      "last_checked": "2026-11-29T19:54:53.686090+00:00",
+      "last_checked": "2026-11-30T03:08:28.579779+00:00",
       "count_evaluated": 10,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Kona (Direct)": {
-      "last_checked": "2026-11-29T19:54:54.770353+00:00",
+      "last_checked": "2026-11-30T03:08:30.099407+00:00",
       "count_evaluated": 13,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Fuji (Direct)": {
-      "last_checked": "2026-11-29T19:54:54.889093+00:00",
+      "last_checked": "2026-11-30T03:08:30.307276+00:00",
       "count_evaluated": 0,
       "status": "error",
       "zero_streak": 0,
       "error": "no working Shopify collection found"
     },
     "GT Bicycles (Direct)": {
-      "last_checked": "2026-11-29T19:54:56.081600+00:00",
+      "last_checked": "2026-11-30T03:08:31.825621+00:00",
       "count_evaluated": 2,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Diamondback (Direct)": {
-      "last_checked": "2026-11-29T19:54:56.795500+00:00",
+      "last_checked": "2026-11-30T03:08:32.799915+00:00",
       "count_evaluated": 17,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Ari Bikes": {
-      "last_checked": "2026-11-29T19:55:01.180725+00:00",
+      "last_checked": "2026-11-30T03:08:38.614662+00:00",
       "count_evaluated": 1,
       "status": "ok",
       "zero_streak": 0,
@@ -3304,7 +3304,7 @@
       "status": "ok"
     },
     "Marin": {
-      "last_checked": "2026-11-29T19:55:06.965907+00:00",
+      "last_checked": "2026-11-30T03:08:44.615058+00:00",
       "count_evaluated": 11,
       "status": "ok",
       "zero_streak": 0,
@@ -3323,10 +3323,10 @@
       "status": "error"
     },
     "Pinkbike Deals": {
-      "last_checked": "2026-11-29T19:56:01.267409+00:00",
-      "count_evaluated": 38,
+      "last_checked": "2026-11-30T03:09:34.558307+00:00",
+      "count_evaluated": 0,
       "status": "ok",
-      "zero_streak": 0,
+      "zero_streak": 1,
       "error": null
     },
     "Pinkbike Buy/Sell": {
@@ -3342,14 +3342,14 @@
       "error": null
     },
     "Trailhead Cycling": {
-      "last_checked": "2026-11-29T19:56:12.333511+00:00",
+      "last_checked": "2026-11-30T03:09:45.672230+00:00",
       "count_evaluated": 30,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "88 Cycling": {
-      "last_checked": "2026-11-29T19:56:24.942939+00:00",
+      "last_checked": "2026-11-30T03:09:55.416452+00:00",
       "count_evaluated": 31,
       "status": "ok",
       "zero_streak": 0,
@@ -3363,7 +3363,7 @@
       "error": null
     },
     "Batch Bicycles": {
-      "last_checked": "2026-11-29T19:55:07.917025+00:00",
+      "last_checked": "2026-11-30T03:08:46.020580+00:00",
       "count_evaluated": 12,
       "status": "ok",
       "zero_streak": 0,
@@ -3382,15 +3382,15 @@
       "error": null
     },
     "Giant Clearance": {
-      "last_checked": "2026-11-29T19:55:43.558960+00:00",
+      "last_checked": "2026-11-30T03:09:21.945102+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 193,
+      "zero_streak": 194,
       "error": null
     },
     "Specialized Sale": {
-      "last_checked": "2026-11-29T19:55:52.884594+00:00",
-      "count_evaluated": 3,
+      "last_checked": "2026-11-30T03:09:28.588444+00:00",
+      "count_evaluated": 4,
       "status": "ok",
       "zero_streak": 0,
       "error": null
@@ -3406,8 +3406,8 @@
       "status": "ok"
     },
     "Bike Mart": {
-      "last_checked": "2026-11-29T19:55:05.929489+00:00",
-      "count_evaluated": 151,
+      "last_checked": "2026-11-30T03:08:43.255590+00:00",
+      "count_evaluated": 148,
       "status": "ok",
       "zero_streak": 0,
       "error": null
@@ -3423,7 +3423,7 @@
       "status": "ok"
     },
     "Slickdeals": {
-      "last_checked": "2026-11-29T19:56:51.727475+00:00",
+      "last_checked": "2026-11-30T03:10:25.385345+00:00",
       "count_evaluated": 26,
       "status": "ok",
       "zero_streak": 0,
@@ -3472,31 +3472,31 @@
       "error": null
     },
     "Craigslist (hardtail)": {
-      "last_checked": "2026-11-29T19:56:32.154580+00:00",
+      "last_checked": "2026-11-30T03:10:03.613346+00:00",
       "count_evaluated": 24,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Craigslist (27.5)": {
-      "last_checked": "2026-11-29T19:56:39.103213+00:00",
-      "count_evaluated": 25,
+      "last_checked": "2026-11-30T03:10:10.598210+00:00",
+      "count_evaluated": 26,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Trek Mountain": {
-      "last_checked": "2026-11-29T19:55:38.822944+00:00",
+      "last_checked": "2026-11-30T03:09:16.797701+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 45,
+      "zero_streak": 46,
       "error": null
     },
     "Pinkbike Buy/Sell (hardtail 27.5)": {
-      "last_checked": "2026-11-29T19:56:07.359261+00:00",
+      "last_checked": "2026-11-30T03:09:40.653119+00:00",
       "count_evaluated": 0,
-      "status": "ok",
-      "zero_streak": 4,
+      "status": "stale",
+      "zero_streak": 5,
       "error": null
     },
     "Pinkbike Buy/Sell (marlin)": {
@@ -3528,29 +3528,29 @@
       "error": null
     },
     "Craigslist (models)": {
-      "last_checked": "2026-11-29T19:56:47.889048+00:00",
-      "count_evaluated": 21,
+      "last_checked": "2026-11-30T03:10:21.895581+00:00",
+      "count_evaluated": 22,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "D&D Bicycles & Hockey": {
-      "last_checked": "2026-11-29T19:55:17.932397+00:00",
+      "last_checked": "2026-11-30T03:08:56.164746+00:00",
       "count_evaluated": 13,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Village Bike Shop": {
-      "last_checked": "2026-11-29T19:55:29.824715+00:00",
+      "last_checked": "2026-11-30T03:09:08.574388+00:00",
       "count_evaluated": 4,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "eBay API": {
-      "last_checked": "2026-11-29T19:55:33.418874+00:00",
-      "count_evaluated": 368,
+      "last_checked": "2026-11-30T03:09:11.626670+00:00",
+      "count_evaluated": 369,
       "status": "ok",
       "zero_streak": 0,
       "error": null
@@ -6894,6 +6894,24 @@
       "reject": false,
       "size_confirmed": false,
       "cached_at": "2026-11-29T19:55:52.898348+00:00",
+      "eval_version": 2
+    },
+    "https://www.craigslist.org/search/city/east-lansing-mi?cat=sss&max_price=950&min_price=150&postal=48823&purveyor=owner&query=mountain%20bike%2027.5&radius=100&sort=date": {
+      "score": 0,
+      "verdict": "reject",
+      "reason": "Listing is a Craigslist search results page, not a single bike listing \u2014 cannot evaluate without a specific bike model, complete specs, and confirmation of location within 100 miles of East Lansing.",
+      "reject": true,
+      "size_confirmed": false,
+      "cached_at": "2026-11-30T03:10:10.602064+00:00",
+      "eval_version": 2
+    },
+    "https://www.craigslist.org/view/d/saline-gt-aggressor-275-mountain-bike/gDX1KUNHbniAZSNDZnriF1": {
+      "score": 5,
+      "verdict": "skip",
+      "reason": "GT Aggressor 27.5\" at $220 is suspiciously underpriced for a used hardtail (suggesting possible condition issues, theft, or misrepresentation); frame size, year, component spec, and condition are all unstated\u2014verify frame size (must be S/M), drivetrain (reject if 3x), brakes (must be disc), and overall condition before considering.",
+      "reject": false,
+      "size_confirmed": false,
+      "cached_at": "2026-11-30T03:10:10.602064+00:00",
       "eval_version": 2
     }
   }

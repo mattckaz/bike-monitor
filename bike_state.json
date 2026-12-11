@@ -296,7 +296,7 @@
     "https://www.eriksbikeshop.com/products/batch-mb2-hardtail-mountain-bike-pr5a30343",
     "https://www.ebay.com/itm/377718912593"
   ],
-  "last_run": "2026-12-10T02:24:12.275812+00:00",
+  "last_run": "2026-12-11T05:19:27.511433+00:00",
   "deals_found": [
     {
       "title": "Talon 4 (2026)",
@@ -3172,10 +3172,10 @@
   ],
   "source_checks": {
     "The Pro's Closet": {
-      "last_checked": "2026-12-10T02:21:04.113480+00:00",
+      "last_checked": "2026-12-11T05:14:44.701053+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 218,
+      "zero_streak": 219,
       "error": null
     },
     "Jenson USA": {
@@ -3184,42 +3184,42 @@
       "status": "ok"
     },
     "Worldwide Cyclery": {
-      "last_checked": "2026-12-10T02:22:13.932969+00:00",
+      "last_checked": "2026-12-11T05:15:39.992383+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 220,
+      "zero_streak": 221,
       "error": null
     },
     "Fanatik Bike": {
-      "last_checked": "2026-12-10T02:22:14.648612+00:00",
+      "last_checked": "2026-12-11T05:15:40.563955+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 231,
+      "zero_streak": 232,
       "error": null
     },
     "Cambria Bike": {
-      "last_checked": "2026-12-10T02:22:15.180185+00:00",
+      "last_checked": "2026-12-11T05:15:41.045767+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 207,
+      "zero_streak": 208,
       "error": null
     },
     "Bicycle Warehouse": {
-      "last_checked": "2026-12-10T02:22:05.353172+00:00",
-      "count_evaluated": 113,
+      "last_checked": "2026-12-11T05:14:53.200526+00:00",
+      "count_evaluated": 112,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Mike's Bikes": {
-      "last_checked": "2026-12-10T02:22:16.157682+00:00",
+      "last_checked": "2026-12-11T05:15:43.508586+00:00",
       "count_evaluated": 9,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "ERIK'S Bike Shop": {
-      "last_checked": "2026-12-10T02:22:16.890192+00:00",
+      "last_checked": "2026-12-11T05:15:53.218696+00:00",
       "count_evaluated": 10,
       "status": "ok",
       "zero_streak": 0,
@@ -3231,10 +3231,10 @@
       "status": "ok"
     },
     "Velomine": {
-      "last_checked": "2026-12-10T02:22:17.574615+00:00",
+      "last_checked": "2026-12-11T05:15:53.786065+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 207,
+      "zero_streak": 208,
       "error": null
     },
     "Bicycle Blue Book": {
@@ -3253,56 +3253,56 @@
       "status": "ok"
     },
     "Incycle": {
-      "last_checked": "2026-12-10T02:22:07.504531+00:00",
+      "last_checked": "2026-12-11T05:15:20.294203+00:00",
       "count_evaluated": 38,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Colorado Cyclist": {
-      "last_checked": "2026-12-10T02:22:08.419741+00:00",
+      "last_checked": "2026-12-11T05:15:28.074779+00:00",
       "count_evaluated": 22,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "BikesOnline": {
-      "last_checked": "2026-12-10T02:22:09.500226+00:00",
+      "last_checked": "2026-12-11T05:15:31.338098+00:00",
       "count_evaluated": 7,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Kona (Direct)": {
-      "last_checked": "2026-12-10T02:22:10.817712+00:00",
+      "last_checked": "2026-12-11T05:15:37.441223+00:00",
       "count_evaluated": 13,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Fuji (Direct)": {
-      "last_checked": "2026-12-10T02:22:10.954995+00:00",
+      "last_checked": "2026-12-11T05:15:37.549643+00:00",
       "count_evaluated": 0,
       "status": "error",
       "zero_streak": 0,
       "error": "no working Shopify collection found"
     },
     "GT Bicycles (Direct)": {
-      "last_checked": "2026-12-10T02:22:12.273806+00:00",
+      "last_checked": "2026-12-11T05:15:38.639207+00:00",
       "count_evaluated": 2,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Diamondback (Direct)": {
-      "last_checked": "2026-12-10T02:22:13.425504+00:00",
+      "last_checked": "2026-12-11T05:15:39.507614+00:00",
       "count_evaluated": 17,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Ari Bikes": {
-      "last_checked": "2026-12-10T02:22:18.679059+00:00",
+      "last_checked": "2026-12-11T05:15:54.568822+00:00",
       "count_evaluated": 1,
       "status": "ok",
       "zero_streak": 0,
@@ -3324,7 +3324,7 @@
       "status": "ok"
     },
     "Marin": {
-      "last_checked": "2026-12-10T02:22:25.210470+00:00",
+      "last_checked": "2026-12-11T05:16:09.606105+00:00",
       "count_evaluated": 10,
       "status": "ok",
       "zero_streak": 0,
@@ -3343,10 +3343,10 @@
       "status": "error"
     },
     "Pinkbike Deals": {
-      "last_checked": "2026-12-10T02:23:24.000343+00:00",
-      "count_evaluated": 0,
+      "last_checked": "2026-12-11T05:18:29.790884+00:00",
+      "count_evaluated": 38,
       "status": "ok",
-      "zero_streak": 1,
+      "zero_streak": 0,
       "error": null
     },
     "Pinkbike Buy/Sell": {
@@ -3362,14 +3362,14 @@
       "error": null
     },
     "Trailhead Cycling": {
-      "last_checked": "2026-12-10T02:23:35.244538+00:00",
+      "last_checked": "2026-12-11T05:18:51.681372+00:00",
       "count_evaluated": 30,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "88 Cycling": {
-      "last_checked": "2026-12-10T02:23:45.358345+00:00",
+      "last_checked": "2026-12-11T05:19:02.668281+00:00",
       "count_evaluated": 29,
       "status": "ok",
       "zero_streak": 0,
@@ -3383,7 +3383,7 @@
       "error": null
     },
     "Batch Bicycles": {
-      "last_checked": "2026-12-10T02:22:26.371267+00:00",
+      "last_checked": "2026-12-11T05:16:10.510473+00:00",
       "count_evaluated": 12,
       "status": "ok",
       "zero_streak": 0,
@@ -3402,14 +3402,14 @@
       "error": null
     },
     "Giant Clearance": {
-      "last_checked": "2026-12-10T02:23:11.325847+00:00",
+      "last_checked": "2026-12-11T05:18:16.725145+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 207,
+      "zero_streak": 208,
       "error": null
     },
     "Specialized Sale": {
-      "last_checked": "2026-12-10T02:23:17.999273+00:00",
+      "last_checked": "2026-12-11T05:18:23.556754+00:00",
       "count_evaluated": 4,
       "status": "ok",
       "zero_streak": 0,
@@ -3426,8 +3426,8 @@
       "status": "ok"
     },
     "Bike Mart": {
-      "last_checked": "2026-12-10T02:22:23.961545+00:00",
-      "count_evaluated": 148,
+      "last_checked": "2026-12-11T05:16:08.508488+00:00",
+      "count_evaluated": 147,
       "status": "ok",
       "zero_streak": 0,
       "error": null
@@ -3443,7 +3443,7 @@
       "status": "ok"
     },
     "Slickdeals": {
-      "last_checked": "2026-12-10T02:24:12.275711+00:00",
+      "last_checked": "2026-12-11T05:19:27.511314+00:00",
       "count_evaluated": 26,
       "status": "ok",
       "zero_streak": 0,
@@ -3492,31 +3492,31 @@
       "error": null
     },
     "Craigslist (hardtail)": {
-      "last_checked": "2026-12-10T02:23:52.713209+00:00",
+      "last_checked": "2026-12-11T05:19:09.783263+00:00",
       "count_evaluated": 61,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Craigslist (27.5)": {
-      "last_checked": "2026-12-10T02:24:01.399521+00:00",
+      "last_checked": "2026-12-11T05:19:16.740941+00:00",
       "count_evaluated": 26,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Trek Mountain": {
-      "last_checked": "2026-12-10T02:23:06.222525+00:00",
+      "last_checked": "2026-12-11T05:18:11.860501+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 59,
+      "zero_streak": 60,
       "error": null
     },
     "Pinkbike Buy/Sell (hardtail 27.5)": {
-      "last_checked": "2026-12-10T02:23:30.077145+00:00",
+      "last_checked": "2026-12-11T05:18:35.876436+00:00",
       "count_evaluated": 0,
       "status": "ok",
-      "zero_streak": 3,
+      "zero_streak": 4,
       "error": null
     },
     "Pinkbike Buy/Sell (marlin)": {
@@ -3548,29 +3548,29 @@
       "error": null
     },
     "Craigslist (models)": {
-      "last_checked": "2026-12-10T02:24:08.383910+00:00",
-      "count_evaluated": 61,
+      "last_checked": "2026-12-11T05:19:23.716144+00:00",
+      "count_evaluated": 23,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "D&D Bicycles & Hockey": {
-      "last_checked": "2026-12-10T02:22:41.961550+00:00",
+      "last_checked": "2026-12-11T05:16:28.002052+00:00",
       "count_evaluated": 13,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Village Bike Shop": {
-      "last_checked": "2026-12-10T02:22:55.093858+00:00",
+      "last_checked": "2026-12-11T05:16:40.629700+00:00",
       "count_evaluated": 4,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "eBay API": {
-      "last_checked": "2026-12-10T02:23:01.174687+00:00",
-      "count_evaluated": 376,
+      "last_checked": "2026-12-11T05:17:55.858218+00:00",
+      "count_evaluated": 385,
       "status": "ok",
       "zero_streak": 0,
       "error": null
@@ -3712,22 +3712,13 @@
       "cached_at": "2026-12-10T02:21:06.321387+00:00",
       "eval_version": 2
     },
-    "https://www.ebay.com/itm/128020559443": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Frame size 21 inches is too large for a 5'5\" beginner-intermediate rider (21\" typically fits riders 5'10\"+); Motobecane is an unknown/unreliable brand not on approved Tier 1-3 list.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
-      "eval_version": 2
-    },
     "https://www.ebay.com/itm/257663270656": {
       "score": 0,
       "verdict": "reject",
       "reason": "pickup-only item in Waunakee, Wisconsin (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/tempt-2": {
@@ -3745,7 +3736,7 @@
       "reason": "pickup-only item in Lakewood, Washington (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/198624438549": {
@@ -3754,7 +3745,7 @@
       "reason": "pickup-only item in Vancouver, Washington (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/rockhopper-sport-2026": {
@@ -3958,28 +3949,10 @@
     "https://www.incycle.com/products/roll-2-0-4263358": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Specialized Roll 2.0 is a fitness/commuter bike (700C wheels, upright geometry, comfort focus), not a mountain bike\u2014fails hard requirement for hardtail MTB and 27.5\" wheels despite mentioning 650b tires in marketing copy.",
+      "reason": "Specialized Roll 2.0 is a fitness/commuter bike (700C wheels, upright geometry, comfort focus), not a mountain bike\u2014fails hard requirement for 27.5\" hardtail MTB.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-11-26T03:56:48.530360+00:00",
-      "eval_version": 2
-    },
-    "https://www.bikemart.com/products/2027-tempt-4-hardtail-mountain-bike": {
-      "score": 2,
-      "verdict": "reject",
-      "reason": "Medium and Small sizes both come with 29\" wheels, which exceeds the 27.5\"/650b requirement; only XS (27.5\") is available but XS is too small for a 5'5\" rider at beginner-intermediate level.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T20:54:19.042204+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/920135738467": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Mongoose is a Walmart/big-box brand explicitly on the reject list; 21-speed drivetrain is outdated 3x setup; size not specified and aluminum frame does not overcome the brand and drivetrain failures.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:14:55.068495+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/820281414254": {
@@ -3988,7 +3961,7 @@
       "reason": "pickup-only item in Mableton, Georgia (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/198660933789": {
@@ -3997,7 +3970,7 @@
       "reason": "pickup-only item in Vancouver, Washington (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/257663271484": {
@@ -4006,7 +3979,7 @@
       "reason": "pickup-only item in Waunakee, Wisconsin (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/127632279627": {
@@ -4015,25 +3988,7 @@
       "reason": "pickup-only item in Braila (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/126702908397": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Aiken, South Carolina (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/840108680107": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Ithaca, New York (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/366795372111": {
@@ -4042,7 +3997,7 @@
       "reason": "pickup-only item in New Orleans, Louisiana (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/407345471299": {
@@ -4051,7 +4006,7 @@
       "reason": "pickup-only item in New Paltz, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/198777738962": {
@@ -4060,7 +4015,7 @@
       "reason": "pickup-only item in Ontario, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/227593341753": {
@@ -4069,7 +4024,7 @@
       "reason": "pickup-only item in Plainview, Texas (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/920094997554": {
@@ -4078,7 +4033,7 @@
       "reason": "pickup-only item in Miami, Florida (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/168828879055": {
@@ -4087,7 +4042,7 @@
       "reason": "pickup-only item in Hyde Park, Massachusetts (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/327423689008": {
@@ -4096,7 +4051,7 @@
       "reason": "pickup-only item in Thousand Oaks, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/820276968405": {
@@ -4105,7 +4060,7 @@
       "reason": "pickup-only item in Seagoville, Texas (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/860058547345": {
@@ -4114,25 +4069,7 @@
       "reason": "pickup-only item in Highland Mills, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/366738339841": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Hallandale, Florida (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/137823959091": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Fails multiple hard requirements: 26\" wheels (must be 27.5\"), cantilever rim brakes (must be disc), chromoly steel frame (must be aluminum/carbon), and 1-speed drivetrain (not suitable for trails); vintage 1991 urban commuter, not a modern mountain bike.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/227555804393": {
@@ -4141,7 +4078,7 @@
       "reason": "pickup-only item in South Yarmouth, Massachusetts (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/206599252647": {
@@ -4150,7 +4087,7 @@
       "reason": "pickup-only item in Denver, Colorado (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/147612779233": {
@@ -4159,7 +4096,7 @@
       "reason": "pickup-only item in Marble, North Carolina (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/158337819261": {
@@ -4168,7 +4105,7 @@
       "reason": "pickup-only item in Neptune, New Jersey (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/128094042117": {
@@ -4177,7 +4114,7 @@
       "reason": "pickup-only item in Jamaica, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/398401750087": {
@@ -4186,7 +4123,7 @@
       "reason": "pickup-only item in Louisville, Kentucky (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/168689418565": {
@@ -4195,7 +4132,7 @@
       "reason": "pickup-only item in Brooklyn, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/398394563807": {
@@ -4204,7 +4141,7 @@
       "reason": "pickup-only item in Clermont, Florida (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/267748511112": {
@@ -4213,7 +4150,7 @@
       "reason": "pickup-only item in Waunakee, Wisconsin (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/128156343332": {
@@ -4222,7 +4159,7 @@
       "reason": "pickup-only item in Lynn, Massachusetts (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/147641216351": {
@@ -4231,7 +4168,7 @@
       "reason": "pickup-only item in La Grange, Kentucky (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/227519044685": {
@@ -4240,7 +4177,7 @@
       "reason": "pickup-only item in Miami, Florida (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/257728063083": {
@@ -4249,7 +4186,7 @@
       "reason": "pickup-only item in New York, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/188887068385": {
@@ -4258,7 +4195,7 @@
       "reason": "pickup-only item in Vancouver, Washington (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/206535927311": {
@@ -4267,7 +4204,7 @@
       "reason": "pickup-only item in Gorham, Maine (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/820070574168": {
@@ -4276,7 +4213,7 @@
       "reason": "pickup-only item in Geneseo, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/278327396232": {
@@ -4285,7 +4222,7 @@
       "reason": "pickup-only item in Pompano Beach, Florida (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/287552942034": {
@@ -4294,7 +4231,7 @@
       "reason": "pickup-only item in Petaluma, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/318792820898": {
@@ -4303,7 +4240,7 @@
       "reason": "pickup-only item in Vacaville, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/407174695002": {
@@ -4312,7 +4249,7 @@
       "reason": "pickup-only item in Morgantown, West Virginia (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/398324228274": {
@@ -4321,7 +4258,7 @@
       "reason": "pickup-only item in Sykesville, Maryland (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/267763894687": {
@@ -4330,7 +4267,7 @@
       "reason": "pickup-only item in Peoria, Illinois (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/178403845965": {
@@ -4339,7 +4276,7 @@
       "reason": "pickup-only item in Mechanicsburg, Pennsylvania (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/307122954020": {
@@ -4348,7 +4285,7 @@
       "reason": "pickup-only item in Plano, Texas (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/168605789118": {
@@ -4357,34 +4294,7 @@
       "reason": "pickup-only item in Brockport, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/377404141480": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "29\" wheels fail the hard requirement of 27.5\"/650b only; this model is disqualified regardless of price or other specs.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/188744094639": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Fails multiple hard requirements: 26\" wheels (requires 27.5\"), steel frame (requires aluminum/carbon), 3\u00d721 drivetrain (requires 1x), cantilever brakes (requires disc brakes), and full suspension not explicitly ruled out for vintage\u2014this 1989 vintage bike does not meet modern hardtail standards for a beginner-intermediate teen rider.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/128010904362": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "29\" wheel size violates the hard requirement for 27.5\"/650b wheels; this Marlin 4 Gen 2 is a 29er model, not suitable for a 5'5\" beginner-intermediate rider on neighborhood/light trails.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/227587941183": {
@@ -4393,7 +4303,7 @@
       "reason": "pickup-only item in Manteca, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/318652851091": {
@@ -4402,7 +4312,7 @@
       "reason": "pickup-only item in Coppell, Texas (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/407099168067": {
@@ -4411,7 +4321,7 @@
       "reason": "pickup-only item in Akron, Ohio (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/237149425900": {
@@ -4420,7 +4330,7 @@
       "reason": "pickup-only item in Burke, Virginia (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/178320235048": {
@@ -4429,7 +4339,7 @@
       "reason": "pickup-only item in Charlotte, North Carolina (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/188641810691": {
@@ -4438,7 +4348,7 @@
       "reason": "pickup-only item in Chicago, Illinois (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/198495556213": {
@@ -4447,16 +4357,7 @@
       "reason": "pickup-only item in Denver, Colorado (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/318555367742": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Fails multiple hard requirements: 26-inch wheels (require 27.5\"), rim brakes (require disc), and 3x21-speed drivetrain (require 1x); Specialized HardRock is an older entry-level model that does not meet current specifications for this rider.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/318504684921": {
@@ -4465,7 +4366,7 @@
       "reason": "pickup-only item in Syracuse, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/407022710860": {
@@ -4474,7 +4375,7 @@
       "reason": "pickup-only item in Winchester, Virginia (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/327445316632": {
@@ -4483,16 +4384,7 @@
       "reason": "pickup-only item in Glendora, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/257559833401": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Frame size 18.5\" (M/L) is too large for a 5'5\" beginner-intermediate rider, and 29\" wheels contradict the hard requirement for 27.5\"/650b; additionally, shipping from Italy to Michigan at $3,117 is prohibitively expensive and outside buyer's stated logistics.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/358662059448": {
@@ -4501,7 +4393,7 @@
       "reason": "pickup-only item in Fort Lauderdale, Florida (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/278072222677": {
@@ -4510,7 +4402,7 @@
       "reason": "pickup-only item in Monterey Park, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/406988112656": {
@@ -4519,7 +4411,7 @@
       "reason": "pickup-only item in Martinsburg, West Virginia (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/227371731333": {
@@ -4528,7 +4420,7 @@
       "reason": "pickup-only item in Pomona, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/178184294903": {
@@ -4537,7 +4429,7 @@
       "reason": "pickup-only item in Attica, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/157919912668": {
@@ -4546,7 +4438,7 @@
       "reason": "pickup-only item in Rancho Santa Margarita, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/277996565598": {
@@ -4555,16 +4447,7 @@
       "reason": "pickup-only item in Cambridge, Maryland (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/318414885099": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Missing critical drivetrain and braking components (derailleur, disc brake, chain) make this a non-functional bike; at 27 cm frame size (~10.6 inches), it is significantly undersized for a 5'5\" rider and would be rejected regardless.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/306901041457": {
@@ -4573,7 +4456,7 @@
       "reason": "pickup-only item in Trinity, Texas (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/366354899256": {
@@ -4582,7 +4465,7 @@
       "reason": "pickup-only item in Rosemount, Minnesota (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/137229261958": {
@@ -4591,7 +4474,7 @@
       "reason": "pickup-only item in Bristol, Pennsylvania (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/277897210589": {
@@ -4600,7 +4483,7 @@
       "reason": "pickup-only item in Cave Creek, Arizona (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/318102841076": {
@@ -4609,7 +4492,7 @@
       "reason": "pickup-only item in Aurora, Colorado (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/336504820256": {
@@ -4618,7 +4501,7 @@
       "reason": "pickup-only item in Spring, Texas (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/227251696022": {
@@ -4627,16 +4510,7 @@
       "reason": "pickup-only item in Newark, Delaware (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/188134835706": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "29\" wheels fail the hard requirement for 27.5\"/650b; Specialized Rockhopper comes in both 27.5\" and 29\" variants by size, and 29\" is too large for a 5'5\" rider on a Small frame.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/317857603999": {
@@ -4645,7 +4519,7 @@
       "reason": "pickup-only item in Omagh (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/267568359078": {
@@ -4654,7 +4528,7 @@
       "reason": "pickup-only item in North Easton, Massachusetts (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/198072042999": {
@@ -4663,7 +4537,7 @@
       "reason": "pickup-only item in San Diego, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/389546978514": {
@@ -4672,7 +4546,7 @@
       "reason": "pickup-only item in Bronx, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/157620031335": {
@@ -4681,7 +4555,7 @@
       "reason": "pickup-only item in Clearwater, Florida (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/147055440160": {
@@ -4690,7 +4564,7 @@
       "reason": "pickup-only item in Seattle, Washington (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/376784852719": {
@@ -4699,7 +4573,7 @@
       "reason": "pickup-only item in Greer, South Carolina (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/205909342071": {
@@ -4708,16 +4582,7 @@
       "reason": "pickup-only item in Corona, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/366040790109": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "This is a novelty circus/clown mini bicycle (6-inch wheels, designed for stunts), not a mountain bike; it fails multiple hard requirements: wheel size is 6\" (not 27.5\"/650b), hub brakes (not disc), and is unsuitable for the rider's intended use (neighborhood/bike paths/light trails).",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/376746396313": {
@@ -4726,7 +4591,7 @@
       "reason": "pickup-only item in Palmdale, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/147384027126": {
@@ -4735,25 +4600,7 @@
       "reason": "pickup-only item in Mechanicsville, Virginia (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/286949525983": {
-      "score": 1,
-      "verdict": "reject",
-      "reason": "Listing claims $673.80 price but then states shipping cost of $3117 (total $3790), which is prohibitively expensive and suggests this is a scam or mislabeled international listing from Italy\u2014reject on price grounds alone, regardless of otherwise correct spec (Marlin 4, 15.5\" Small, 27.5\", hydraulic disc, Shimano 8-speed).",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/286903266157": {
-      "score": 1,
-      "verdict": "reject",
-      "reason": "Frame size 18.5\" M/L exceeds the 17.5\" maximum for a 5'5\" rider, and conflicting wheel specs (title says 29\", specs say 27.5\") combined with international shipping cost ($3117) making total $3889 makes this a poor value and poor fit regardless of spec.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/376634623234": {
@@ -4762,7 +4609,7 @@
       "reason": "pickup-only item in Fresno, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/205770782694": {
@@ -4771,7 +4618,7 @@
       "reason": "pickup-only item in Long Valley, New Jersey (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/306533658481": {
@@ -4780,7 +4627,7 @@
       "reason": "pickup-only item in Hershey, Pennsylvania (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/326772027946": {
@@ -4789,7 +4636,7 @@
       "reason": "pickup-only item in Philadelphia, Pennsylvania (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/388961524444": {
@@ -4798,7 +4645,7 @@
       "reason": "pickup-only item in Frederick, Colorado (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/297602041502": {
@@ -4807,16 +4654,7 @@
       "reason": "pickup-only item in Saint Joseph, Missouri (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/376528071775": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Title lists XL size, but only Small is available for purchase\u2014mismatch indicates listing error or XL is primary stock; Small alone fails to confirm fit, and the XL specification contradicts the buyer's hard requirement.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/157279453590": {
@@ -4825,7 +4663,7 @@
       "reason": "pickup-only item in Maspeth, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/406164709362": {
@@ -4834,7 +4672,7 @@
       "reason": "pickup-only item in Berkeley Heights, New Jersey (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/226925872210": {
@@ -4843,7 +4681,7 @@
       "reason": "pickup-only item in Santa Rosa, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/197598329553": {
@@ -4852,7 +4690,7 @@
       "reason": "pickup-only item in Cottonwood, Arizona (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/306434197359": {
@@ -4861,7 +4699,7 @@
       "reason": "pickup-only item in Renton, Washington (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/177296022086": {
@@ -4870,7 +4708,7 @@
       "reason": "pickup-only item in Mission Viejo, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/317119110780": {
@@ -4879,7 +4717,7 @@
       "reason": "pickup-only item in Glastonbury, Connecticut (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/406068742466": {
@@ -4888,7 +4726,7 @@
       "reason": "pickup-only item in Little Hocking, Ohio (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/357322421540": {
@@ -4897,7 +4735,7 @@
       "reason": "pickup-only item in Saint Paul, Minnesota (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/146710386213": {
@@ -4906,7 +4744,7 @@
       "reason": "pickup-only item in Baton Rouge, Louisiana (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/388653708900": {
@@ -4915,7 +4753,7 @@
       "reason": "pickup-only item in Bronx, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/197440377648": {
@@ -4924,7 +4762,7 @@
       "reason": "pickup-only item in Denver, Colorado (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/326636453477": {
@@ -4933,7 +4771,7 @@
       "reason": "pickup-only item in El Monte, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/167578244426": {
@@ -4942,7 +4780,7 @@
       "reason": "pickup-only item in Austin, Texas (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/365659232998": {
@@ -4951,16 +4789,7 @@
       "reason": "pickup-only item in North Hollywood, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/335989009774": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Frame size is X-Large, which is too big for a 5'5\" rider; hard requirement is Small or Medium only.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/226767358475": {
@@ -4969,7 +4798,7 @@
       "reason": "pickup-only item in Santa Rosa, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/376255558319": {
@@ -4978,7 +4807,7 @@
       "reason": "pickup-only item in Oswego, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/316812325971": {
@@ -4987,7 +4816,7 @@
       "reason": "pickup-only item in Sparks, Nevada (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/177078481195": {
@@ -4996,7 +4825,7 @@
       "reason": "pickup-only item in Bayville, New Jersey (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/135724530260": {
@@ -5005,7 +4834,7 @@
       "reason": "pickup-only item in Apex, North Carolina (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/156895565385": {
@@ -5014,7 +4843,7 @@
       "reason": "pickup-only item in Pacifica, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/226683421385": {
@@ -5023,16 +4852,7 @@
       "reason": "pickup-only item in Upland, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/405677092898": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Kingman, Arizona (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/226652576373": {
@@ -5041,7 +4861,7 @@
       "reason": "pickup-only item in Sylmar, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/388026788152": {
@@ -5050,16 +4870,7 @@
       "reason": "pickup-only item in Savannah, Georgia (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/286293524115": {
-      "score": 2,
-      "verdict": "reject",
-      "reason": "Shipping cost of $3,117 from Italy makes total price $3,956\u2014far exceeding budget and stated willingness to buy anything that ships; while the Trek Marlin 6 Gen3 in 15.5\" Small with 27.5\" wheels and hydraulic disc brakes meets all hard requirements, the obscene shipping fee disqualifies this as a viable purchase.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/387840897442": {
@@ -5068,7 +4879,7 @@
       "reason": "pickup-only item in Spring Valley, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/396105826983": {
@@ -5077,7 +4888,7 @@
       "reason": "pickup-only item in Federal Way, Washington (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/316106201635": {
@@ -5086,7 +4897,7 @@
       "reason": "pickup-only item in Colorado Springs, Colorado (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/146301463751": {
@@ -5095,7 +4906,7 @@
       "reason": "pickup-only item in Yorba Linda, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/396043358216": {
@@ -5104,7 +4915,7 @@
       "reason": "pickup-only item in Hanford, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/395990224039": {
@@ -5113,7 +4924,7 @@
       "reason": "pickup-only item in Savannah, Georgia (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/156553470141": {
@@ -5122,16 +4933,7 @@
       "reason": "pickup-only item in El Paso, Texas (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/286176830279": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Frame size 21.5\" XL with 29\" wheels vastly exceeds the Small/Medium requirement for a 5'5\" rider; XL is too large and 29\" wheels are explicitly rejected. Additionally, shipping cost of $3,117 is unrealistic and raises authenticity concerns.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/365223035052": {
@@ -5140,7 +4942,7 @@
       "reason": "pickup-only item in Norristown, Pennsylvania (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/405325379314": {
@@ -5149,7 +4951,7 @@
       "reason": "pickup-only item in Simpsonville, South Carolina (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/356194743367": {
@@ -5158,7 +4960,7 @@
       "reason": "pickup-only item in South Dartmouth, Massachusetts (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/126735784006": {
@@ -5167,7 +4969,7 @@
       "reason": "pickup-only item in Eden Prairie, Minnesota (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/205142664786": {
@@ -5176,7 +4978,7 @@
       "reason": "pickup-only item in Tracy, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/387352120863": {
@@ -5185,7 +4987,7 @@
       "reason": "pickup-only item in Beaverton, Oregon (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/166943988910": {
@@ -5194,7 +4996,7 @@
       "reason": "pickup-only item in Huntington Beach, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/176543003257": {
@@ -5203,16 +5005,7 @@
       "reason": "pickup-only item in Laconia, New Hampshire (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/126636107347": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "1996 vintage bike with 26\" wheels (not 27.5\"/650b required) and full suspension rear contradicts hardtail requirement; also outdated drivetrain and components inappropriate for a modern beginner rider.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/405178828767": {
@@ -5221,7 +5014,7 @@
       "reason": "pickup-only item in Akron, Ohio (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/196509395872": {
@@ -5230,16 +5023,7 @@
       "reason": "pickup-only item in El Dorado Hills, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/187926024954": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "26\" wheels fail hard requirement (must be 27.5\"/650b); Rockhopper line uses 27.5\" or 29\" depending on size, and this 13\" frame with 26\" wheels is an older model that does not meet current specifications for this rider.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/135102587998": {
@@ -5248,7 +5032,7 @@
       "reason": "pickup-only item in Hot Springs National Park, Arkansas (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/364934973545": {
@@ -5257,7 +5041,7 @@
       "reason": "pickup-only item in Mooresville, North Carolina (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/315397827830": {
@@ -5266,7 +5050,7 @@
       "reason": "pickup-only item in Enola, Pennsylvania (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/166689280002": {
@@ -5275,7 +5059,7 @@
       "reason": "pickup-only item in Mesa, Arizona (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/355259705885": {
@@ -5284,7 +5068,7 @@
       "reason": "pickup-only item in West Rutland, Vermont (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/176012935481": {
@@ -5293,7 +5077,7 @@
       "reason": "pickup-only item in Oviedo, Florida (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/195997470653": {
@@ -5302,7 +5086,7 @@
       "reason": "pickup-only item in Galveston, Texas (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/354990625001": {
@@ -5311,7 +5095,7 @@
       "reason": "pickup-only item in Buzzards Bay, Massachusetts (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/266354900108": {
@@ -5320,7 +5104,7 @@
       "reason": "pickup-only item in San Andreas, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/225664010836": {
@@ -5329,7 +5113,7 @@
       "reason": "pickup-only item in Lewisburg, Pennsylvania (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/404363105429": {
@@ -5338,16 +5122,7 @@
       "reason": "pickup-only item in Baltimore, Maryland (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/204377273738": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Nunda, New York (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/155467002881": {
@@ -5356,7 +5131,7 @@
       "reason": "pickup-only item in Portland, Oregon (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/314475026726": {
@@ -5365,7 +5140,7 @@
       "reason": "pickup-only item in Gary, Indiana (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/304744960204": {
@@ -5374,7 +5149,7 @@
       "reason": "pickup-only item in Columbia, Missouri (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/354440158222": {
@@ -5383,7 +5158,7 @@
       "reason": "pickup-only item in Los Angeles, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/115500499752": {
@@ -5392,7 +5167,7 @@
       "reason": "pickup-only item in Los Angeles, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/354147347493": {
@@ -5401,7 +5176,7 @@
       "reason": "pickup-only item in Lakewood, Washington (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/255521090580": {
@@ -5410,7 +5185,7 @@
       "reason": "pickup-only item in Bergenfield, New Jersey (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/334388193286": {
@@ -5419,7 +5194,7 @@
       "reason": "pickup-only item in Rancho Cucamonga, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/314824744107": {
@@ -5428,7 +5203,7 @@
       "reason": "pickup-only item in Staten Island, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/124750987986": {
@@ -5437,7 +5212,7 @@
       "reason": "pickup-only item in South Vienna, Ohio (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/306893116750": {
@@ -5446,16 +5221,7 @@
       "reason": "pickup-only item in Woodside, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/306931076255": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Frame size 13.5\" is XS (too small for a 5'5\" rider; Trek XS frames are designed for riders ~5'0\"-5'3\"), fails hard requirement.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.craigslist.org/view/d/cincinnati-275-ozark-trail-vibe-speed/o67eMh3siUVUhoXQxnNEia": {
@@ -5569,658 +5335,352 @@
     "https://bicyclewarehouse.com/products/2025-scene-1": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Norco Scene 1 is a hybrid commuter bike, not a hardtail mountain bike; this listing does not meet the hardtail requirement for the intended use case (neighborhood/bike paths/light trails).",
+      "reason": "Norco Scene 1 is a hybrid commuter bike, not a mountain bike hardtail\u2014fails the core requirement for trail-capable hardtail suspension and geometry.",
       "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-26T03:56:38.437868+00:00",
+      "size_confirmed": true,
+      "cached_at": "2026-12-11T05:14:46.703357+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/treadwell-4": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Treadwell 2 is a hybrid commuter bike, not a mountain bike hardtail\u2014it lacks knobby tires, proper MTB geometry, and suspension fork required for light trails; also 8-speed drivetrain is outdated and not 1x.",
+      "reason": "Treadwell 2 is a hybrid bike, not a hardtail mountain bike; it does not meet the hard requirement for a hardtail with front suspension.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-26T03:56:38.437868+00:00",
+      "cached_at": "2026-12-11T05:14:46.703357+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/treadwell-1": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Cannondale Treadwell 1 is a hybrid/comfort bike, not a hardtail mountain bike; lacks the suspension fork and trail geometry required for the rider's intended use on bike paths and light trails.",
+      "reason": "Cannondale Treadwell 1 is a hybrid/comfort bike with 650b wheels and flat handlebars, not a hardtail mountain bike; this model is designed for paved commuting, not neighborhood/trail riding suitable for a beginner-intermediate MTB rider.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-26T03:56:38.437868+00:00",
+      "cached_at": "2026-12-11T05:14:46.703357+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/dew-dl-37": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Bike fails three hard requirements: 29\" wheels (not 27.5\"), unknown brand \"Dew\" (not a reputable tier), and size XL available but Small frame size not confirmed as 27.5\"\u2014only XL is listed as 29\", making Small potentially 26\" or unspecified.",
+      "reason": "Dew is an unknown brand not on reputable tier list, and 29\" wheels fail hard requirement (must be 27.5\"/650b); also no Small size available in stock (only SM and XL, with XS being too small).",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-26T03:56:38.437868+00:00",
+      "cached_at": "2026-12-11T05:14:46.703357+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/rockhopper-sport-kh-4263616": {
       "score": 5,
       "verdict": "fair",
-      "reason": "Tier 1 Specialized Rockhopper Sport with excellent hydraulic brakes (MT200) and 1x drivetrain at $849.99 is above ideal budget and size/wheel specifics are not confirmed in listing\u2014verify Small/27.5\" match before purchase.",
+      "reason": "Tier 1 Rockhopper Sport with hydraulic brakes and 1x drivetrain at $849.99 is above the ideal budget ($400\u2013$650) and stretches even the acceptable range ($751\u2013$900); no frame size confirmed in listing, so verify Small/Medium 27.5\" availability before committing\u2014if confirmed as correct size, score improves to 7.",
       "reject": false,
       "size_confirmed": false,
-      "cached_at": "2026-11-26T03:56:48.530360+00:00",
+      "cached_at": "2026-12-11T05:14:55.068495+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/specialized-roll-3-0": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Specialized Roll 3.0 is a flat-bar commuter/urban bike, not a mountain bike; it lacks the suspension fork, trail geometry, and rugged drivetrain required for neighborhood/bike paths/light trails use by a beginner-intermediate rider.",
+      "reason": "Specialized Roll 3.0 is a flat-bar commuter/hybrid bike, not a hardtail mountain bike; fails hardtail requirement.",
       "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T03:56:48.530360+00:00",
+      "size_confirmed": false,
+      "cached_at": "2026-12-11T05:14:55.068495+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/2025-specialized-sirrus-x-3-0": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Sirrus X is a flat-bar hybrid/fitness bike with 700c wheels, not a 27.5\" hardtail mountain bike; only Large/XL available (too big for 5'5\" rider); does not meet hard requirements.",
+      "reason": "Specialized Sirrus X is a fitness/hybrid bike with 700C wheels, not a 27.5\" hardtail mountain bike; only Large and XL sizes available, both too large for 5'5\" rider.",
       "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-26T03:56:48.530360+00:00",
+      "size_confirmed": true,
+      "cached_at": "2026-12-11T05:14:55.068495+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/specialized-sirrus-x-3-0-step-through": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Sirrus X is a flat-bar hybrid/fitness bike with 700C wheels, not a 27.5\" hardtail mountain bike; fails core requirement.",
+      "reason": "Sirrus X is a flat-bar hybrid/fitness bike with 700C wheels, not a 27.5\" hardtail mountain bike; fails core hard requirement for wheel size and bike category.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-11-26T03:56:48.530360+00:00",
+      "cached_at": "2026-12-11T05:14:55.068495+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/2026-specialized-sirrus-x-2-0": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Sirrus X 2.0 is a hybrid/gravel bike (700C wheels, flat bar, comfort geometry) not a hardtail mountain bike; fails core requirement.",
+      "reason": "Sirrus X is a hybrid/fitness bike (700C wheels, flat bar, comfort-oriented geometry), not a mountain bike; fails hardtail MTB requirement and 27.5\" wheel requirement.",
       "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-26T03:56:48.530360+00:00",
+      "size_confirmed": true,
+      "cached_at": "2026-12-11T05:14:55.068495+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/2025-specialized-sirrus-x-2-0-step-through": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Sirrus X is a fitness/hybrid bike with 700c wheels and flat bars, not a hardtail mountain bike; fails core requirement for 27.5\" wheels and MTB geometry.",
+      "reason": "Sirrus X is a hybrid/fitness bike (700c wheels, not 27.5\"), not a mountain bike; hardtail mountain bikes require 27.5\" or 650b wheels for this rider.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-11-26T03:56:48.530360+00:00",
+      "cached_at": "2026-12-11T05:14:55.068495+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/2026-specialized-hotwalk": {
       "score": 0,
       "verdict": "reject",
-      "reason": "This is a 12-inch kids' balance bike (18 months\u20134 years), not a mountain bike for a teenage rider; fails all hard requirements (wrong age group, wrong wheel size, wrong bike type).",
+      "reason": "This is a 12-inch wheel kids' balance bike (18 months\u20134 years), not a mountain bike for a teenage rider; fails hard requirements for wheel size (needs 27.5\"), frame size (needs S/M), and use case.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-26T03:56:48.530360+00:00",
+      "cached_at": "2026-12-11T05:14:55.068495+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/2026-specialized-roll-2-0": {
-      "score": 0,
+      "score": 1,
       "verdict": "reject",
-      "reason": "Specialized Roll 2.0 is a hybrid/urban commuter bike, not a mountain bike\u2014wrong category for trail/beginner MTB use despite 650b wheels and disc brakes.",
+      "reason": "The Specialized Roll 2.0 is a fitness/commuter bike (upright, comfort-oriented, not a mountain bike), not a hardtail MTB; it fails the core use-case requirement despite having 650b wheels and disc brakes.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-11-26T03:56:48.530360+00:00",
+      "cached_at": "2026-12-11T05:14:55.068495+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/2026-specialized-roll-3-0-low-entry": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Specialized Roll 3.0 is a fitness/urban hybrid bike, not a hardtail mountain bike; it lacks the suspension fork and trail-oriented geometry required for the rider's stated use case (neighborhood/bike paths/light trails on an MTB).",
+      "reason": "Specialized Roll 3.0 is a hybrid/commuter bike with flat bars and upright geometry, not a mountain bike; fails the hardtail MTB requirement.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-11-26T03:56:48.530360+00:00",
+      "cached_at": "2026-12-11T05:14:55.068495+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/sirrus-x-2-0-km-4296260": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Sirrus X is a hybrid/flat-bar commuter bike with 700C wheels and active riding position, not a mountain bike; fails hardtail MTB requirement and wheel size requirement (700C \u2260 27.5\"/650b).",
+      "reason": "Sirrus X 2.0 is a fitness/hybrid bike with 700C road wheels, not a mountain bike; fails hard requirement of 27.5\" wheels and appropriate bike type for the rider's intended use.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-11-26T03:56:48.530360+00:00",
+      "cached_at": "2026-12-11T05:14:55.068495+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/roll-3-0-4222070": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Specialized Roll is a hybrid/commuter bike, not a mountain bike\u2014wrong category entirely; hardtail MTB requirement failed.",
+      "reason": "Roll 3.0 is a flat-bar comfort/commuter bike with 650C wheels and 8-speed drivetrain, not a mountain bike; fails hard requirement for mountain bike type and drivetrain spec.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-11-26T03:56:48.530360+00:00",
+      "cached_at": "2026-12-11T05:14:55.068495+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/roll-2-0-low-entry-4263359": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Specialized Roll 2.0 is a fitness/commuter bike with 650b wheels and upright geometry, NOT a mountain bike hardtail; this model lacks the suspension fork and aggressive trail-oriented spec required for the buyer's use case (neighborhood/bike paths/light trails on a beginner-intermediate MTB).",
+      "reason": "Specialized Roll 2.0 is a fitness/commuter bike with upright geometry and 650b tires, not a mountain bike hardtail\u2014fails category requirements entirely.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-11-26T03:56:48.530360+00:00",
+      "cached_at": "2026-12-11T05:14:55.068495+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/sirrus-x-3-0-step-through-4291507": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Sirrus X is a flat-bar hybrid/fitness bike with 700C wheels, not a mountain bike; 27.5\" hardtail with disc brakes is a core requirement and this listing fails it.",
+      "reason": "Sirrus X is a hybrid/flat-bar commuter bike with 700C wheels, not a mountain bike; fails hard requirement of 27.5\" wheels and hardtail MTB category.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-11-26T03:56:48.530360+00:00",
-      "eval_version": 2
-    },
-    "https://www.incycle.com/products/2023-specialized-sirrus-4-0": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Sirrus 4.0 is a fitness/hybrid bike with 700c wheels and 2x10 drivetrain, not a mountain bike; fails wheel size (700c \u2260 27.5\"/650b) and drivetrain (2x is rejected per requirements) hard requirements.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-26T03:56:48.530360+00:00",
+      "cached_at": "2026-12-11T05:14:55.068495+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/2026-specialized-sirrus-x-2-0-step-through": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Sirrus X is a hybrid/flat-bar commuter bike with 700C wheels, not a mountain bike; fails hardtail requirement and wheel size requirement (700C \u2260 27.5\"/650b).",
+      "reason": "Sirrus X is a hybrid/fitness bike (700C wheels, flat-bar comfort geometry) not a mountain bike; does not meet hardtail MTB requirement.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-11-26T03:56:48.530360+00:00",
+      "cached_at": "2026-12-11T05:14:55.068495+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/2026-specialized-roll-2-0-low-entry": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Specialized Roll 2.0 is a flat-bar comfort/hybrid bike, not a hardtail mountain bike; this model does not meet the hardtail requirement.",
+      "reason": "Specialized Roll 2.0 is a hybrid/commuter bike with upright geometry and 650b wide tires (2.3\"), not a mountain bike; fails hard requirement for hardtail MTB specification.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-11-26T03:56:48.530360+00:00",
+      "cached_at": "2026-12-11T05:14:55.068495+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/sirrus-x-2-0-step-through-4295241": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Sirrus X is a flat-bar hybrid/fitness bike with 700C wheels, not a mountain bike; fails hard requirement for 27.5\" wheels and hardtail MTB category.",
+      "reason": "Sirrus X is a fitness/hybrid bike with 700C wheels and flat bar, not a mountain bike; fails hard requirement for 27.5\" wheels and hardtail MTB category.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-11-26T03:56:48.530360+00:00",
+      "cached_at": "2026-12-11T05:14:55.068495+00:00",
       "eval_version": 2
     },
     "https://www.coloradocyclist.com/products/eastern-alpaka-27-5-mtb-hardtail-bike-white": {
-      "score": 2,
-      "verdict": "reject",
-      "reason": "Eastern Alpaka is not a recognized reputable brand (Tier 1/2/3); Eastern Bikes lacks verifiable product history and third-party reviews, making it a high-risk unknown brand purchase despite correct wheel size, hardtail type, and hydraulic brakes.",
-      "reject": true,
+      "score": 4,
+      "verdict": "skip",
+      "reason": "Eastern Alpaka is an unknown/unverified brand not on tier list; 9-speed drivetrain is likely Altus or lower (not ideal for this price point); Medium (17\" seat tube) is at the small end and should be verified for fit; listing confirms Medium is available but brand credibility is unestablished\u2014pass and look for Tier 1/2 alternatives at this price.",
+      "reject": false,
       "size_confirmed": true,
-      "cached_at": "2026-11-26T03:57:23.519004+00:00",
+      "cached_at": "2026-12-11T05:15:21.079251+00:00",
       "eval_version": 2
     },
     "https://www.coloradocyclist.com/products/eastern-alpaka-27-5-mtb-hardtail-bike-purple": {
       "score": 3,
       "verdict": "skip",
-      "reason": "Eastern is an unknown/unreputable brand not on tier lists; 9-speed drivetrain spec is unclear (no component details provided); price is low but insufficient to overcome brand risk and missing drivetrain transparency.",
+      "reason": "Eastern Bikes is not a recognized Tier 1 or 2 brand, drivetrain (9-speed) is unspecified and likely outdated mechanical rather than modern 1x, and Medium (17\") is at the upper limit for a 5'5\" rider\u2014price alone ($499.99) does not compensate for unknown drivetrain quality and brand obscurity.",
       "reject": false,
       "size_confirmed": true,
-      "cached_at": "2026-11-26T03:57:23.519004+00:00",
+      "cached_at": "2026-12-11T05:15:21.079251+00:00",
       "eval_version": 2
     },
     "https://www.coloradocyclist.com/products/eastern-alpaka-27-5-mtb-hardtail-bike-blue": {
       "score": 3,
       "verdict": "skip",
-      "reason": "Eastern Bikes is an unknown/unverified brand not on tier list; 9-speed drivetrain spec is unclear (possibly 3x9), and Medium size (17\" seat tube) is at lower end of fit range for 5'5\" rider\u2014needs verification despite meeting wheel/brake requirements.",
+      "reason": "Eastern Bikes is an unknown/unverified budget brand not on any tier list; while the spec (27.5\" hardtail, hydraulic disc, 9-speed) technically passes requirements, the brand reputation is unestablished and the drivetrain details are incomplete\u2014verify drivetrain manufacturer before considering at this price point.",
       "reject": false,
       "size_confirmed": true,
-      "cached_at": "2026-11-26T03:57:23.519004+00:00",
-      "eval_version": 2
-    },
-    "https://www.coloradocyclist.com/products/norco-storm-120-27-5-vanilla-2026": {
-      "score": 3,
-      "verdict": "skip",
-      "reason": "Norco Storm 120 is a quality Tier 2 hardtail with solid 1x10 Shimano Cues drivetrain and aluminum frame, but at $949 it exceeds the acceptable stretch budget ($900 max) for a beginner-intermediate rider on neighborhood/light trails; spec does not justify the premium price, and brakes are not specified (verify before buying).",
-      "reject": false,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T03:57:23.519004+00:00",
+      "cached_at": "2026-12-11T05:15:21.079251+00:00",
       "eval_version": 2
     },
     "https://www.bikesonline.com/products/polygon-xtrada-6-mountain-bike-new": {
       "score": 5,
       "verdict": "fair",
-      "reason": "Polygon Xtrada 6 is a Tier 2 hardtail with solid 1x spec, but at $899.99 it's at the top of acceptable budget (spec must be verified: drivetrain/brake details not listed), and you should confirm Small is 27.5\" wheels and verify fit before buying\u2014Medium may push to 29\".",
+      "reason": "Polygon Xtrada 6 is a Tier 2 hardtail with solid spec, but at $899.99 it exceeds the acceptable stretch unless the drivetrain is Deore 1x; Small/Medium sizes are available, but drivetrain and brake details must be verified before purchase\u2014if this has Altus 1x and mechanical disc, it's overpriced for the spec.",
       "reject": false,
-      "size_confirmed": false,
-      "cached_at": "2026-11-26T03:57:33.454385+00:00",
-      "eval_version": 2
-    },
-    "https://www.bikesonline.com/products/ex-demo-polygon-xtrada-5-mountain-bike-new-1": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Listed size is Large (L), which exceeds the hard requirement of Small (S) or Medium (M) for a 5'5\" rider; Large is too big.",
-      "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-11-26T03:57:33.454385+00:00",
-      "eval_version": 2
-    },
-    "https://www.bikesonline.com/products/ex-demo-polygon-cascade-3-mountain-bike-new": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Only Large (L) frame available; rider is 5'5\" and requires Small or Medium \u2014 Large is too big.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T03:57:33.454385+00:00",
+      "cached_at": "2026-12-11T05:15:29.062072+00:00",
       "eval_version": 2
     },
     "https://konaworld.com/products/fire-mountain-37": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Fails hard requirements: drivetrain is 8-speed (outdated, non-1x setup), and Medium size uses 29",
+      "reason": "Only XL and XS sizes available; XS is too small for 5'5\" rider, and XL is too large. No Small or Medium option in stock.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-26T03:57:39.894963+00:00",
+      "cached_at": "2026-12-11T05:15:32.532569+00:00",
       "eval_version": 2
     },
     "https://konaworld.com/products/fire-mountain-b37-gn": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Only XL and XS sizes available; XS is too small for a 5'5\" rider, and XL is too large. The Small (27.5\" wheels) that would fit is not in stock.",
+      "reason": "Only XL and XS sizes available; XS is too small for a 5'5\" rider, and XL is too large; Small (which would have 27.5\" wheels) is not in stock.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-26T03:57:39.894963+00:00",
+      "cached_at": "2026-12-11T05:15:32.532569+00:00",
       "eval_version": 2
     },
     "https://konaworld.com/products/makena-1": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Kona Makena is a 20\" kids' bike, not a 27.5\" hardtail for a 5'5\" teenager; it fails the wheel size and frame size hard requirements.",
+      "reason": "Kona Makena is a kids' bike with 20\" wheels, not a 27.5\" hardtail for a teenage rider; fails hard requirements.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-26T03:57:39.894963+00:00",
-      "eval_version": 2
-    },
-    "https://www.mikesbikes.com/products/giant-talon-4": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Only Large and X-Small sizes available; rider at 5'5\" requires Small or Medium, and X-Small is too small while Large is too big.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-26T03:57:50.186275+00:00",
-      "eval_version": 2
-    },
-    "https://www.mikesbikes.com/products/cannondale-trail-3": {
-      "score": 7,
-      "verdict": "good_deal",
-      "reason": "Cannondale Trail 3 is a Tier 2 hardtail with 1x8 drivetrain and aluminum frame at $575.95 (well within budget); Small size with 27.5\" wheels confirmed available; verify brake type (spec sheet needed) and that Small frame geometry fits 5'5\" rider before purchasing.",
-      "reject": false,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T03:57:50.186275+00:00",
-      "eval_version": 2
-    },
-    "https://www.mikesbikes.com/products/liv-tempt-4": {
-      "score": 7,
-      "verdict": "good_deal",
-      "reason": "Liv Tempt 4 is a reputable Tier 3 women's hardtail at $649.99 (ideal price), Medium frame fits 5'5\" rider, 27.5\"/29\" wheel options with Medium getting 27.5\", aluminum frame, 1x drivetrain with clutch RD, and modern MTB features\u2014verify final brake type (hydraulic or mechanical disc) and that Medium spec includes 27.5\" wheels before purchase.",
-      "reject": false,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T03:57:50.186275+00:00",
+      "cached_at": "2026-12-11T05:15:32.532569+00:00",
       "eval_version": 2
     },
     "https://www.mikesbikes.com/products/giant-talon-4-2027": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Only Large and X-Small sizes available; rider is 5'5\" (needs Small/Medium), and XS is too small while Large is too big.",
+      "reason": "Only Large and X-Small sizes available; rider at 5'5\" requires Small or Medium, and X-Small is too small while Large is too big.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-26T03:57:50.186275+00:00",
-      "eval_version": 2
-    },
-    "https://www.mikesbikes.com/products/liv-tempt-2-2027": {
-      "score": 7,
-      "verdict": "good_deal",
-      "reason": "Liv Tempt 2 (Giant's women's sub-brand, Tier 3) in Small with 27.5\" wheels, aluminum frame, 1x drivetrain with clutch derailleur, and disc brakes at $799.99 is reasonable for a beginner-intermediate teen rider; verify that Small frame + 27.5\" combo is correct for this model and that brakes are hydraulic.",
-      "reject": false,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T03:57:50.186275+00:00",
-      "eval_version": 2
-    },
-    "https://www.mikesbikes.com/products/liv-tempt-4-2027": {
-      "score": 7,
-      "verdict": "good_deal",
-      "reason": "Liv Tempt 4 (Giant's women's sub-brand) is a Tier 3 hardtail available in Small with 27.5\" wheels, 1x drivetrain with clutch derailleur, aluminum frame, and disc brakes; $649.99 is at the top of ideal budget and fair for the spec\u2014verify component details (brake type, drivetrain model, fork travel) and that Small frame geometry fits a 5'5\" teen before committing.",
-      "reject": false,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T03:57:50.186275+00:00",
+      "cached_at": "2026-12-11T05:15:41.871520+00:00",
       "eval_version": 2
     },
     "https://www.eriksbikeshop.com/products/specialized-2026-rockhopper-hardtail-mountain-bike-pr5a26408": {
-      "score": 6,
-      "verdict": "fair",
-      "reason": "Specialized Rockhopper (Tier 1) with hydraulic disc brakes is solid, but 2x9 drivetrain is outdated and $749.99 is at the upper stretch for entry-spec; Medium available but verify fit before purchase, and confirm whether Medium pairs with 27.5\" wheels (Rockhopper uses size-specific wheel sizing).",
-      "reject": false,
+      "score": 2,
+      "verdict": "reject",
+      "reason": "2x9 drivetrain is outdated and violates 1x requirement; Medium may fit at 5'5\" but only M/L/XL/XS listed with no 27.5\"/650b confirmation for Medium\u2014size-specific wheel pairing unclear and unverifiable; $749.99 is too high for 2x mechanical spec.",
+      "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-26T03:58:02.906698+00:00",
+      "cached_at": "2026-12-11T05:15:44.071736+00:00",
       "eval_version": 2
     },
     "https://www.eriksbikeshop.com/products/batch-mb-1-pr5a27408": {
-      "score": 2,
+      "score": 0,
       "verdict": "reject",
-      "reason": "Batch MB.1 uses 8-speed drivetrain (likely 3x) which is outdated and explicitly rejected per requirements; wheel size not confirmed in listing and 'multiple wheel size options' suggests possible 29\" variants; brand (Batch) is not a recognized Tier 1/2 manufacturer and appears to be a house brand with insufficient market reputation for verification.",
+      "reason": "Wheel size not confirmed in listing; Batch MB.1 specifications are unclear and brand is not on recognized tiers, cannot verify 27.5\" requirement or drivetrain details.",
       "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-26T03:58:02.906698+00:00",
+      "size_confirmed": true,
+      "cached_at": "2026-12-11T05:15:44.071736+00:00",
       "eval_version": 2
     },
     "https://www.eriksbikeshop.com/products/batch-mb-2-hardtail-mountain-bike-pr5a28529": {
       "score": 0,
       "verdict": "reject",
-      "reason": "9-speed drivetrain fails hard requirement for 1x modern setup; Batch is an unknown/unverified brand not on reputable tier list; cannot verify frame size without model-to-size mapping.",
+      "reason": "9-speed drivetrain is not a 1x setup and falls short of acceptable drivetrain standards; wheel size not specified but Batch bikes typically come in 29\" which exceeds the 27.5\" requirement for this rider.",
       "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-26T20:54:06.034716+00:00",
+      "size_confirmed": true,
+      "cached_at": "2026-12-11T05:15:44.071736+00:00",
       "eval_version": 2
     },
     "https://www.eriksbikeshop.com/products/rampar-2026-trail-machine-27-5-one-step-through-rigid-mountain-bike-pr5a17543": {
       "score": 3,
       "verdict": "skip",
-      "reason": "Rampar is an unknown/unverified brand not on any tier list; lacks critical spec details (brake type, exact drivetrain model, component quality); while price and wheel size are acceptable, the brand cannot be validated as reputable and the vague 'quality aluminum frame & Shimano drivetrain' language suggests budget-tier components\u2014verify brand reputation and full spec sheet before reconsidering.",
+      "reason": "Rampar is an unknown/non-tier brand with vague specs (drivetrain unspecified, brake type not stated, possibly rigid fork); at $549.99 it may meet price but lacks transparency on key hardtail components required for safe beginner riding\u2014verify brakes, fork type, and drivetrain before considering.",
       "reject": false,
       "size_confirmed": true,
-      "cached_at": "2026-11-26T20:54:06.034716+00:00",
+      "cached_at": "2026-12-11T05:15:44.071736+00:00",
       "eval_version": 2
     },
     "https://www.eriksbikeshop.com/products/rampar-2026-trail-machine-27-5-one-rigid-mountain-bike-pr5a17542": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Rampar is not a recognized reputable brand (not in Tier 1, 2, or 3), and only Large/Medium/XL sizes are available\u2014no Small listed, leaving fit uncertain for a 5'5\" beginner rider on the borderline between sizes.",
+      "reason": "Medium is available but listing does not confirm frame size in inches or confirm it's the 27.5\" wheel variant (Medium may be 29\"); Rampar is an unknown/unverified brand not on tier list; drivetrain/brake specs completely missing; cannot verify hard requirements without additional information.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-26T20:54:06.034716+00:00",
+      "cached_at": "2026-12-11T05:15:44.071736+00:00",
       "eval_version": 2
     },
     "https://www.bikemart.com/products/roll-30-ship-to-your-door": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Hybrid bike, not a hardtail mountain bike; this is a fitness/commuter bike unsuitable for the rider's intended use (neighborhood/bike paths/light trails on a MTB).",
+      "reason": "Hybrid bike, not a hardtail mountain bike \u2014 fails hard requirement for MTB category and use case.",
       "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-26T20:54:19.042204+00:00",
+      "size_confirmed": true,
+      "cached_at": "2026-12-11T05:15:59.925932+00:00",
       "eval_version": 2
     },
     "https://www.bikemart.com/products/rockhopper-1": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Only XL (29\") available; rider is 5'5\" and requires Small/Medium with 27.5\" wheels\u2014this bike is too large and wrong wheel size.",
+      "reason": "Only XL (29\") size available; rider is 5'5\" requiring Small/Medium with 27.5\" wheels\u2014this configuration is too large and has wrong wheel size.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-11-26T20:54:19.042204+00:00",
+      "cached_at": "2026-12-11T05:15:59.925932+00:00",
       "eval_version": 2
     },
     "https://www.bikemart.com/products/2026-rove-4-active-bike": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Hybrid bike (not hardtail MTB), and only sizes available are L and XS (both wrong for a 5'5\" rider who needs S or M).",
+      "reason": "Rove is a hybrid bike, not a hardtail mountain bike; fails hard requirement for hardtail-only specification.",
       "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-26T20:54:19.042204+00:00",
+      "size_confirmed": true,
+      "cached_at": "2026-12-11T05:15:59.925932+00:00",
       "eval_version": 2
     },
     "https://www.bikemart.com/products/2027-talon-2-hardtail-mountain-bike": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Only Large (29\") available; rider at 5'5\" requires Small (27.5\") or Medium (27.5\"), and 29\" wheels are outside hard requirements.",
+      "reason": "Only XL (29\") and XS (27.5\") available; XL is too large for a 5'5\" rider and XS is too small, leaving no suitable size in stock.",
       "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T20:54:19.042204+00:00",
+      "size_confirmed": false,
+      "cached_at": "2026-12-11T05:15:59.925932+00:00",
       "eval_version": 2
     },
     "https://www.bikemart.com/products/2026-quick-3-hybrid-bike": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Hybrid bike, not a hardtail mountain bike \u2014 fails hard requirement for intended use (trails/light offroad); also only XS and SM available (XS too small for 5'5\" rider).",
+      "reason": "Hybrid bike, not a hardtail mountain bike \u2014 fails core requirement for this rider's intended use case (neighborhood/bike paths/light trails).",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-11-26T20:54:19.042204+00:00",
+      "cached_at": "2026-12-11T05:15:59.925932+00:00",
       "eval_version": 2
     },
     "https://www.bikemart.com/products/2026-quick-4-hybrid-bike": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Fails multiple hard requirements: hybrid bike (not hardtail MTB), V-brakes/rim brakes (not disc), 2x7-speed drivetrain (outdated 3x equivalent, not modern 1x), and no 27.5\" wheels mentioned\u2014this is a fitness/commuter hybrid, not suitable for trails or beginner-intermediate mountain biking.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-26T20:54:19.042204+00:00",
-      "eval_version": 2
-    },
-    "https://www.bikemart.com/products/2027-tempt-2-hardtail-mountain-bike": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Liv Tempt 2 at $800 is available only in XS (27.5\") or L (29\"), both wrong for a 5'5\" rider\u2014XS is too small and L is too large; no Medium or Small in stock.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-26T20:54:19.042204+00:00",
-      "eval_version": 2
-    },
-    "https://www.bikemart.com/products/2026-quick-3-stepthru-hybrid-bike": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "This is a hybrid bike, not a hardtail mountain bike; the Quick 3 is designed for fitness/commuting on pavement, not neighborhood trails or light MTB use\u2014fails the core requirement of hardtail MTB.",
+      "reason": "Hybrid bike with V-brakes and 2x7 drivetrain fails multiple hard requirements: not a hardtail MTB, rim brakes not disc brakes, and 2x drivetrain is outdated three-speed variant.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-11-26T20:54:19.042204+00:00",
-      "eval_version": 2
-    },
-    "https://www.bikemart.com/products/2026-quick-2-hybrid-bike": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Hybrid bike, not a hardtail mountain bike \u2014 wrong category entirely for the stated use case (trails/bike paths require MTB geometry and suspension).",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T20:54:19.042204+00:00",
-      "eval_version": 2
-    },
-    "https://www.bikemart.com/products/2026-quick-2-stepthru-hybrid-bike": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "This is a hybrid bike, not a mountain bike; the buyer's requirements explicitly specify hardtail mountain bikes for neighborhood/bike paths/light trails use.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T20:54:19.042204+00:00",
-      "eval_version": 2
-    },
-    "https://www.bikemart.com/products/2026-quick-4-stepthru-hybrid-bike": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "This is a hybrid bike with V-brakes (rim brakes) and 2x7 drivetrain, failing multiple hard requirements: not a hardtail mountain bike, lacks disc brakes, and has outdated 3x/multi-speed drivetrain instead of 1x.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-26T20:54:19.042204+00:00",
-      "eval_version": 2
-    },
-    "https://www.marinbikes.com/products/bobcat-trail-3-new": {
-      "score": 7,
-      "verdict": "good_deal",
-      "reason": "Tier 2 Marin hardtail with hydraulic brakes, 1x drivetrain, and aluminum frame; Small or Medium sizes available (verify 27.5\" wheel option on selected size); $879 is at the acceptable stretch threshold for 2025 spec but justified by hydraulic brakes and modern 1x setup.",
-      "reject": false,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T20:54:43.300574+00:00",
-      "eval_version": 2
-    },
-    "https://www.marinbikes.com/products/2026-thumbs-bobcat-trail-3": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Critical spec missing: drivetrain and brake type not disclosed in listing; cannot verify Bobcat Trail 3 meets 1x hardtail + disc brake requirements without full component details, and $829 is above acceptable budget for Tier 2 Marin without confirmed spec justification.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T20:54:43.300574+00:00",
-      "eval_version": 2
-    },
-    "https://batchbicycles.com/products/bb1-mens": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "This is a 26\" cruiser bike with coaster brakes, not a 27.5\" hardtail mountain bike\u2014fails multiple hard requirements (wheel size, brake type, and bike category).",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-26T20:54:48.807618+00:00",
-      "eval_version": 2
-    },
-    "https://batchbicycles.com/products/cb1-mens": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "This is a comfort/cruiser bike with 26\" wheels, 7-speed drivetrain, and rim brakes (linear pull)\u2014none of which meet the hardtail mountain bike requirements for this rider.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-26T20:54:48.807618+00:00",
-      "eval_version": 2
-    },
-    "https://batchbicycles.com/products/cb1-womens": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Comfort bike with 26\" wheels, 7-speed drivetrain, and linear pull (rim) brakes fails three hard requirements: wrong wheel size (26\" not 27.5\"), rim brakes not disc, and not a mountain bike hardtail.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-26T20:54:48.807618+00:00",
-      "eval_version": 2
-    },
-    "https://www.ddbicyclesandhockey.com/product/giant-atx-407247-1.htm": {
-      "score": 2,
-      "verdict": "reject",
-      "reason": "Giant ATX has a 3x7 drivetrain (Shimano Tourney) and linear-pull rim brakes, both explicitly rejected per requirements.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T20:55:15.663289+00:00",
-      "eval_version": 2
-    },
-    "https://www.ddbicyclesandhockey.com/product/batch-bicycles-the-mountain-bicycle-393461-1.htm": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Bike has 3x21-speed drivetrain (24/34/42T chainrings with 7-speed cassette) which is explicitly rejected as outdated and difficult to maintain; also has rim brakes (linear pull/V-brakes), not disc brakes as required.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T20:55:15.663289+00:00",
-      "eval_version": 2
-    },
-    "https://www.ddbicyclesandhockey.com/product/reid-x-trail-27.5-inch-361036-1.htm": {
-      "score": 2,
-      "verdict": "reject",
-      "reason": "Reid is not a recognized reputable brand; more critically, this bike has a 3x24-speed drivetrain (Shimano triple crankset with TY700 front derailleur), which is explicitly rejected as outdated and harder to maintain.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T20:55:15.663289+00:00",
-      "eval_version": 2
-    },
-    "https://www.ddbicyclesandhockey.com/product/giant-talon-3-365899-1.htm": {
-      "score": 2,
-      "verdict": "reject",
-      "reason": "3x drivetrain (Prowheel 22/36 crankset with Shimano Acera rear derailleur) is outdated and explicitly disqualifying per requirements; this is entry-level spec at a mid-range price.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T20:55:15.663289+00:00",
-      "eval_version": 2
-    },
-    "https://www.ddbicyclesandhockey.com/product/giant-talon-3-376892-1.htm": {
-      "score": 3,
-      "verdict": "skip",
-      "reason": "Giant Talon 3 with 3x drivetrain (3x8) is outdated and harder to maintain; at $550 it's overpriced for entry-level spec\u2014a Tier 1 or Tier 2 1x hardtail would offer better value and reliability for a beginner.",
-      "reject": false,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T20:55:15.663289+00:00",
-      "eval_version": 2
-    },
-    "https://www.ddbicyclesandhockey.com/product/liv-tempt-3-363573-1.htm": {
-      "score": 2,
-      "verdict": "reject",
-      "reason": "3x drivetrain (22/36T triple crankset with 8-speed cassette) is outdated and explicitly rejected per requirements; despite being a reputable Tier 3 brand at a reasonable price with hydraulic brakes and correct size/wheels, the 3x drivetrain is a disqualifying factor.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T20:55:15.663289+00:00",
-      "eval_version": 2
-    },
-    "https://www.ddbicyclesandhockey.com/product/liv-tempt-3-376703-1.htm": {
-      "score": 2,
-      "verdict": "reject",
-      "reason": "Liv Tempt 3 has a 3x drivetrain (22/36T crankset with 3-speed front derailleur), which violates the hard requirement for 1x-only drivetrains; this outdated setup is mechanically complex and unsuitable for a beginner rider.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T20:55:15.663289+00:00",
-      "eval_version": 2
-    },
-    "https://www.ddbicyclesandhockey.com/product/batch-bicycles-the-disc-brake-mountain-bike-403792-1.htm": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Batch Bicycles is not a recognized reputable brand; wheel size options include 26\" and 29\" variants, neither of which are acceptable (requires 27.5\"/650b exclusively), and the 27.5\" option comes paired only with the Large frame, making a proper fit unavailable.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T20:55:15.663289+00:00",
-      "eval_version": 2
-    },
-    "https://www.ddbicyclesandhockey.com/product/reid-x-trail-397971-1.htm": {
-      "score": 1,
-      "verdict": "reject",
-      "reason": "Reid is not a reputable brand (not in Tier 1, 2, or 3), and the bike has a 3x drivetrain (Shimano triple 24-speed), which is outdated and explicitly rejected per requirements.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T20:55:15.663289+00:00",
-      "eval_version": 2
-    },
-    "https://www.ddbicyclesandhockey.com/product/liv-tempt-4-404795-1.htm": {
-      "score": 5,
-      "verdict": "fair",
-      "reason": "Liv Tempt 4 is Tier 3 (acceptable if discounted), local pickup at buyer's location is perfect, but the Small 27.5\" option is confirmed and priced well vs. MSRP ($600 vs. $630); however, Medium/Large variants are 29\", which breaks the 27.5\"/650b requirement for those sizes\u2014verify in-store that Small 27.5\" is in stock and the mechanical disc brakes + 1x8 drivetrain are acceptable for the budget.",
-      "reject": false,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T20:55:15.663289+00:00",
-      "eval_version": 2
-    },
-    "https://www.ddbicyclesandhockey.com/product/reid-x-trail-389007-1.htm": {
-      "score": 2,
-      "verdict": "reject",
-      "reason": "Reid is not a reputable MTB brand (not in Tier 1-3), and the 3x24-speed drivetrain (Shimano triple crankset) violates the hard requirement against 3x systems; mechanical disc brakes are acceptable but the outdated drivetrain and unknown brand combination makes this poor value at $649.99.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T20:55:15.663289+00:00",
-      "eval_version": 2
-    },
-    "https://www.ddbicyclesandhockey.com/product/giant-roam-2-1195075-1.htm": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Giant Roam 2 is a gravel/hybrid bike (700c wheels, flat handlebars, fitness geometry) not a mountain bike; does not meet hardtail MTB requirement.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T20:55:15.663289+00:00",
-      "eval_version": 2
-    },
-    "https://www.villagebikeshop.com/product/liv-bliss-27.5-406493-1.htm": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Liv Bliss has 3x7 drivetrain (Shimano Tourney 3x7) and linear-pull rim brakes, both of which are hard rejections per requirements\u2014this bike does not meet minimum component specs.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T20:55:54.898725+00:00",
-      "eval_version": 2
-    },
-    "https://www.villagebikeshop.com/product/giant-roam-2-1195075-1.htm": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Giant Roam 2 is a gravel/hybrid bike with 700c wheels and 1x10 drivetrain (CUES), not a mountain bike; fails wheel-size requirement (700c \u2260 27.5\"/650b).",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T20:55:54.898725+00:00",
-      "eval_version": 2
-    },
-    "https://www.villagebikeshop.com/product/diamondback-mason-1-381950-1.htm": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "27.5+ Plus wheels (3.0\" tire clearance) fail the hard requirement for standard 27.5\" wheels; Plus geometry is incompatible with this rider's intended use and bike path/light trail needs.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-26T20:55:54.898725+00:00",
+      "cached_at": "2026-12-11T05:15:59.925932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/377674147331": {
@@ -6229,52 +5689,7 @@
       "reason": "pickup-only item in Orlando, Florida (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-26T20:56:04.050139+00:00",
-      "eval_version": 2
-    },
-    "https://www.specialized.com/us/en/shop/bikes/mountain-bikes/trail-bikes/rockhopper": {
-      "score": 5,
-      "verdict": "fair",
-      "reason": "Tier 1 Specialized Rockhopper is an excellent bike for this rider, but at $749.99 it's at the top of the acceptable stretch\u2014verify that Small/27.5\" is available and confirm the exact spec (drivetrain/brakes) before committing, as the listing lacks critical details.",
-      "reject": false,
-      "size_confirmed": false,
-      "cached_at": "2026-11-26T20:56:22.828080+00:00",
-      "eval_version": 2
-    },
-    "https://www.specialized.com/us/en/rockhopper-sport/p/4263615?color=5479015-4263615": {
-      "score": 5,
-      "verdict": "fair",
-      "reason": "Tier 1 Rockhopper Sport at MSRP is solid spec but not a deal\u2014verify Small/27.5\" availability and confirm fit before purchase, as size is not stated in this listing.",
-      "reject": false,
-      "size_confirmed": false,
-      "cached_at": "2026-11-26T20:56:22.828080+00:00",
-      "eval_version": 2
-    },
-    "https://www.trailheadcycling.com/product/giant-talon-4-1260907-1.htm": {
-      "score": 6,
-      "verdict": "fair",
-      "reason": "Giant Talon 4 is a Tier 2 hardtail with strong specs (27.5\", disc brakes, Shimano drivetrain), price is at the upper end of ideal range, but size and exact specs/year are not confirmed\u2014verify frame size (Small or Medium preferred), wheel size, and brake type (hydraulic vs. mechanical) before purchasing.",
-      "reject": false,
-      "size_confirmed": false,
-      "cached_at": "2026-11-26T20:56:43.520968+00:00",
-      "eval_version": 2
-    },
-    "https://www.trailheadcycling.com/product/marin-bolinas-ridge-2-1255913-1.htm": {
-      "score": 6,
-      "verdict": "fair",
-      "reason": "Marin Bolinas Ridge 2 is a Tier 3 flat-bar adventure/trail bike appropriate for this rider's use case at a solid price ($594 is 15% off $699 MSRP), but frame size and exact spec (drivetrain, brakes, wheel size) are not listed\u2014verify Small/Medium frame, 27.5\" wheels, disc brakes, and 1x drivetrain before purchasing.",
-      "reject": false,
-      "size_confirmed": false,
-      "cached_at": "2026-11-26T20:56:43.520968+00:00",
-      "eval_version": 2
-    },
-    "https://www.trailheadcycling.com/product/marin-wildcat-trail-2-977790-1.htm": {
-      "score": 6,
-      "verdict": "fair",
-      "reason": "Marin Wildcat Trail 2 is a Tier 2 hardtail with solid reputation, price is acceptable at $659, but size availability is not confirmed and full specs (drivetrain/brakes) are not listed\u2014verify frame size (S or M for 5'5\"), wheel size (27.5\"), and that it has hydraulic disc brakes and 1x drivetrain before committing.",
-      "reject": false,
-      "size_confirmed": false,
-      "cached_at": "2026-11-26T20:56:43.520968+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/206729557212": {
@@ -6283,187 +5698,7 @@
       "reason": "pickup-only item in Corona, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-11-27T03:56:39.121611+00:00",
-      "eval_version": 2
-    },
-    "https://88cycling.com/products/uma-gt-jersey-s11-small-white-series": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "This is a cycling jersey, not a mountain bike \u2014 it fails the fundamental requirement of being a bicycle.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T03:59:24.331954+00:00",
-      "eval_version": 2
-    },
-    "https://88cycling.com/products/uma-gt-jersey-s11-s-future-dusk": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "This is a cycling jersey, not a mountain bike \u2014 it fails the fundamental requirement of being a bicycle.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T03:59:24.331954+00:00",
-      "eval_version": 2
-    },
-    "https://88cycling.com/products/uma-gt-jersey-s11-m-bronze-ash": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "This is a cycling jersey/apparel, not a mountain bike; listing fails the core requirement of being a bicycle.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T03:59:24.331954+00:00",
-      "eval_version": 2
-    },
-    "https://88cycling.com/products/mille-gt-jersey-s11-small": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "This is a cycling jersey, not a mountain bike \u2014 it fails the fundamental requirement of being a bicycle.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T03:59:24.331954+00:00",
-      "eval_version": 2
-    },
-    "https://www.craigslist.org/view/d/eaton-rapids-trek-3700-bike/iEh9sD6jCeTt9RG6HHbuu7": {
-      "score": 1,
-      "verdict": "reject",
-      "reason": "Trek 3700 is an entry-level hybrid/comfort bike with rim brakes and 3x drivetrain, not a mountain bike; fails hardtail MTB requirement.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T03:59:39.103633+00:00",
-      "eval_version": 2
-    },
-    "https://www.craigslist.org/view/d/eastpointe-like-new-giant-boulder-se-mt/cNzxi1RCV5hUKb7gKdAyj6": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Giant Boulder is a full-suspension mountain bike, not a hardtail; listing location (Eastpointe, MI) is ~200 miles from East Lansing, exceeding the 100-mile travel radius.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T03:59:39.103633+00:00",
-      "eval_version": 2
-    },
-    "https://www.craigslist.org/view/d/wyoming-trek-marlin/ewftRSejBgAwrfhGs5ejiU": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Wyoming is approximately 1,500+ miles from East Lansing, MI, far exceeding the 100-mile travel radius; listing fails location requirement.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T03:59:39.103633+00:00",
-      "eval_version": 2
-    },
-    "https://www.craigslist.org/view/d/royal-oak-dbr-diamondback-wcf-shimano/eVyviM7aDuTGxDvtKzQom5": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Listing is too sparse to verify critical requirements (frame size, wheel size, model variant); 'Dbr Diamondback WCF' is not a recognized model, and location (Royal Oak, Oakland County, MI) is approximately 70-80 miles from East Lansing but uncertainty on exact address combined with unverified specs makes this unviable.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T03:59:39.103633+00:00",
-      "eval_version": 2
-    },
-    "https://www.craigslist.org/view/d/fraser-trek-3500-series-all-bontrager/aVq8mLNsJSFyXKX94yJHBZ": {
-      "score": 2,
-      "verdict": "skip",
-      "reason": "Trek 3500 is an older steel-frame mountain bike with mechanical 3x drivetrain and rim brakes\u2014fails modern hardtail requirements (aluminum/carbon frame, disc brakes, 1x drivetrain); size and wheel size unknown; price is very low but bike doesn't meet spec standards for a 5'5\" beginner-intermediate rider.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T03:59:39.103633+00:00",
-      "eval_version": 2
-    },
-    "https://www.craigslist.org/view/d/harper-woods-1997-cannondale-silk-path/5cAWeKkpYnQRXC3bcK8EQL": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "1997 Cannondale Silk Path 700 is a road/hybrid bike with 700c wheels and rim brakes, not a 27.5\" hardtail mountain bike; fails multiple hard requirements (wheel size, brake type, bike category).",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T03:59:39.103633+00:00",
-      "eval_version": 2
-    },
-    "https://www.craigslist.org/view/d/ann-arbor-small-gt-outpost-mountain-bike/qw7TBUQFZKos664nUpui1J": {
-      "score": 3,
-      "verdict": "skip",
-      "reason": "GT Outpost is a hybrid/flat-bar adventure bike, not a hardtail mountain bike; wheel size, drivetrain, and brake type are unspecified and uncertain for this model\u2014verify before engaging, but price alone ($175) does not overcome the model mismatch.",
-      "reject": false,
-      "size_confirmed": true,
-      "cached_at": "2026-11-27T03:59:39.103633+00:00",
-      "eval_version": 2
-    },
-    "https://www.craigslist.org/view/d/marshall-cannondale-quick-fatty-cx-mt/jigL86dKUNGqDhD9ogFciA": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Cannondale Quick is a hybrid/fitness bike, not a mountain bike; listing lacks critical specs (frame size, wheel size, drivetrain, brakes) and cannot be verified as meeting hardtail MTB requirements.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T03:59:39.103633+00:00",
-      "eval_version": 2
-    },
-    "https://www.craigslist.org/view/d/roseville-mens-diamondback-axis-xe/vk9bbZVvTYeAcv68xLTQgz": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Listing is essentially empty (only title/price, no specifications provided); cannot verify frame size, wheel size, drivetrain, brakes, or frame material\u2014fails multiple hard requirements.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T03:59:39.103633+00:00",
-      "eval_version": 2
-    },
-    "https://www.craigslist.org/view/d/troy-2021-giant-talon-29er/wbFfQvjJJUnpu4yDHYuGbb": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "29\" wheels do not meet the 27.5\"/650b hard requirement for this rider; Giant Talon 1 in size Medium comes with 29\" wheels, which are too large for a 5'5\" beginner-intermediate rider on neighborhood/light trail use.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T03:59:39.103633+00:00",
-      "eval_version": 2
-    },
-    "https://www.craigslist.org/view/d/ann-arbor-rei-drt-12/eKLrgg3mC3bTECYeE4NJiP": {
-      "score": 6,
-      "verdict": "fair",
-      "reason": "REI Co-op DRT 1.2 is a Tier 2 hardtail with strong spec (hydraulic disc, 1x10 Deore, 27.5\"), price is good at $400, location (Ann Arbor) is within 100 miles of East Lansing, but frame size is not stated\u2014verify Small or Medium before committing, as this is critical for fit on a 5'5\" rider.",
-      "reject": false,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T04:00:05.643594+00:00",
-      "eval_version": 2
-    },
-    "https://www.craigslist.org/view/d/ann-arbor-rei-drt-11-mountain-bike/vLbkdvXNyA971eRNzJw6RG": {
-      "score": 7,
-      "verdict": "good_deal",
-      "reason": "Co-op Cycles DRT 1.1 is a Tier 2 standout (hydraulic brakes, 1x10 Deore, $699 MSRP) at $350 (50% off), located in Ann Arbor (~40 miles from East Lansing), but size is not stated\u2014verify Small/Medium fits before committing.",
-      "reject": false,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T04:00:05.643594+00:00",
-      "eval_version": 2
-    },
-    "https://www.craigslist.org/view/d/stevensville-specialized-stumpjumper/j4AdZpMpoUraDKiDBfEDzV": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "21\" frame is too large for a 5'5\" rider (Medium/Large sizing); Specialized StumpJumper Comp is a full-suspension bike, not a hardtail as required.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-11-27T04:00:05.643594+00:00",
-      "eval_version": 2
-    },
-    "https://www.craigslist.org/view/d/cleveland-fuji-mx-650-bicycle/iByonjMfomfTgXyDgg9EMv": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Fuji MX 650 is a cruiser/comfort bike, not a mountain bike; listing is in Cleveland, OH (outside 100-mile radius from East Lansing, MI); insufficient specs to verify hardtail/disc brakes/frame size.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T04:00:05.643594+00:00",
-      "eval_version": 2
-    },
-    "https://www.craigslist.org/view/d/evanston-trek-6500sl/tBA39EJf6w5Fg9kby7cszS": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Trek 6500SL is a 1990s steel rigid mountain bike (full rigid, not hardtail with suspension fork), does not meet modern hardtail or aluminum frame requirements, and location (Evanston, IL) is approximately 250+ miles from East Lansing, MI, exceeding the 100-mile travel limit.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T04:00:05.643594+00:00",
-      "eval_version": 2
-    },
-    "https://www.craigslist.org/view/d/crown-point-gt-pantera-mountain-bike/pVuh8tdxUWh9ycrk6TyQpY": {
-      "score": 2,
-      "verdict": "skip",
-      "reason": "GT Pantera is a full-suspension mountain bike, not a hardtail; listing lacks critical specs (size, wheel size, drivetrain, brakes) and cannot be verified against requirements.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-11-27T04:00:05.643594+00:00",
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     },
     "https://www.bikemart.com/products/unified-bike-co-racello-deore-12-ship-to-your-door-hardtail": {
@@ -7301,6 +6536,96 @@
       "reject": true,
       "size_confirmed": false,
       "cached_at": "2026-12-10T02:23:52.716349+00:00",
+      "eval_version": 2
+    },
+    "https://www.ebay.com/itm/820464857517": {
+      "score": 0,
+      "verdict": "reject",
+      "reason": "pickup-only item in Newmarket, Ontario (too far)",
+      "reject": true,
+      "size_confirmed": false,
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "eval_version": 2
+    },
+    "https://www.ebay.com/itm/820464813922": {
+      "score": 0,
+      "verdict": "reject",
+      "reason": "pickup-only item in Newmarket, Ontario (too far)",
+      "reject": true,
+      "size_confirmed": false,
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "eval_version": 2
+    },
+    "https://www.ebay.com/itm/820464747639": {
+      "score": 0,
+      "verdict": "reject",
+      "reason": "pickup-only item in Newmarket, Ontario (too far)",
+      "reject": true,
+      "size_confirmed": false,
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "eval_version": 2
+    },
+    "https://www.ebay.com/itm/820464501967": {
+      "score": 0,
+      "verdict": "reject",
+      "reason": "pickup-only item in Newmarket, Ontario (too far)",
+      "reject": true,
+      "size_confirmed": false,
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "eval_version": 2
+    },
+    "https://www.ebay.com/itm/820464446644": {
+      "score": 0,
+      "verdict": "reject",
+      "reason": "pickup-only item in Newmarket, Ontario (too far)",
+      "reject": true,
+      "size_confirmed": false,
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "eval_version": 2
+    },
+    "https://www.ebay.com/itm/820464440673": {
+      "score": 0,
+      "verdict": "reject",
+      "reason": "pickup-only item in Newmarket, Ontario (too far)",
+      "reject": true,
+      "size_confirmed": false,
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "eval_version": 2
+    },
+    "https://www.ebay.com/itm/820464416002": {
+      "score": 0,
+      "verdict": "reject",
+      "reason": "pickup-only item in Newmarket, Ontario (too far)",
+      "reject": true,
+      "size_confirmed": false,
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "eval_version": 2
+    },
+    "https://www.ebay.com/itm/820464392653": {
+      "score": 0,
+      "verdict": "reject",
+      "reason": "pickup-only item in Newmarket, Ontario (too far)",
+      "reject": true,
+      "size_confirmed": false,
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "eval_version": 2
+    },
+    "https://www.ebay.com/itm/920241642833": {
+      "score": 0,
+      "verdict": "reject",
+      "reason": "pickup-only item in Kuna, Idaho (too far)",
+      "reject": true,
+      "size_confirmed": false,
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "eval_version": 2
+    },
+    "https://www.ebay.com/itm/198858063666": {
+      "score": 0,
+      "verdict": "reject",
+      "reason": "pickup-only item in Vancouver, Washington (too far)",
+      "reject": true,
+      "size_confirmed": false,
+      "cached_at": "2026-12-11T05:16:43.309932+00:00",
       "eval_version": 2
     }
   }

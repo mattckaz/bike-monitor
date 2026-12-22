@@ -300,7 +300,7 @@
     "https://www.ebay.com/itm/287803250865",
     "https://www.ebay.com/itm/287805597080"
   ],
-  "last_run": "2026-12-22T03:02:17.244034+00:00",
+  "last_run": "2026-12-22T18:47:11.899497+00:00",
   "deals_found": [
     {
       "title": "Talon 4 (2026)",
@@ -3212,10 +3212,10 @@
   ],
   "source_checks": {
     "The Pro's Closet": {
-      "last_checked": "2026-12-22T02:59:52.990316+00:00",
+      "last_checked": "2026-12-22T18:44:09.549233+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 16,
+      "zero_streak": 17,
       "error": null
     },
     "Jenson USA": {
@@ -3224,42 +3224,42 @@
       "status": "ok"
     },
     "Worldwide Cyclery": {
-      "last_checked": "2026-12-22T03:00:05.669300+00:00",
+      "last_checked": "2026-12-22T18:44:18.330747+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 16,
+      "zero_streak": 17,
       "error": null
     },
     "Fanatik Bike": {
-      "last_checked": "2026-12-22T03:00:06.505837+00:00",
+      "last_checked": "2026-12-22T18:44:19.022108+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 16,
+      "zero_streak": 17,
       "error": null
     },
     "Cambria Bike": {
-      "last_checked": "2026-12-22T03:00:07.285055+00:00",
+      "last_checked": "2026-12-22T18:44:19.523657+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 16,
+      "zero_streak": 17,
       "error": null
     },
     "Bicycle Warehouse": {
-      "last_checked": "2026-12-22T02:59:55.448425+00:00",
-      "count_evaluated": 112,
+      "last_checked": "2026-12-22T18:44:11.589637+00:00",
+      "count_evaluated": 110,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Mike's Bikes": {
-      "last_checked": "2026-12-22T03:00:08.397106+00:00",
+      "last_checked": "2026-12-22T18:44:20.545624+00:00",
       "count_evaluated": 8,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "ERIK'S Bike Shop": {
-      "last_checked": "2026-12-22T03:00:09.353708+00:00",
+      "last_checked": "2026-12-22T18:44:21.175932+00:00",
       "count_evaluated": 10,
       "status": "ok",
       "zero_streak": 0,
@@ -3271,10 +3271,10 @@
       "status": "ok"
     },
     "Velomine": {
-      "last_checked": "2026-12-22T03:00:10.343614+00:00",
+      "last_checked": "2026-12-22T18:44:21.804552+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 16,
+      "zero_streak": 17,
       "error": null
     },
     "Bicycle Blue Book": {
@@ -3293,56 +3293,56 @@
       "status": "ok"
     },
     "Incycle": {
-      "last_checked": "2026-12-22T02:59:57.565261+00:00",
-      "count_evaluated": 38,
+      "last_checked": "2026-12-22T18:44:13.104237+00:00",
+      "count_evaluated": 36,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Colorado Cyclist": {
-      "last_checked": "2026-12-22T02:59:58.709662+00:00",
+      "last_checked": "2026-12-22T18:44:13.992579+00:00",
       "count_evaluated": 22,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "BikesOnline": {
-      "last_checked": "2026-12-22T03:00:00.056338+00:00",
+      "last_checked": "2026-12-22T18:44:14.990435+00:00",
       "count_evaluated": 9,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Kona (Direct)": {
-      "last_checked": "2026-12-22T03:00:02.004351+00:00",
+      "last_checked": "2026-12-22T18:44:15.935084+00:00",
       "count_evaluated": 13,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Fuji (Direct)": {
-      "last_checked": "2026-12-22T03:00:02.198755+00:00",
+      "last_checked": "2026-12-22T18:44:15.983116+00:00",
       "count_evaluated": 0,
       "status": "error",
       "zero_streak": 0,
       "error": "no working Shopify collection found"
     },
     "GT Bicycles (Direct)": {
-      "last_checked": "2026-12-22T03:00:03.716859+00:00",
+      "last_checked": "2026-12-22T18:44:17.115014+00:00",
       "count_evaluated": 2,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Diamondback (Direct)": {
-      "last_checked": "2026-12-22T03:00:04.907028+00:00",
+      "last_checked": "2026-12-22T18:44:17.909810+00:00",
       "count_evaluated": 17,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Ari Bikes": {
-      "last_checked": "2026-12-22T03:00:11.547462+00:00",
+      "last_checked": "2026-12-22T18:44:22.675616+00:00",
       "count_evaluated": 1,
       "status": "ok",
       "zero_streak": 0,
@@ -3364,7 +3364,7 @@
       "status": "ok"
     },
     "Marin": {
-      "last_checked": "2026-12-22T03:00:18.566935+00:00",
+      "last_checked": "2026-12-22T18:44:29.300841+00:00",
       "count_evaluated": 10,
       "status": "ok",
       "zero_streak": 0,
@@ -3383,10 +3383,10 @@
       "status": "error"
     },
     "Pinkbike Deals": {
-      "last_checked": "2026-12-22T03:01:21.724119+00:00",
-      "count_evaluated": 37,
+      "last_checked": "2026-12-22T18:46:20.311423+00:00",
+      "count_evaluated": 0,
       "status": "ok",
-      "zero_streak": 0,
+      "zero_streak": 1,
       "error": null
     },
     "Pinkbike Buy/Sell": {
@@ -3402,14 +3402,14 @@
       "error": null
     },
     "Trailhead Cycling": {
-      "last_checked": "2026-12-22T03:01:33.365869+00:00",
+      "last_checked": "2026-12-22T18:46:31.478446+00:00",
       "count_evaluated": 30,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "88 Cycling": {
-      "last_checked": "2026-12-22T03:01:47.550797+00:00",
+      "last_checked": "2026-12-22T18:46:45.233719+00:00",
       "count_evaluated": 30,
       "status": "ok",
       "zero_streak": 0,
@@ -3423,7 +3423,7 @@
       "error": null
     },
     "Batch Bicycles": {
-      "last_checked": "2026-12-22T03:00:19.994809+00:00",
+      "last_checked": "2026-12-22T18:44:30.102839+00:00",
       "count_evaluated": 12,
       "status": "ok",
       "zero_streak": 0,
@@ -3442,14 +3442,14 @@
       "error": null
     },
     "Giant Clearance": {
-      "last_checked": "2026-12-22T03:01:08.332897+00:00",
+      "last_checked": "2026-12-22T18:45:55.836950+00:00",
       "count_evaluated": 0,
-      "status": "ok",
-      "zero_streak": 2,
-      "error": null
+      "status": "error",
+      "zero_streak": 0,
+      "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.giant-bicycles.com/us/clearance-sale\", waiting until \"domcontentloaded\"\n"
     },
     "Specialized Sale": {
-      "last_checked": "2026-12-22T03:01:15.405963+00:00",
+      "last_checked": "2026-12-22T18:46:14.370909+00:00",
       "count_evaluated": 4,
       "status": "ok",
       "zero_streak": 0,
@@ -3466,8 +3466,8 @@
       "status": "ok"
     },
     "Bike Mart": {
-      "last_checked": "2026-12-22T03:00:16.813667+00:00",
-      "count_evaluated": 144,
+      "last_checked": "2026-12-22T18:44:28.160579+00:00",
+      "count_evaluated": 147,
       "status": "ok",
       "zero_streak": 0,
       "error": null
@@ -3483,7 +3483,7 @@
       "status": "ok"
     },
     "Slickdeals": {
-      "last_checked": "2026-12-22T03:02:17.243910+00:00",
+      "last_checked": "2026-12-22T18:47:11.899406+00:00",
       "count_evaluated": 26,
       "status": "ok",
       "zero_streak": 0,
@@ -3532,31 +3532,31 @@
       "error": null
     },
     "Craigslist (hardtail)": {
-      "last_checked": "2026-12-22T03:01:56.156918+00:00",
+      "last_checked": "2026-12-22T18:46:52.323815+00:00",
       "count_evaluated": 61,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Craigslist (27.5)": {
-      "last_checked": "2026-12-22T03:02:04.668204+00:00",
+      "last_checked": "2026-12-22T18:46:59.303559+00:00",
       "count_evaluated": 23,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Trek Mountain": {
-      "last_checked": "2026-12-22T03:01:02.667837+00:00",
+      "last_checked": "2026-12-22T18:45:08.758781+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 77,
+      "zero_streak": 78,
       "error": null
     },
     "Pinkbike Buy/Sell (hardtail 27.5)": {
-      "last_checked": "2026-12-22T03:01:27.854232+00:00",
+      "last_checked": "2026-12-22T18:46:26.384866+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 8,
+      "zero_streak": 9,
       "error": null
     },
     "Pinkbike Buy/Sell (marlin)": {
@@ -3588,28 +3588,28 @@
       "error": null
     },
     "Craigslist (models)": {
-      "last_checked": "2026-12-22T03:02:13.421709+00:00",
+      "last_checked": "2026-12-22T18:47:06.311264+00:00",
       "count_evaluated": 61,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "D&D Bicycles & Hockey": {
-      "last_checked": "2026-12-22T03:00:30.039107+00:00",
+      "last_checked": "2026-12-22T18:44:38.945919+00:00",
       "count_evaluated": 13,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Village Bike Shop": {
-      "last_checked": "2026-12-22T03:00:41.605625+00:00",
+      "last_checked": "2026-12-22T18:44:49.997149+00:00",
       "count_evaluated": 5,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "eBay API": {
-      "last_checked": "2026-12-22T03:00:46.493238+00:00",
+      "last_checked": "2026-12-22T18:44:52.579403+00:00",
       "count_evaluated": 342,
       "status": "ok",
       "zero_streak": 0,
@@ -7305,6 +7305,15 @@
       "reject": true,
       "size_confirmed": false,
       "cached_at": "2026-12-22T03:01:56.159995+00:00",
+      "eval_version": 2
+    },
+    "https://www.craigslist.org/view/d/wood-dale-specialized-hardrock-sport/4hgXuHfwmC6FMDPpRhp7P4": {
+      "score": 2,
+      "verdict": "skip",
+      "reason": "Listing is incomplete with no specifications, size, condition, or location details provided; Wood Dale location is likely outside 100-mile radius from East Lansing (approximately 180+ miles); cannot verify hard requirements.",
+      "reject": false,
+      "size_confirmed": false,
+      "cached_at": "2026-12-22T18:47:06.314031+00:00",
       "eval_version": 2
     }
   }

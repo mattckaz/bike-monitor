@@ -300,7 +300,7 @@
     "https://www.ebay.com/itm/287803250865",
     "https://www.ebay.com/itm/287805597080"
   ],
-  "last_run": "2026-12-24T02:15:16.056982+00:00",
+  "last_run": "2026-12-24T18:19:56.743602+00:00",
   "deals_found": [
     {
       "title": "Talon 4 (2026)",
@@ -3212,10 +3212,10 @@
   ],
   "source_checks": {
     "The Pro's Closet": {
-      "last_checked": "2026-12-24T02:13:09.169440+00:00",
+      "last_checked": "2026-12-24T18:16:45.431075+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 20,
+      "zero_streak": 21,
       "error": null
     },
     "Jenson USA": {
@@ -3224,42 +3224,42 @@
       "status": "ok"
     },
     "Worldwide Cyclery": {
-      "last_checked": "2026-12-24T02:13:19.326523+00:00",
+      "last_checked": "2026-12-24T18:17:49.969502+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 20,
+      "zero_streak": 21,
       "error": null
     },
     "Fanatik Bike": {
-      "last_checked": "2026-12-24T02:13:19.940212+00:00",
+      "last_checked": "2026-12-24T18:17:50.886638+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 20,
+      "zero_streak": 21,
       "error": null
     },
     "Cambria Bike": {
-      "last_checked": "2026-12-24T02:13:20.566792+00:00",
+      "last_checked": "2026-12-24T18:17:51.651530+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 20,
+      "zero_streak": 21,
       "error": null
     },
     "Bicycle Warehouse": {
-      "last_checked": "2026-12-24T02:13:11.763400+00:00",
+      "last_checked": "2026-12-24T18:17:38.841698+00:00",
       "count_evaluated": 110,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Mike's Bikes": {
-      "last_checked": "2026-12-24T02:13:21.424247+00:00",
+      "last_checked": "2026-12-24T18:17:52.783765+00:00",
       "count_evaluated": 8,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "ERIK'S Bike Shop": {
-      "last_checked": "2026-12-24T02:13:22.061039+00:00",
+      "last_checked": "2026-12-24T18:17:53.681531+00:00",
       "count_evaluated": 10,
       "status": "ok",
       "zero_streak": 0,
@@ -3271,10 +3271,10 @@
       "status": "ok"
     },
     "Velomine": {
-      "last_checked": "2026-12-24T02:13:22.698672+00:00",
+      "last_checked": "2026-12-24T18:17:54.646696+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 20,
+      "zero_streak": 21,
       "error": null
     },
     "Bicycle Blue Book": {
@@ -3293,56 +3293,56 @@
       "status": "ok"
     },
     "Incycle": {
-      "last_checked": "2026-12-24T02:13:13.674079+00:00",
+      "last_checked": "2026-12-24T18:17:41.853625+00:00",
       "count_evaluated": 36,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Colorado Cyclist": {
-      "last_checked": "2026-12-24T02:13:14.521797+00:00",
+      "last_checked": "2026-12-24T18:17:43.230979+00:00",
       "count_evaluated": 22,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "BikesOnline": {
-      "last_checked": "2026-12-24T02:13:15.503028+00:00",
+      "last_checked": "2026-12-24T18:17:44.596888+00:00",
       "count_evaluated": 9,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Kona (Direct)": {
-      "last_checked": "2026-12-24T02:13:16.675319+00:00",
+      "last_checked": "2026-12-24T18:17:46.313274+00:00",
       "count_evaluated": 9,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Fuji (Direct)": {
-      "last_checked": "2026-12-24T02:13:16.842224+00:00",
+      "last_checked": "2026-12-24T18:17:46.486364+00:00",
       "count_evaluated": 0,
       "status": "error",
       "zero_streak": 0,
       "error": "no working Shopify collection found"
     },
     "GT Bicycles (Direct)": {
-      "last_checked": "2026-12-24T02:13:17.998136+00:00",
+      "last_checked": "2026-12-24T18:17:48.097954+00:00",
       "count_evaluated": 2,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Diamondback (Direct)": {
-      "last_checked": "2026-12-24T02:13:18.874625+00:00",
+      "last_checked": "2026-12-24T18:17:49.288518+00:00",
       "count_evaluated": 17,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Ari Bikes": {
-      "last_checked": "2026-12-24T02:13:23.533109+00:00",
+      "last_checked": "2026-12-24T18:17:55.906471+00:00",
       "count_evaluated": 1,
       "status": "ok",
       "zero_streak": 0,
@@ -3364,7 +3364,7 @@
       "status": "ok"
     },
     "Marin": {
-      "last_checked": "2026-12-24T02:13:31.609518+00:00",
+      "last_checked": "2026-12-24T18:18:03.467626+00:00",
       "count_evaluated": 10,
       "status": "ok",
       "zero_streak": 0,
@@ -3383,10 +3383,10 @@
       "status": "error"
     },
     "Pinkbike Deals": {
-      "last_checked": "2026-12-24T02:14:29.327712+00:00",
+      "last_checked": "2026-12-24T18:19:07.451718+00:00",
       "count_evaluated": 0,
-      "status": "ok",
-      "zero_streak": 4,
+      "status": "stale",
+      "zero_streak": 5,
       "error": null
     },
     "Pinkbike Buy/Sell": {
@@ -3402,14 +3402,14 @@
       "error": null
     },
     "Trailhead Cycling": {
-      "last_checked": "2026-12-24T02:14:40.434306+00:00",
+      "last_checked": "2026-12-24T18:19:18.527138+00:00",
       "count_evaluated": 30,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "88 Cycling": {
-      "last_checked": "2026-12-24T02:14:50.934015+00:00",
+      "last_checked": "2026-12-24T18:19:29.422800+00:00",
       "count_evaluated": 30,
       "status": "ok",
       "zero_streak": 0,
@@ -3423,7 +3423,7 @@
       "error": null
     },
     "Batch Bicycles": {
-      "last_checked": "2026-12-24T02:13:32.693710+00:00",
+      "last_checked": "2026-12-24T18:18:05.084705+00:00",
       "count_evaluated": 12,
       "status": "ok",
       "zero_streak": 0,
@@ -3442,14 +3442,14 @@
       "error": null
     },
     "Giant Clearance": {
-      "last_checked": "2026-12-24T02:14:16.658024+00:00",
+      "last_checked": "2026-12-24T18:18:55.299988+00:00",
       "count_evaluated": 0,
       "status": "ok",
-      "zero_streak": 3,
+      "zero_streak": 4,
       "error": null
     },
     "Specialized Sale": {
-      "last_checked": "2026-12-24T02:14:23.154205+00:00",
+      "last_checked": "2026-12-24T18:19:01.492734+00:00",
       "count_evaluated": 4,
       "status": "ok",
       "zero_streak": 0,
@@ -3466,8 +3466,8 @@
       "status": "ok"
     },
     "Bike Mart": {
-      "last_checked": "2026-12-24T02:13:30.517815+00:00",
-      "count_evaluated": 148,
+      "last_checked": "2026-12-24T18:18:01.455915+00:00",
+      "count_evaluated": 151,
       "status": "ok",
       "zero_streak": 0,
       "error": null
@@ -3483,7 +3483,7 @@
       "status": "ok"
     },
     "Slickdeals": {
-      "last_checked": "2026-12-24T02:15:16.056855+00:00",
+      "last_checked": "2026-12-24T18:19:56.743489+00:00",
       "count_evaluated": 26,
       "status": "ok",
       "zero_streak": 0,
@@ -3532,31 +3532,31 @@
       "error": null
     },
     "Craigslist (hardtail)": {
-      "last_checked": "2026-12-24T02:14:58.101063+00:00",
+      "last_checked": "2026-12-24T18:19:36.720997+00:00",
       "count_evaluated": 61,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Craigslist (27.5)": {
-      "last_checked": "2026-12-24T02:15:05.062989+00:00",
+      "last_checked": "2026-12-24T18:19:45.561229+00:00",
       "count_evaluated": 23,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Trek Mountain": {
-      "last_checked": "2026-12-24T02:14:11.632251+00:00",
+      "last_checked": "2026-12-24T18:18:50.014255+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 81,
+      "zero_streak": 82,
       "error": null
     },
     "Pinkbike Buy/Sell (hardtail 27.5)": {
-      "last_checked": "2026-12-24T02:14:35.425394+00:00",
+      "last_checked": "2026-12-24T18:19:13.535374+00:00",
       "count_evaluated": 0,
       "status": "ok",
-      "zero_streak": 1,
+      "zero_streak": 2,
       "error": null
     },
     "Pinkbike Buy/Sell (marlin)": {
@@ -3588,28 +3588,28 @@
       "error": null
     },
     "Craigslist (models)": {
-      "last_checked": "2026-12-24T02:15:12.039914+00:00",
+      "last_checked": "2026-12-24T18:19:52.585536+00:00",
       "count_evaluated": 21,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "D&D Bicycles & Hockey": {
-      "last_checked": "2026-12-24T02:13:41.978021+00:00",
-      "count_evaluated": 13,
+      "last_checked": "2026-12-24T18:18:18.654846+00:00",
+      "count_evaluated": 14,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Village Bike Shop": {
-      "last_checked": "2026-12-24T02:13:53.014253+00:00",
-      "count_evaluated": 4,
+      "last_checked": "2026-12-24T18:18:31.069162+00:00",
+      "count_evaluated": 5,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "eBay API": {
-      "last_checked": "2026-12-24T02:13:55.732586+00:00",
+      "last_checked": "2026-12-24T18:18:34.025125+00:00",
       "count_evaluated": 346,
       "status": "ok",
       "zero_streak": 0,
@@ -3620,136 +3620,127 @@
     "https://bicyclewarehouse.com/products/cypress-2": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Giant Cypress 2 is a hybrid bike, not a hardtail mountain bike; this model does not meet the hardtail-only requirement.",
+      "reason": "Giant Cypress 2 is a hybrid bike (flat-bar comfort/commuter), not a hardtail mountain bike; fails hard requirement for hardtail-only specification.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/quick-2-stepthru": {
       "score": 0,
       "verdict": "reject",
-      "reason": "This is a hybrid commuter bike with 700c wheels, not a mountain bike with 27.5\" wheels; it fails the core requirement for a beginner-intermediate mountain bike for trails.",
+      "reason": "This is a hybrid commuter bike (700c wheels, fitness/commuter category) not a mountain bike; it fails the hard requirement for 27.5\" wheels and hardtail MTB geometry.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/quick-cx-6": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Quick CX 3 is a hybrid/flat-bar commuter bike, not a hardtail mountain bike; fails core requirement of hardtail for trail/mountain use.",
+      "reason": "Quick CX 3 is a hybrid bike (flat-bar commuter/fitness), not a hardtail mountain bike; fails core requirement of hardtail MTB design.",
       "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "size_confirmed": false,
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/specialized-roll-3-0-fitness-road-bike": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Specialized Roll 3.0 is a fitness/hybrid road bike, not a mountain bike; it lacks the hardtail design, knobby tires, and trail capability required for the rider's neighborhood/bike paths/light trails use case.",
+      "reason": "Specialized Roll 3.0 is a fitness/hybrid bike, not a mountain bike\u2014it lacks the hardtail suspension, aggressive geometry, and trail capability required for the rider's intended use on bike paths and light trails.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/2026-roll-3-0-low-entry-bike-pistachio-desert-rose-l-1": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Roll 3.0 is a hybrid commuter bike with upright geometry and comfort focus, not a mountain bike; it lacks the suspension fork, trail-appropriate geometry, and rugged spec required for the rider's intended use on bike paths and light trails.",
+      "reason": "Specialized Roll 3.0 is a hybrid (flat-bar commuter/comfort bike), not a hardtail mountain bike; it does not meet the hardtail requirement for trail/light trail capability.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/2026-roll-3-0": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Specialized Roll 3.0 is a hybrid/comfort bike, not a hardtail mountain bike; fails core requirement.",
+      "reason": "Roll 3.0 is a hybrid comfort bike (flat-bar, upright geometry, fitness-focused), not a hardtail mountain bike; this model does not meet the hardtail requirement.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/rockhopper-sport-2027": {
       "score": 0,
       "verdict": "reject",
-      "reason": "29\" wheels fail hard requirement (must be 27.5\"/650b); Medium size available but Rockhopper Sport 2027 in Medium comes with 29\" wheels, not 27.5\"\u2014reject.",
+      "reason": "29\" wheels fail hard requirement (must be 27.5\"/650b); Medium size available but Rockhopper Sport in Medium pairs with 29\" wheels per Specialized's size-matched geometry.",
       "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "size_confirmed": false,
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/2026-storm-120": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Norco Storm 120 is available only in L, XL, and M\u2014and while M exists, the listing explicitly tags both 27.5\" and 29\" wheels, with size-specific geometry meaning the M likely comes in 29\", which violates the 27.5\"/650b requirement; at $949 this is also above the acceptable stretch budget for a beginner-intermediate rider.",
+      "reason": "Size XL/Large available only\u2014too large for a 5'5\" rider; Medium shown in size list but no wheel-size confirmation for Medium (Norco Storm 120 Medium pairs with 29\" wheels, violating 27.5\" requirement).",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/2025-storm-120": {
-      "score": 2,
+      "score": 0,
       "verdict": "reject",
-      "reason": "Storm 120 is a 29er hardtail; this rider needs 27.5\"/650b wheels per hard requirement. While Norco is Tier 2 and the bike is otherwise sound, the 29\" wheel size makes it unsuitable for a 5'5\" beginner-intermediate rider.",
+      "reason": "Listing shows 29\" wheels as the primary spec (tag: '29er'), which violates the hard requirement for 27.5\"/650b only; Storm 120 is a 29\" hardtail and does not come in 27.5\" regardless of frame size.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/rove-4-2026": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Rove 4 is a hybrid/gravel bike with suspension fork (not hardtail), fails hard requirement for hardtail-only specification.",
+      "reason": "Rove 4 is a gravel/hybrid bike (not a hardtail mountain bike), only Large/Medium/XS available (Medium at 5'5\" is marginal and not ideal for this model class), and exceeds budget at $769.99 for a non-MTB platform.",
       "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "size_confirmed": true,
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/fire-mountain-37": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Only XL and XS sizes available; XS is too small for a 5'5\" rider, and XL is too large. The 29\" wheels on M\u2013XL sizes also violate the 27.5\" requirement. The 8-speed drivetrain is also outdated (should be 1x10 minimum).",
+      "reason": "Only XL and XS sizes available; XS is too small for a 5'5\" rider, and XL is too large. The 29\" wheels on the M-XL sizes also contradict the 27.5\" requirement. Additionally, 8-speed drivetrain is outdated (not 1x) and the brand 'Fire Mountain' by Kona is not a recognized model in Tier 1 or Tier 2\u2014verify legitimacy.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
-      "eval_version": 2
-    },
-    "https://bicyclewarehouse.com/products/quick-4": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "This is a hybrid commuter bike with 700c wheels, V-brakes, and 2x7 drivetrain\u2014not a mountain bike; fails all hard requirements (wheel size, brake type, drivetrain, hardtail geometry).",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/quick-3": {
       "score": 0,
       "verdict": "reject",
-      "reason": "This is a hybrid bike (fitness/commuter), not a mountain bike; it has 700c road wheels, not 27.5\" mountain bike wheels; and it fails the hard requirement for MTB wheel size and type.",
+      "reason": "This is a hybrid commuter bike (700c wheels, fitness/commuter category), not a mountain bike; fails hard requirement for 27.5\" wheels and hardtail MTB type.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/quick-3-stepthru": {
       "score": 0,
       "verdict": "reject",
-      "reason": "This is a hybrid commuter bike (700c wheels, fitness/commuting focus), not a mountain bike; it fails the core hard requirement of being a hardtail MTB with 27.5\" wheels for neighborhood/trail riding.",
+      "reason": "This is a hybrid commuter bike (700c wheels, not 27.5\"), not a mountain bike; it fails the hard requirement for 27.5\" wheels and hardtail MTB type.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/quick-2": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Quick 2 is a hybrid fitness bike with 700c wheels, not a 27.5\" hardtail mountain bike; fails core requirements.",
+      "reason": "Quick 2 is a hybrid fitness bike with 700c wheels (road-style), not a mountain bike with 27.5\" wheels; fails hard requirement for wheel size and bike type.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/257663270656": {
@@ -3764,10 +3755,10 @@
     "https://bicyclewarehouse.com/products/tempt-2": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Listing states 'Hardtail 29' and indicates wheel size is 29-inch for the frame sizes available (Small and Medium both appear to be 29-inch models), which violates the 27.5\"/650b requirement; Liv Tempt 2 also typically comes in 29-inch for most sizes, making it incompatible with this rider's needs.",
+      "reason": "Listing states '29-inch' wheels as the wheel size option, which violates the hard requirement for 27.5\"/650b wheels only; Liv Tempt is available in 27.5\" for Small sizes but this listing explicitly advertises 29\" and does not confirm that a 27.5\" Small is in stock.",
       "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "size_confirmed": false,
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/407308119086": {
@@ -3791,190 +3782,190 @@
     "https://bicyclewarehouse.com/products/rockhopper-sport-2026": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Listing shows only L, M, XL sizes available in stock; the XS 27.5\" variant mentioned in specs is not available for purchase, leaving only 29\" wheel options (M, L, XL), which violates the 27.5\" requirement.",
+      "reason": "Medium and Large sizes available, but XS size listed indicates Small (27.5\") not in stock; Medium Rockhopper Sport is 29\" wheels per Specialized's size pairing, violating the 27.5\"/650b requirement.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/trail-women-s-8": {
       "score": 2,
       "verdict": "reject",
-      "reason": "Cannondale Trail Women's 8 has a 7-speed 2x drivetrain (double chainring), which violates the 1x-only requirement; additionally, size is unknown and cannot be verified for a 5'5\" rider.",
+      "reason": "Cannondale Trail Women's 8 has 7-speed drivetrain with double chainring (3x equivalent outdated setup), mechanical disc brakes only, and size/wheel specification unknown\u2014fails drivetrain requirement (no 1x) and size cannot be confirmed; at $699 this does not justify the inferior spec.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/sirrus-x-3-0-step-through-2025": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Sirrus X is a hybrid commuter bike, not a mountain bike; this listing does not meet the hardtail mountain bike requirement for neighborhood/bike paths/light trails use.",
+      "reason": "Sirrus X 3.0 is a hybrid fitness/comfort bike, not a hardtail mountain bike; the step-through geometry and pavement-focused design do not meet the hardtail requirement for neighborhood/light trail riding.",
       "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "size_confirmed": false,
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/roam-4-2026": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Roam 4 is a hybrid/commuter bike with suspension fork, not a hardtail mountain bike; fails core hard requirement for hardtail-only specification.",
+      "reason": "Roam 4 is a hybrid/gravel bike with suspension fork, not a hardtail mountain bike; fails core hard requirement of hardtail-only specification.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/sirrus-x-3-0-2025": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Sirrus X 3.0 is a hybrid (flat-bar comfort bike), not a hardtail mountain bike; only Large/XL sizes available (too big for 5'5\" rider); fails hard requirement for bike type and frame size.",
+      "reason": "Only Large and XL sizes available; rider at 5'5\" requires Small or Medium frame, and this hybrid (not hardtail mountain bike) does not meet the core requirement for a beginner-intermediate mountain bike.",
       "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "size_confirmed": false,
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/roll-2-0-2026": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Roll 2.0 is a hybrid fitness bike, not a hardtail mountain bike\u2014fails the core requirement for MTB use on trails.",
+      "reason": "Specialized Roll 2.0 is a hybrid fitness/commuter bike, not a mountain bike\u2014it lacks front suspension (hardtail requirement) and is designed for paved/dirt roads, not trails appropriate for a beginner-intermediate MTB rider.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/adventure-2": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Adventure 2 is a hybrid/comfort bike with 7-speed drivetrain and cable-actuated disc brakes, not a hardtail mountain bike; fails core requirements for intended use (neighborhood/trails) and spec (3x equivalent drivetrain, wrong bike category).",
+      "reason": "Adventure 2 is a hybrid/comfort city bike with 7-speed drivetrain and suspension fork, not a hardtail mountain bike; fails multiple hard requirements (hybrid type, 3x-equivalent gearing, suspension fork instead of rigid rear).",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/flourish-disc-4": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Flourish Disc 3 is a hybrid/comfort bike (step-through cruiser), not a hardtail mountain bike; fails core requirement for hardtail MTB.",
+      "reason": "Flourish Disc 3 is a hybrid/comfort bike, not a hardtail mountain bike; it does not meet the hardtail-only requirement and is unsuitable for the rider's intended use (neighborhood/bike paths/light trails on a mountain bike).",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/escape-disc-4": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Escape Disc 4 is a hybrid commuter bike with 700c wheels, not a 27.5\" hardtail mountain bike\u2014fails wheel size and bike type requirements.",
+      "reason": "Escape Disc 4 is a hybrid commuter bike with 700c wheels, not a hardtail mountain bike with 27.5\" wheels; fails hard requirements for intended use (neighborhood/bike paths/light trails on a teenage MTB budget).",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/roll-2-0-low-entry-2026": {
       "score": 1,
       "verdict": "reject",
-      "reason": "Specialized Roll 2.0 is a hybrid commuter bike, not a mountain bike hardtail\u2014it lacks the trail capability, suspension fork, and proper MTB geometry required for the rider's intended use on bike paths and light trails.",
+      "reason": "Roll 2.0 is a hybrid commuter bike, not a mountain bike\u2014wrong category entirely for trail/neighborhood use; also lacks suspension fork and has a geometry optimized for comfort/upright riding, not off-road capability.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/sirrus-x-2-0-step-through-2025": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Sirrus X 2.0 is a hybrid commuter bike, not a mountain bike; lacks knobby tires and trail geometry required for the buyer's use case (neighborhood/bike paths/light trails on a MTB)",
+      "reason": "Sirrus X 2.0 is a hybrid/urban commuter bike, not a mountain bike; this listing does not meet the hardtail MTB requirement and is categorically unsuitable for the rider's stated use case (trails/bike paths).",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/makena-1": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Makena is a youth/kids bike with 20\" wheels, not a 27.5\" hardtail for a teenage rider; fails hard requirement on wheel size and intended use case.",
+      "reason": "20\" wheels (youth bike) fail the hard requirement for 27.5\"/650b wheels; this bike is designed for children, not a 5'5\" teenage rider.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/treadwell-1-low-stepthru": {
       "score": 2,
       "verdict": "reject",
-      "reason": "Treadwell 1 is a hybrid/comfort bike (upright, wide tires, casual geometry), not a hardtail mountain bike; lacks trail capability and suspension fork required for the rider's intended use.",
+      "reason": "Cannondale Treadwell is a hybrid/city bike, not a mountain bike hardtail\u2014wrong category for trail/neighborhood use despite correct wheel size and brakes; at $899 it is overpriced for a non-MTB.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/quick-4-stepthru": {
       "score": 0,
       "verdict": "reject",
-      "reason": "This is a hybrid commuter bike with 700c wheels, rim brakes, and a 3x21-speed drivetrain\u2014it fails multiple hard requirements (not a mountain bike, wrong wheel size, wrong brake type, outdated drivetrain), making it unsuitable for the intended use case of neighborhood/bike paths/light trails.",
+      "reason": "Fails multiple hard requirements: hybrid bike (not hardtail MTB), 700c wheels (not 27.5\"), rim brakes (not disc), and 3x drivetrain (outdated 21-speed).",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/escape-disc-2": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Giant Escape Disc 2 is a hybrid commuter bike with 700c wheels, not a mountain bike; fails hard requirement for 27.5\" wheels and hardtail MTB category.",
+      "reason": "Giant Escape Disc 2 is a hybrid commuter bike with 700c wheels, not a mountain bike with 27.5\" wheels; fails hard requirements for wheel size and bike category.",
       "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "size_confirmed": true,
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/alight-disc-2": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Alight Disc 2 is a hybrid bike (comfort/commuter class), not a mountain bike; lacks required mountain bike drivetrain and suspension architecture for the intended use case of neighborhood/bike paths/light trails.",
+      "reason": "Alight Disc 2 is a hybrid comfort bike, not a mountain bike; it lacks the hardtail MTB geometry, appropriate drivetrain, and suspension fork required for this rider's intended use on trails.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/roam-2-2026": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Roam 2 is a hybrid bike with suspension fork, not a hardtail mountain bike; fails hard requirement for hardtail-only specification.",
+      "reason": "GIANT Roam 2 is a hybrid/gravel bike with suspension fork, not a hardtail MTB; fails the hardtail-only requirement and use case.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/alight-stagger-4": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Alight Stagger 4 is a hybrid commuter bike, not a mountain bike; lacks suspension fork, disc brakes, and trail-oriented geometry required for the rider's intended use.",
+      "reason": "Alight Stagger 4 is a hybrid commuter bike, not a hardtail mountain bike; fails hard requirement for hardtail MTB design.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/vida-low-step": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Giant Vida is a hybrid commuter bike, not a hardtail mountain bike; fails core requirement for MTB hardtail use case.",
+      "reason": "Giant Vida Low-Step is a hybrid commuter bike, not a hardtail mountain bike; fails the hardtail requirement and is unsuitable for the rider's intended use (neighborhood/bike paths/light trails on a mountain bike).",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/rove-2": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Rove 2 is a Liv hybrid (flat-bar adventure/urban bike), not a mountain bike hardtail; it lacks the geometry, tire clearance, and trail capability required for the rider's intended use on neighborhood/bike paths/light trails.",
+      "reason": "The Rove 2 is a hybrid/gravel bike, not a mountain bike hardtail\u2014it lacks the rigid rear suspension requirement and is outside the intended use case for neighborhood/trail riding on a beginner-intermediate MTB platform.",
       "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "size_confirmed": true,
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/roll-2-0": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Roll 2.0 is a hybrid fitness/commuter bike, not a mountain bike; this listing does not meet the hardtail MTB requirement.",
+      "reason": "Specialized Roll 2.0 is a hybrid fitness/commuter bike, not a mountain bike hardtail\u2014fails core hard requirement for intended use case.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/roll-2-0-low-entry": {
@@ -3983,7 +3974,7 @@
       "reason": "Roll 2.0 is a hybrid fitness/commuter bike, not a hardtail mountain bike; fails core requirement.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-10T02:21:06.321387+00:00",
+      "cached_at": "2026-12-24T18:16:48.454194+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/roll-2-0-4263358": {
@@ -5957,31 +5948,13 @@
       "cached_at": "2026-12-23T01:58:16.550377+00:00",
       "eval_version": 2
     },
-    "https://www.ebay.com/itm/377718912593": {
-      "score": 7,
-      "verdict": "good_deal",
-      "reason": "Tier 2 Cannondale Cujo 1 (2019) in Medium with 27.5\", hydraulic disc brakes, and Shimano SLX 1x11 is solid spec; $800 used is fair-to-good for this model, but $1070 total with shipping is steep\u2014verify condition before committing, and confirm 700C notation doesn't indicate road wheels (spec sheet says 27.5\", so likely data entry error).",
-      "reject": false,
-      "size_confirmed": true,
-      "cached_at": "2026-12-10T02:22:57.856731+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/407422633619": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Atlanta, Georgia (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-10T02:22:57.856731+00:00",
-      "eval_version": 2
-    },
     "https://www.craigslist.org/view/d/london-infinity-hardtail-21-speed/1o6dYKtbAytwfyBvWShRh2": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Infinity is an unknown/unrecognized brand (not a reputable Tier 1/2 manufacturer), and 21-speed drivetrain indicates a 3x system which is outdated and explicitly rejected per requirements.",
+      "reason": "Infinity is an unknown/unverifiable brand not in Tier 1/2/3; 21-speed drivetrain is a 3x system (outdated, fails requirement); size and wheel size not stated; location (London) is outside 100-mile pickup radius from East Lansing, MI.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-10T02:23:52.716349+00:00",
+      "cached_at": "2026-12-24T18:19:36.723836+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/820464857517": {

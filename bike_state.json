@@ -300,7 +300,7 @@
     "https://www.ebay.com/itm/287803250865",
     "https://www.ebay.com/itm/287805597080"
   ],
-  "last_run": "2026-12-25T02:10:55.265387+00:00",
+  "last_run": "2026-12-25T18:21:49.967612+00:00",
   "deals_found": [
     {
       "title": "Talon 4 (2026)",
@@ -3212,10 +3212,10 @@
   ],
   "source_checks": {
     "The Pro's Closet": {
-      "last_checked": "2026-12-25T02:08:47.355281+00:00",
+      "last_checked": "2026-12-25T18:17:49.129791+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 22,
+      "zero_streak": 23,
       "error": null
     },
     "Jenson USA": {
@@ -3224,42 +3224,42 @@
       "status": "ok"
     },
     "Worldwide Cyclery": {
-      "last_checked": "2026-12-25T02:08:58.085837+00:00",
+      "last_checked": "2026-12-25T18:18:37.503876+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 22,
+      "zero_streak": 23,
       "error": null
     },
     "Fanatik Bike": {
-      "last_checked": "2026-12-25T02:08:58.668240+00:00",
+      "last_checked": "2026-12-25T18:18:38.539684+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 22,
+      "zero_streak": 23,
       "error": null
     },
     "Cambria Bike": {
-      "last_checked": "2026-12-25T02:08:59.068873+00:00",
+      "last_checked": "2026-12-25T18:18:39.205989+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 22,
+      "zero_streak": 23,
       "error": null
     },
     "Bicycle Warehouse": {
-      "last_checked": "2026-12-25T02:08:49.981113+00:00",
+      "last_checked": "2026-12-25T18:17:57.866402+00:00",
       "count_evaluated": 110,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Mike's Bikes": {
-      "last_checked": "2026-12-25T02:09:00.877395+00:00",
+      "last_checked": "2026-12-25T18:18:40.505503+00:00",
       "count_evaluated": 8,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "ERIK'S Bike Shop": {
-      "last_checked": "2026-12-25T02:09:01.487543+00:00",
+      "last_checked": "2026-12-25T18:18:48.670545+00:00",
       "count_evaluated": 10,
       "status": "ok",
       "zero_streak": 0,
@@ -3271,10 +3271,10 @@
       "status": "ok"
     },
     "Velomine": {
-      "last_checked": "2026-12-25T02:09:02.070167+00:00",
+      "last_checked": "2026-12-25T18:18:49.549307+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 22,
+      "zero_streak": 23,
       "error": null
     },
     "Bicycle Blue Book": {
@@ -3293,56 +3293,56 @@
       "status": "ok"
     },
     "Incycle": {
-      "last_checked": "2026-12-25T02:08:51.912781+00:00",
+      "last_checked": "2026-12-25T18:18:20.255302+00:00",
       "count_evaluated": 36,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Colorado Cyclist": {
-      "last_checked": "2026-12-25T02:08:52.683946+00:00",
+      "last_checked": "2026-12-25T18:18:26.656834+00:00",
       "count_evaluated": 22,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "BikesOnline": {
-      "last_checked": "2026-12-25T02:08:54.154310+00:00",
+      "last_checked": "2026-12-25T18:18:29.731023+00:00",
       "count_evaluated": 9,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Kona (Direct)": {
-      "last_checked": "2026-12-25T02:08:55.254537+00:00",
+      "last_checked": "2026-12-25T18:18:33.849693+00:00",
       "count_evaluated": 9,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Fuji (Direct)": {
-      "last_checked": "2026-12-25T02:08:55.422902+00:00",
+      "last_checked": "2026-12-25T18:18:34.061794+00:00",
       "count_evaluated": 0,
       "status": "error",
       "zero_streak": 0,
       "error": "no working Shopify collection found"
     },
     "GT Bicycles (Direct)": {
-      "last_checked": "2026-12-25T02:08:56.480381+00:00",
+      "last_checked": "2026-12-25T18:18:35.758891+00:00",
       "count_evaluated": 2,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Diamondback (Direct)": {
-      "last_checked": "2026-12-25T02:08:57.605889+00:00",
+      "last_checked": "2026-12-25T18:18:36.886048+00:00",
       "count_evaluated": 17,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Ari Bikes": {
-      "last_checked": "2026-12-25T02:09:02.829026+00:00",
+      "last_checked": "2026-12-25T18:18:50.726052+00:00",
       "count_evaluated": 1,
       "status": "ok",
       "zero_streak": 0,
@@ -3364,7 +3364,7 @@
       "status": "ok"
     },
     "Marin": {
-      "last_checked": "2026-12-25T02:09:09.838998+00:00",
+      "last_checked": "2026-12-25T18:19:03.522390+00:00",
       "count_evaluated": 10,
       "status": "ok",
       "zero_streak": 0,
@@ -3383,10 +3383,10 @@
       "status": "error"
     },
     "Pinkbike Deals": {
-      "last_checked": "2026-12-25T02:10:09.297201+00:00",
+      "last_checked": "2026-12-25T18:20:58.691255+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 6,
+      "zero_streak": 7,
       "error": null
     },
     "Pinkbike Buy/Sell": {
@@ -3402,14 +3402,14 @@
       "error": null
     },
     "Trailhead Cycling": {
-      "last_checked": "2026-12-25T02:10:20.414188+00:00",
+      "last_checked": "2026-12-25T18:21:14.194831+00:00",
       "count_evaluated": 30,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "88 Cycling": {
-      "last_checked": "2026-12-25T02:10:30.540925+00:00",
+      "last_checked": "2026-12-25T18:21:24.831559+00:00",
       "count_evaluated": 30,
       "status": "ok",
       "zero_streak": 0,
@@ -3423,7 +3423,7 @@
       "error": null
     },
     "Batch Bicycles": {
-      "last_checked": "2026-12-25T02:09:10.898803+00:00",
+      "last_checked": "2026-12-25T18:19:05.241405+00:00",
       "count_evaluated": 12,
       "status": "ok",
       "zero_streak": 0,
@@ -3442,14 +3442,14 @@
       "error": null
     },
     "Giant Clearance": {
-      "last_checked": "2026-12-25T02:09:56.012724+00:00",
+      "last_checked": "2026-12-25T18:20:46.756266+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 5,
+      "zero_streak": 6,
       "error": null
     },
     "Specialized Sale": {
-      "last_checked": "2026-12-25T02:10:03.345716+00:00",
+      "last_checked": "2026-12-25T18:20:52.715479+00:00",
       "count_evaluated": 4,
       "status": "ok",
       "zero_streak": 0,
@@ -3466,7 +3466,7 @@
       "status": "ok"
     },
     "Bike Mart": {
-      "last_checked": "2026-12-25T02:09:08.708247+00:00",
+      "last_checked": "2026-12-25T18:19:01.710514+00:00",
       "count_evaluated": 150,
       "status": "ok",
       "zero_streak": 0,
@@ -3483,7 +3483,7 @@
       "status": "ok"
     },
     "Slickdeals": {
-      "last_checked": "2026-12-25T02:10:55.265287+00:00",
+      "last_checked": "2026-12-25T18:21:49.967480+00:00",
       "count_evaluated": 26,
       "status": "ok",
       "zero_streak": 0,
@@ -3532,31 +3532,31 @@
       "error": null
     },
     "Craigslist (hardtail)": {
-      "last_checked": "2026-12-25T02:10:37.540391+00:00",
+      "last_checked": "2026-12-25T18:21:32.093725+00:00",
       "count_evaluated": 61,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Craigslist (27.5)": {
-      "last_checked": "2026-12-25T02:10:44.505407+00:00",
+      "last_checked": "2026-12-25T18:21:39.076275+00:00",
       "count_evaluated": 23,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Trek Mountain": {
-      "last_checked": "2026-12-25T02:09:51.204728+00:00",
+      "last_checked": "2026-12-25T18:20:41.561234+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 83,
+      "zero_streak": 84,
       "error": null
     },
     "Pinkbike Buy/Sell (hardtail 27.5)": {
-      "last_checked": "2026-12-25T02:10:15.389677+00:00",
-      "count_evaluated": 0,
+      "last_checked": "2026-12-25T18:21:09.345653+00:00",
+      "count_evaluated": 20,
       "status": "ok",
-      "zero_streak": 3,
+      "zero_streak": 0,
       "error": null
     },
     "Pinkbike Buy/Sell (marlin)": {
@@ -3588,29 +3588,29 @@
       "error": null
     },
     "Craigslist (models)": {
-      "last_checked": "2026-12-25T02:10:51.481785+00:00",
+      "last_checked": "2026-12-25T18:21:46.083829+00:00",
       "count_evaluated": 23,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "D&D Bicycles & Hockey": {
-      "last_checked": "2026-12-25T02:09:22.015041+00:00",
+      "last_checked": "2026-12-25T18:19:18.313015+00:00",
       "count_evaluated": 13,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Village Bike Shop": {
-      "last_checked": "2026-12-25T02:09:32.377071+00:00",
+      "last_checked": "2026-12-25T18:19:30.617800+00:00",
       "count_evaluated": 4,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "eBay API": {
-      "last_checked": "2026-12-25T02:09:35.065888+00:00",
-      "count_evaluated": 347,
+      "last_checked": "2026-12-25T18:20:25.721336+00:00",
+      "count_evaluated": 345,
       "status": "ok",
       "zero_streak": 0,
       "error": null
@@ -3749,7 +3749,7 @@
       "reason": "pickup-only item in Waunakee, Wisconsin (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/tempt-2": {
@@ -3767,7 +3767,7 @@
       "reason": "pickup-only item in Lakewood, Washington (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/198624438549": {
@@ -3776,7 +3776,7 @@
       "reason": "pickup-only item in Vancouver, Washington (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/rockhopper-sport-2026": {
@@ -3978,12 +3978,12 @@
       "eval_version": 2
     },
     "https://www.incycle.com/products/roll-2-0-4263358": {
-      "score": 0,
+      "score": 1,
       "verdict": "reject",
-      "reason": "Specialized Roll 2.0 is a fitness/commuter bike (700C wheels, upright geometry, comfort focus), not a mountain bike\u2014fails hard requirement for 27.5\" hardtail MTB.",
+      "reason": "Specialized Roll 2.0 is a hybrid/commuter bike with upright geometry and 650b wheels, NOT a hardtail mountain bike; this model is designed for paved/urban riding, not neighborhood trails or light MTB use\u2014fails the core requirement of being an appropriate MTB for the intended use case.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-11T05:14:55.068495+00:00",
+      "cached_at": "2026-12-25T18:18:00.282126+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/820281414254": {
@@ -3992,16 +3992,7 @@
       "reason": "pickup-only item in Mableton, Georgia (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/198660933789": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Vancouver, Washington (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/257663271484": {
@@ -4010,7 +4001,7 @@
       "reason": "pickup-only item in Waunakee, Wisconsin (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/127632279627": {
@@ -4019,16 +4010,7 @@
       "reason": "pickup-only item in Braila (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/366795372111": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in New Orleans, Louisiana (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/407345471299": {
@@ -4037,7 +4019,7 @@
       "reason": "pickup-only item in New Paltz, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/198777738962": {
@@ -4046,7 +4028,7 @@
       "reason": "pickup-only item in Ontario, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/227593341753": {
@@ -4055,7 +4037,7 @@
       "reason": "pickup-only item in Plainview, Texas (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/920094997554": {
@@ -4064,7 +4046,7 @@
       "reason": "pickup-only item in Miami, Florida (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/168828879055": {
@@ -4073,7 +4055,7 @@
       "reason": "pickup-only item in Hyde Park, Massachusetts (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/327423689008": {
@@ -4082,16 +4064,7 @@
       "reason": "pickup-only item in Thousand Oaks, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/820276968405": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Seagoville, Texas (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/860058547345": {
@@ -4100,7 +4073,7 @@
       "reason": "pickup-only item in Highland Mills, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/227555804393": {
@@ -4109,7 +4082,7 @@
       "reason": "pickup-only item in South Yarmouth, Massachusetts (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/206599252647": {
@@ -4118,7 +4091,7 @@
       "reason": "pickup-only item in Denver, Colorado (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/147612779233": {
@@ -4127,7 +4100,7 @@
       "reason": "pickup-only item in Marble, North Carolina (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/158337819261": {
@@ -4136,7 +4109,7 @@
       "reason": "pickup-only item in Neptune, New Jersey (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/128094042117": {
@@ -4145,7 +4118,7 @@
       "reason": "pickup-only item in Jamaica, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/398401750087": {
@@ -4154,25 +4127,7 @@
       "reason": "pickup-only item in Louisville, Kentucky (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/168689418565": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Brooklyn, New York (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/398394563807": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Clermont, Florida (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/267748511112": {
@@ -4181,7 +4136,7 @@
       "reason": "pickup-only item in Waunakee, Wisconsin (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/128156343332": {
@@ -4190,7 +4145,7 @@
       "reason": "pickup-only item in Lynn, Massachusetts (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/147641216351": {
@@ -4199,7 +4154,7 @@
       "reason": "pickup-only item in La Grange, Kentucky (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/227519044685": {
@@ -4208,7 +4163,7 @@
       "reason": "pickup-only item in Miami, Florida (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/257728063083": {
@@ -4217,7 +4172,7 @@
       "reason": "pickup-only item in New York, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/188887068385": {
@@ -4226,7 +4181,7 @@
       "reason": "pickup-only item in Vancouver, Washington (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/206535927311": {
@@ -4235,7 +4190,7 @@
       "reason": "pickup-only item in Gorham, Maine (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/820070574168": {
@@ -4244,7 +4199,7 @@
       "reason": "pickup-only item in Geneseo, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/278327396232": {
@@ -4253,7 +4208,7 @@
       "reason": "pickup-only item in Pompano Beach, Florida (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/287552942034": {
@@ -4262,7 +4217,7 @@
       "reason": "pickup-only item in Petaluma, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/318792820898": {
@@ -4271,7 +4226,7 @@
       "reason": "pickup-only item in Vacaville, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/407174695002": {
@@ -4280,7 +4235,7 @@
       "reason": "pickup-only item in Morgantown, West Virginia (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/398324228274": {
@@ -4289,34 +4244,7 @@
       "reason": "pickup-only item in Sykesville, Maryland (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/267763894687": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Peoria, Illinois (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/178403845965": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Mechanicsburg, Pennsylvania (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/307122954020": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Plano, Texas (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/168605789118": {
@@ -4325,7 +4253,7 @@
       "reason": "pickup-only item in Brockport, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/227587941183": {
@@ -4334,7 +4262,7 @@
       "reason": "pickup-only item in Manteca, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/318652851091": {
@@ -4343,7 +4271,7 @@
       "reason": "pickup-only item in Coppell, Texas (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/407099168067": {
@@ -4352,7 +4280,7 @@
       "reason": "pickup-only item in Akron, Ohio (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/237149425900": {
@@ -4361,7 +4289,7 @@
       "reason": "pickup-only item in Burke, Virginia (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/178320235048": {
@@ -4370,7 +4298,7 @@
       "reason": "pickup-only item in Charlotte, North Carolina (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/188641810691": {
@@ -4379,7 +4307,7 @@
       "reason": "pickup-only item in Chicago, Illinois (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/198495556213": {
@@ -4388,7 +4316,7 @@
       "reason": "pickup-only item in Denver, Colorado (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/318504684921": {
@@ -4397,7 +4325,7 @@
       "reason": "pickup-only item in Syracuse, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/407022710860": {
@@ -4406,16 +4334,7 @@
       "reason": "pickup-only item in Winchester, Virginia (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/327445316632": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Glendora, California (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/358662059448": {
@@ -4424,7 +4343,7 @@
       "reason": "pickup-only item in Fort Lauderdale, Florida (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/278072222677": {
@@ -4433,7 +4352,7 @@
       "reason": "pickup-only item in Monterey Park, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/406988112656": {
@@ -4442,7 +4361,7 @@
       "reason": "pickup-only item in Martinsburg, West Virginia (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/227371731333": {
@@ -4451,7 +4370,7 @@
       "reason": "pickup-only item in Pomona, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/178184294903": {
@@ -4460,7 +4379,7 @@
       "reason": "pickup-only item in Attica, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/157919912668": {
@@ -4469,16 +4388,7 @@
       "reason": "pickup-only item in Rancho Santa Margarita, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/277996565598": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Cambridge, Maryland (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/306901041457": {
@@ -4487,7 +4397,7 @@
       "reason": "pickup-only item in Trinity, Texas (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/366354899256": {
@@ -4496,7 +4406,7 @@
       "reason": "pickup-only item in Rosemount, Minnesota (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/137229261958": {
@@ -4505,7 +4415,7 @@
       "reason": "pickup-only item in Bristol, Pennsylvania (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/277897210589": {
@@ -4514,7 +4424,7 @@
       "reason": "pickup-only item in Cave Creek, Arizona (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/318102841076": {
@@ -4523,7 +4433,7 @@
       "reason": "pickup-only item in Aurora, Colorado (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/336504820256": {
@@ -4532,7 +4442,7 @@
       "reason": "pickup-only item in Spring, Texas (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/227251696022": {
@@ -4541,7 +4451,7 @@
       "reason": "pickup-only item in Newark, Delaware (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/317857603999": {
@@ -4550,7 +4460,7 @@
       "reason": "pickup-only item in Omagh (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/267568359078": {
@@ -4559,7 +4469,7 @@
       "reason": "pickup-only item in North Easton, Massachusetts (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/198072042999": {
@@ -4568,7 +4478,7 @@
       "reason": "pickup-only item in San Diego, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/389546978514": {
@@ -4577,7 +4487,7 @@
       "reason": "pickup-only item in Bronx, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/157620031335": {
@@ -4586,7 +4496,7 @@
       "reason": "pickup-only item in Clearwater, Florida (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/147055440160": {
@@ -4595,7 +4505,7 @@
       "reason": "pickup-only item in Seattle, Washington (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/376784852719": {
@@ -4604,7 +4514,7 @@
       "reason": "pickup-only item in Greer, South Carolina (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/205909342071": {
@@ -4613,7 +4523,7 @@
       "reason": "pickup-only item in Corona, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/376746396313": {
@@ -4622,7 +4532,7 @@
       "reason": "pickup-only item in Palmdale, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/147384027126": {
@@ -4631,7 +4541,7 @@
       "reason": "pickup-only item in Mechanicsville, Virginia (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/376634623234": {
@@ -4640,7 +4550,7 @@
       "reason": "pickup-only item in Fresno, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/205770782694": {
@@ -4649,7 +4559,7 @@
       "reason": "pickup-only item in Long Valley, New Jersey (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/306533658481": {
@@ -4658,7 +4568,7 @@
       "reason": "pickup-only item in Hershey, Pennsylvania (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/326772027946": {
@@ -4667,7 +4577,7 @@
       "reason": "pickup-only item in Philadelphia, Pennsylvania (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/388961524444": {
@@ -4676,7 +4586,7 @@
       "reason": "pickup-only item in Frederick, Colorado (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/297602041502": {
@@ -4685,7 +4595,7 @@
       "reason": "pickup-only item in Saint Joseph, Missouri (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/157279453590": {
@@ -4694,7 +4604,7 @@
       "reason": "pickup-only item in Maspeth, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/406164709362": {
@@ -4703,7 +4613,7 @@
       "reason": "pickup-only item in Berkeley Heights, New Jersey (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/226925872210": {
@@ -4712,7 +4622,7 @@
       "reason": "pickup-only item in Santa Rosa, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/197598329553": {
@@ -4721,7 +4631,7 @@
       "reason": "pickup-only item in Cottonwood, Arizona (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/306434197359": {
@@ -4730,7 +4640,7 @@
       "reason": "pickup-only item in Renton, Washington (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/177296022086": {
@@ -4739,7 +4649,7 @@
       "reason": "pickup-only item in Mission Viejo, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/317119110780": {
@@ -4748,7 +4658,7 @@
       "reason": "pickup-only item in Glastonbury, Connecticut (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/406068742466": {
@@ -4757,7 +4667,7 @@
       "reason": "pickup-only item in Little Hocking, Ohio (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/357322421540": {
@@ -4766,7 +4676,7 @@
       "reason": "pickup-only item in Saint Paul, Minnesota (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/146710386213": {
@@ -4775,16 +4685,7 @@
       "reason": "pickup-only item in Baton Rouge, Louisiana (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/388653708900": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Bronx, New York (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/197440377648": {
@@ -4793,7 +4694,7 @@
       "reason": "pickup-only item in Denver, Colorado (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/326636453477": {
@@ -4802,7 +4703,7 @@
       "reason": "pickup-only item in El Monte, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/167578244426": {
@@ -4811,7 +4712,7 @@
       "reason": "pickup-only item in Austin, Texas (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/365659232998": {
@@ -4820,7 +4721,7 @@
       "reason": "pickup-only item in North Hollywood, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/226767358475": {
@@ -4829,7 +4730,7 @@
       "reason": "pickup-only item in Santa Rosa, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/376255558319": {
@@ -4838,7 +4739,7 @@
       "reason": "pickup-only item in Oswego, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/316812325971": {
@@ -4847,7 +4748,7 @@
       "reason": "pickup-only item in Sparks, Nevada (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/177078481195": {
@@ -4856,7 +4757,7 @@
       "reason": "pickup-only item in Bayville, New Jersey (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/135724530260": {
@@ -4865,7 +4766,7 @@
       "reason": "pickup-only item in Apex, North Carolina (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/156895565385": {
@@ -4874,7 +4775,7 @@
       "reason": "pickup-only item in Pacifica, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/226683421385": {
@@ -4883,7 +4784,7 @@
       "reason": "pickup-only item in Upland, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/226652576373": {
@@ -4892,7 +4793,7 @@
       "reason": "pickup-only item in Sylmar, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/388026788152": {
@@ -4901,7 +4802,7 @@
       "reason": "pickup-only item in Savannah, Georgia (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/387840897442": {
@@ -4910,16 +4811,7 @@
       "reason": "pickup-only item in Spring Valley, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/396105826983": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Federal Way, Washington (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/316106201635": {
@@ -4928,7 +4820,7 @@
       "reason": "pickup-only item in Colorado Springs, Colorado (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/146301463751": {
@@ -4937,7 +4829,7 @@
       "reason": "pickup-only item in Yorba Linda, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/396043358216": {
@@ -4946,7 +4838,7 @@
       "reason": "pickup-only item in Hanford, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/395990224039": {
@@ -4955,7 +4847,7 @@
       "reason": "pickup-only item in Savannah, Georgia (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/156553470141": {
@@ -4964,7 +4856,7 @@
       "reason": "pickup-only item in El Paso, Texas (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/365223035052": {
@@ -4973,7 +4865,7 @@
       "reason": "pickup-only item in Norristown, Pennsylvania (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/405325379314": {
@@ -4982,7 +4874,7 @@
       "reason": "pickup-only item in Simpsonville, South Carolina (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/356194743367": {
@@ -4991,7 +4883,7 @@
       "reason": "pickup-only item in South Dartmouth, Massachusetts (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/126735784006": {
@@ -5000,16 +4892,7 @@
       "reason": "pickup-only item in Eden Prairie, Minnesota (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/205142664786": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Tracy, California (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/387352120863": {
@@ -5018,7 +4901,7 @@
       "reason": "pickup-only item in Beaverton, Oregon (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/166943988910": {
@@ -5027,7 +4910,7 @@
       "reason": "pickup-only item in Huntington Beach, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/176543003257": {
@@ -5036,7 +4919,7 @@
       "reason": "pickup-only item in Laconia, New Hampshire (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/405178828767": {
@@ -5045,7 +4928,7 @@
       "reason": "pickup-only item in Akron, Ohio (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/196509395872": {
@@ -5054,7 +4937,7 @@
       "reason": "pickup-only item in El Dorado Hills, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/135102587998": {
@@ -5063,7 +4946,7 @@
       "reason": "pickup-only item in Hot Springs National Park, Arkansas (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/364934973545": {
@@ -5072,7 +4955,7 @@
       "reason": "pickup-only item in Mooresville, North Carolina (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/315397827830": {
@@ -5081,7 +4964,7 @@
       "reason": "pickup-only item in Enola, Pennsylvania (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/166689280002": {
@@ -5090,7 +4973,7 @@
       "reason": "pickup-only item in Mesa, Arizona (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/355259705885": {
@@ -5099,7 +4982,7 @@
       "reason": "pickup-only item in West Rutland, Vermont (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/176012935481": {
@@ -5108,7 +4991,7 @@
       "reason": "pickup-only item in Oviedo, Florida (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/195997470653": {
@@ -5117,7 +5000,7 @@
       "reason": "pickup-only item in Galveston, Texas (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/354990625001": {
@@ -5126,7 +5009,7 @@
       "reason": "pickup-only item in Buzzards Bay, Massachusetts (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/266354900108": {
@@ -5135,7 +5018,7 @@
       "reason": "pickup-only item in San Andreas, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/225664010836": {
@@ -5144,7 +5027,7 @@
       "reason": "pickup-only item in Lewisburg, Pennsylvania (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/404363105429": {
@@ -5153,7 +5036,7 @@
       "reason": "pickup-only item in Baltimore, Maryland (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/155467002881": {
@@ -5162,7 +5045,7 @@
       "reason": "pickup-only item in Portland, Oregon (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/314475026726": {
@@ -5171,16 +5054,7 @@
       "reason": "pickup-only item in Gary, Indiana (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/304744960204": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Columbia, Missouri (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/354440158222": {
@@ -5189,7 +5063,7 @@
       "reason": "pickup-only item in Los Angeles, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/115500499752": {
@@ -5198,7 +5072,7 @@
       "reason": "pickup-only item in Los Angeles, California (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/354147347493": {
@@ -5207,7 +5081,7 @@
       "reason": "pickup-only item in Lakewood, Washington (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/255521090580": {
@@ -5216,16 +5090,7 @@
       "reason": "pickup-only item in Bergenfield, New Jersey (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/334388193286": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Rancho Cucamonga, California (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/314824744107": {
@@ -5234,7 +5099,7 @@
       "reason": "pickup-only item in Staten Island, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/124750987986": {
@@ -5243,7 +5108,7 @@
       "reason": "pickup-only item in South Vienna, Ohio (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/306893116750": {
@@ -5252,7 +5117,7 @@
       "reason": "pickup-only item in Woodside, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.craigslist.org/view/d/cincinnati-275-ozark-trail-vibe-speed/h9uo2x3yTMYUZYYqT5ZY8b": {
@@ -5321,352 +5186,316 @@
     "https://bicyclewarehouse.com/products/2025-scene-1": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Norco Scene 1 is a hybrid commuter bike, not a mountain bike hardtail\u2014fails the core requirement for trail-capable hardtail suspension and geometry.",
+      "reason": "Scene 1 is a hybrid commuter bike, not a mountain bike hardtail; lacks the trail-appropriate geometry, suspension fork, and wheel/tire specs required for the rider's intended use.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-11T05:14:46.703357+00:00",
+      "cached_at": "2026-12-25T18:17:51.921851+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/treadwell-4": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Treadwell 2 is a hybrid bike, not a hardtail mountain bike; it does not meet the hard requirement for a hardtail with front suspension.",
+      "reason": "Treadwell 2 is a hybrid bike (flat-bar fitness commuter), not a hardtail mountain bike; fails core requirement of hardtail MTB category.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:14:46.703357+00:00",
+      "cached_at": "2026-12-25T18:17:51.921851+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/treadwell-1": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Cannondale Treadwell 1 is a hybrid/comfort bike with 650b wheels and flat handlebars, not a hardtail mountain bike; this model is designed for paved commuting, not neighborhood/trail riding suitable for a beginner-intermediate MTB rider.",
+      "reason": "Cannondale Treadwell 1 is a hybrid/commuter bike, not a hardtail mountain bike; fails core requirement for the rider's intended use (neighborhood/bike paths/light trails on a MTB).",
       "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:14:46.703357+00:00",
+      "size_confirmed": true,
+      "cached_at": "2026-12-25T18:17:51.921851+00:00",
       "eval_version": 2
     },
     "https://bicyclewarehouse.com/products/dew-dl-37": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Dew is an unknown brand not on reputable tier list, and 29\" wheels fail hard requirement (must be 27.5\"/650b); also no Small size available in stock (only SM and XL, with XS being too small).",
+      "reason": "29\" wheels fail hard requirement (27.5\"/650b only); unknown brand \"Dew\" lacks verifiable tier placement; commuter positioning and XL-only sizing also problematic for this rider.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:14:46.703357+00:00",
-      "eval_version": 2
-    },
-    "https://www.incycle.com/products/rockhopper-sport-kh-4263616": {
-      "score": 5,
-      "verdict": "fair",
-      "reason": "Tier 1 Rockhopper Sport with hydraulic brakes and 1x drivetrain at $849.99 is above the ideal budget ($400\u2013$650) and stretches even the acceptable range ($751\u2013$900); no frame size confirmed in listing, so verify Small/Medium 27.5\" availability before committing\u2014if confirmed as correct size, score improves to 7.",
-      "reject": false,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:14:55.068495+00:00",
+      "cached_at": "2026-12-25T18:17:51.921851+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/specialized-roll-3-0": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Specialized Roll 3.0 is a flat-bar commuter/hybrid bike, not a hardtail mountain bike; fails hardtail requirement.",
+      "reason": "Specialized Roll 3.0 is a flat-bar comfort/commuter bike with 8-speed drivetrain, not a mountain bike; fails hardtail mountain bike requirement and 1x drivetrain requirement.",
       "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:14:55.068495+00:00",
+      "size_confirmed": true,
+      "cached_at": "2026-12-25T18:18:00.282126+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/2025-specialized-sirrus-x-3-0": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Specialized Sirrus X is a fitness/hybrid bike with 700C wheels, not a 27.5\" hardtail mountain bike; only Large and XL sizes available, both too large for 5'5\" rider.",
+      "reason": "Sirrus X is a flat-bar hybrid/fitness bike with 700c wheels, not a 27.5\" hardtail mountain bike; only Large/XL available (too big for 5'5\" rider); fails multiple hard requirements.",
       "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-12-11T05:14:55.068495+00:00",
+      "size_confirmed": false,
+      "cached_at": "2026-12-25T18:18:00.282126+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/specialized-sirrus-x-3-0-step-through": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Sirrus X is a flat-bar hybrid/fitness bike with 700C wheels, not a 27.5\" hardtail mountain bike; fails core hard requirement for wheel size and bike category.",
+      "reason": "Sirrus X is a fitness/commuter hybrid (700C wheels, flat bar), not a mountain bike; fails hardtail MTB requirement and uses 700C tires instead of 27.5\" wheels.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-11T05:14:55.068495+00:00",
+      "cached_at": "2026-12-25T18:18:00.282126+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/2026-specialized-sirrus-x-2-0": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Sirrus X is a hybrid/fitness bike (700C wheels, flat bar, comfort-oriented geometry), not a mountain bike; fails hardtail MTB requirement and 27.5\" wheel requirement.",
+      "reason": "Sirrus X is a hybrid/fitness bike (700C wheels, flat-bar comfort geometry) not a mountain bike; hardtail mountain bikes require 27.5\" wheels and trail-specific geometry.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-11T05:14:55.068495+00:00",
+      "cached_at": "2026-12-25T18:18:00.282126+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/2025-specialized-sirrus-x-2-0-step-through": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Sirrus X is a hybrid/fitness bike (700c wheels, not 27.5\"), not a mountain bike; hardtail mountain bikes require 27.5\" or 650b wheels for this rider.",
+      "reason": "Sirrus X is a fitness/hybrid bike (700C wheels, flat-bar), not a mountain bike; this listing fails the hard requirement for a hardtail MTB with 27.5\" wheels.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-11T05:14:55.068495+00:00",
+      "cached_at": "2026-12-25T18:18:00.282126+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/2026-specialized-hotwalk": {
       "score": 0,
       "verdict": "reject",
-      "reason": "This is a 12-inch wheel kids' balance bike (18 months\u20134 years), not a mountain bike for a teenage rider; fails hard requirements for wheel size (needs 27.5\"), frame size (needs S/M), and use case.",
+      "reason": "This is a toddler balance bike (12\" wheels, ages 18 months\u20134 years), not a mountain bike for a teenage rider; fails all hard requirements (wheel size, frame type, intended user).",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:14:55.068495+00:00",
+      "cached_at": "2026-12-25T18:18:00.282126+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/2026-specialized-roll-2-0": {
       "score": 1,
       "verdict": "reject",
-      "reason": "The Specialized Roll 2.0 is a fitness/commuter bike (upright, comfort-oriented, not a mountain bike), not a hardtail MTB; it fails the core use-case requirement despite having 650b wheels and disc brakes.",
+      "reason": "The Specialized Roll 2.0 is a fitness/commuter bike (upright geometry, comfort focus), not a mountain bike\u2014it fails the hardtail MTB requirement and is unsuitable for trails despite having 650b wheels and mechanical disc brakes.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-11T05:14:55.068495+00:00",
+      "cached_at": "2026-12-25T18:18:00.282126+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/2026-specialized-roll-3-0-low-entry": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Specialized Roll 3.0 is a hybrid/commuter bike with flat bars and upright geometry, not a mountain bike; fails the hardtail MTB requirement.",
+      "reason": "Specialized Roll 3.0 is a hybrid/commuter bike with 650C wheels and 8-speed drivetrain, not a mountain bike; fails hard requirement for hardtail MTB with 1x drivetrain.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-11T05:14:55.068495+00:00",
+      "cached_at": "2026-12-25T18:18:00.282126+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/sirrus-x-2-0-km-4296260": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Sirrus X 2.0 is a fitness/hybrid bike with 700C road wheels, not a mountain bike; fails hard requirement of 27.5\" wheels and appropriate bike type for the rider's intended use.",
+      "reason": "Sirrus X is a hybrid/fitness bike with 700C wheels and flat bars, not a mountain bike; fails hardtail MTB requirement.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-11T05:14:55.068495+00:00",
+      "cached_at": "2026-12-25T18:18:00.282126+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/roll-3-0-4222070": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Roll 3.0 is a flat-bar comfort/commuter bike with 650C wheels and 8-speed drivetrain, not a mountain bike; fails hard requirement for mountain bike type and drivetrain spec.",
+      "reason": "Specialized Roll 3.0 is a flat-bar comfort/commuter bike, not a mountain bike\u2014fails the core requirement for a hardtail MTB with suspension fork.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-11T05:14:55.068495+00:00",
+      "cached_at": "2026-12-25T18:18:00.282126+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/roll-2-0-low-entry-4263359": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Specialized Roll 2.0 is a fitness/commuter bike with upright geometry and 650b tires, not a mountain bike hardtail\u2014fails category requirements entirely.",
+      "reason": "Specialized Roll 2.0 is a fitness/commuter bike (700C wheels), not a mountain bike; fails hard requirement for 27.5\"/650b wheels and hardtail MTB category.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-11T05:14:55.068495+00:00",
+      "cached_at": "2026-12-25T18:18:00.282126+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/sirrus-x-3-0-step-through-4291507": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Sirrus X is a hybrid/flat-bar commuter bike with 700C wheels, not a mountain bike; fails hard requirement of 27.5\" wheels and hardtail MTB category.",
+      "reason": "Sirrus X is a fitness/hybrid bike (700C wheels, upright geometry, pavement-focused), not a mountain bike; fails hard requirement for 27.5\" wheels and hardtail MTB category.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-11T05:14:55.068495+00:00",
+      "cached_at": "2026-12-25T18:18:00.282126+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/2026-specialized-sirrus-x-2-0-step-through": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Sirrus X is a hybrid/fitness bike (700C wheels, flat-bar comfort geometry) not a mountain bike; does not meet hardtail MTB requirement.",
+      "reason": "Sirrus X is a fitness/hybrid bike (700C wheels, upright geometry, flat bar), not a mountain bike; this fails the core requirement of a hardtail MTB for trails.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-11T05:14:55.068495+00:00",
+      "cached_at": "2026-12-25T18:18:00.282126+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/2026-specialized-roll-2-0-low-entry": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Specialized Roll 2.0 is a hybrid/commuter bike with upright geometry and 650b wide tires (2.3\"), not a mountain bike; fails hard requirement for hardtail MTB specification.",
+      "reason": "Specialized Roll 2.0 is a flat-bar comfort/hybrid bike, not a hardtail mountain bike; fails the hardtail requirement.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-11T05:14:55.068495+00:00",
+      "cached_at": "2026-12-25T18:18:00.282126+00:00",
       "eval_version": 2
     },
     "https://www.incycle.com/products/sirrus-x-2-0-step-through-4295241": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Sirrus X is a fitness/hybrid bike with 700C wheels and flat bar, not a mountain bike; fails hard requirement for 27.5\" wheels and hardtail MTB category.",
+      "reason": "Sirrus X is a flat-bar hybrid/fitness bike with 700C wheels, not a mountain bike; fails hard requirement for 27.5\" wheels and hardtail MTB category.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-11T05:14:55.068495+00:00",
+      "cached_at": "2026-12-25T18:18:00.282126+00:00",
       "eval_version": 2
     },
     "https://www.coloradocyclist.com/products/eastern-alpaka-27-5-mtb-hardtail-bike-white": {
-      "score": 4,
-      "verdict": "skip",
-      "reason": "Eastern Alpaka is an unknown/unverified brand not on tier list; 9-speed drivetrain is likely Altus or lower (not ideal for this price point); Medium (17\" seat tube) is at the small end and should be verified for fit; listing confirms Medium is available but brand credibility is unestablished\u2014pass and look for Tier 1/2 alternatives at this price.",
-      "reject": false,
+      "score": 2,
+      "verdict": "reject",
+      "reason": "Eastern Alpaka is not a reputable or recognized brand; Tier 3+ bikes require deep discounts or exceptional spec to warrant consideration, and this entry-level 9-speed hardtail does not justify the brand risk even at $499.99.",
+      "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-11T05:15:21.079251+00:00",
+      "cached_at": "2026-12-25T18:18:21.470444+00:00",
       "eval_version": 2
     },
     "https://www.coloradocyclist.com/products/eastern-alpaka-27-5-mtb-hardtail-bike-purple": {
       "score": 3,
       "verdict": "skip",
-      "reason": "Eastern Bikes is not a recognized Tier 1 or 2 brand, drivetrain (9-speed) is unspecified and likely outdated mechanical rather than modern 1x, and Medium (17\") is at the upper limit for a 5'5\" rider\u2014price alone ($499.99) does not compensate for unknown drivetrain quality and brand obscurity.",
+      "reason": "Eastern Alpaka is an unknown/unverified brand not on reputable tier list; 9-speed drivetrain spec is unclear (likely 3x9 = 27-speed, which would be outdated); Medium size available (17\" seat tube fits 5'5\") but brand reliability cannot be confirmed at this price point.",
       "reject": false,
       "size_confirmed": true,
-      "cached_at": "2026-12-11T05:15:21.079251+00:00",
+      "cached_at": "2026-12-25T18:18:21.470444+00:00",
       "eval_version": 2
     },
     "https://www.coloradocyclist.com/products/eastern-alpaka-27-5-mtb-hardtail-bike-blue": {
-      "score": 3,
-      "verdict": "skip",
-      "reason": "Eastern Bikes is an unknown/unverified budget brand not on any tier list; while the spec (27.5\" hardtail, hydraulic disc, 9-speed) technically passes requirements, the brand reputation is unestablished and the drivetrain details are incomplete\u2014verify drivetrain manufacturer before considering at this price point.",
-      "reject": false,
+      "score": 2,
+      "verdict": "reject",
+      "reason": "Eastern Alpaka is not a reputable brand recognized in the mountain bike market; brand fails Tier 1/2/3 criteria and should be rejected outright.",
+      "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-11T05:15:21.079251+00:00",
+      "cached_at": "2026-12-25T18:18:21.470444+00:00",
       "eval_version": 2
     },
     "https://www.bikesonline.com/products/polygon-xtrada-6-mountain-bike-new": {
-      "score": 5,
+      "score": 6,
       "verdict": "fair",
-      "reason": "Polygon Xtrada 6 is a Tier 2 hardtail with solid spec, but at $899.99 it exceeds the acceptable stretch unless the drivetrain is Deore 1x; Small/Medium sizes are available, but drivetrain and brake details must be verified before purchase\u2014if this has Altus 1x and mechanical disc, it's overpriced for the spec.",
+      "reason": "Polygon Xtrada 6 is a Tier 2 hardtail with solid spec (verify drivetrain/brakes match Deore 1x10/disc), Small size is available and appropriate for 5'5\", but $899.99 is at the upper acceptable stretch\u2014confirm components justify the price before committing.",
       "reject": false,
       "size_confirmed": true,
-      "cached_at": "2026-12-11T05:15:29.062072+00:00",
+      "cached_at": "2026-12-25T18:18:28.119493+00:00",
       "eval_version": 2
     },
     "https://konaworld.com/products/fire-mountain-37": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Only XL and XS sizes available; XS is too small for 5'5\" rider, and XL is too large. No Small or Medium option in stock.",
+      "reason": "Only XL and XS sizes available; XS is too small for a 5'5\" rider, and XL is too large. The 27.5\" Small version exists but is not in stock at this seller.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:15:32.532569+00:00",
-      "eval_version": 2
-    },
-    "https://konaworld.com/products/fire-mountain-b37-gn": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Only XL and XS sizes available; XS is too small for a 5'5\" rider, and XL is too large; Small (which would have 27.5\" wheels) is not in stock.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:15:32.532569+00:00",
+      "cached_at": "2026-12-25T18:18:31.500315+00:00",
       "eval_version": 2
     },
     "https://konaworld.com/products/makena-1": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Kona Makena is a kids' bike with 20\" wheels, not a 27.5\" hardtail for a teenage rider; fails hard requirements.",
+      "reason": "Kona Makena is a kids' bike with 20\" wheels designed for young children, not a teenage mountain bike; completely wrong category for a 5'5\" beginner-intermediate rider.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:15:32.532569+00:00",
-      "eval_version": 2
-    },
-    "https://www.mikesbikes.com/products/giant-talon-4-2027": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Only Large and X-Small sizes available; rider at 5'5\" requires Small or Medium, and X-Small is too small while Large is too big.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:15:41.871520+00:00",
+      "cached_at": "2026-12-25T18:18:31.500315+00:00",
       "eval_version": 2
     },
     "https://www.eriksbikeshop.com/products/specialized-2026-rockhopper-hardtail-mountain-bike-pr5a26408": {
-      "score": 2,
-      "verdict": "reject",
-      "reason": "2x9 drivetrain is outdated and violates 1x requirement; Medium may fit at 5'5\" but only M/L/XL/XS listed with no 27.5\"/650b confirmation for Medium\u2014size-specific wheel pairing unclear and unverifiable; $749.99 is too high for 2x mechanical spec.",
-      "reject": true,
+      "score": 3,
+      "verdict": "skip",
+      "reason": "Specialized Rockhopper is Tier 1, but only Large/Medium/XL/XS sizes listed with no Small confirmed for 5'5\" rider, 2x9 drivetrain is outdated (not 1x), and $749.99 is at the upper stretch for entry-level spec\u2014verify if Medium 27.5\" variant fits before considering.",
+      "reject": false,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:15:44.071736+00:00",
+      "cached_at": "2026-12-25T18:18:41.361218+00:00",
       "eval_version": 2
     },
     "https://www.eriksbikeshop.com/products/batch-mb-1-pr5a27408": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Wheel size not confirmed in listing; Batch MB.1 specifications are unclear and brand is not on recognized tiers, cannot verify 27.5\" requirement or drivetrain details.",
+      "reason": "Wheel size not stated in listing; Batch MB.1 is a 29\" hardtail, which exceeds the 27.5\" requirement for this rider.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-11T05:15:44.071736+00:00",
+      "cached_at": "2026-12-25T18:18:41.361218+00:00",
       "eval_version": 2
     },
     "https://www.eriksbikeshop.com/products/batch-mb-2-hardtail-mountain-bike-pr5a28529": {
       "score": 0,
       "verdict": "reject",
-      "reason": "9-speed drivetrain is not a 1x setup and falls short of acceptable drivetrain standards; wheel size not specified but Batch bikes typically come in 29\" which exceeds the 27.5\" requirement for this rider.",
+      "reason": "Batch is an unknown brand not on any reputable tier list; cannot verify it meets minimum quality/safety standards for a teenage rider.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-11T05:15:44.071736+00:00",
+      "cached_at": "2026-12-25T18:18:41.361218+00:00",
       "eval_version": 2
     },
     "https://www.eriksbikeshop.com/products/rampar-2026-trail-machine-27-5-one-step-through-rigid-mountain-bike-pr5a17543": {
-      "score": 3,
-      "verdict": "skip",
-      "reason": "Rampar is an unknown/non-tier brand with vague specs (drivetrain unspecified, brake type not stated, possibly rigid fork); at $549.99 it may meet price but lacks transparency on key hardtail components required for safe beginner riding\u2014verify brakes, fork type, and drivetrain before considering.",
-      "reject": false,
+      "score": 2,
+      "verdict": "reject",
+      "reason": "Rampar is not a recognized reputable brand; listing does not specify drivetrain (Shimano unspecified), brakes (rigid rear + unknown front suggests likely rim or V-brakes, not disc), or other critical specs\u2014hard requirement failures on brand and brakes.",
+      "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-11T05:15:44.071736+00:00",
+      "cached_at": "2026-12-25T18:18:41.361218+00:00",
       "eval_version": 2
     },
     "https://www.eriksbikeshop.com/products/rampar-2026-trail-machine-27-5-one-rigid-mountain-bike-pr5a17542": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Medium is available but listing does not confirm frame size in inches or confirm it's the 27.5\" wheel variant (Medium may be 29\"); Rampar is an unknown/unverified brand not on tier list; drivetrain/brake specs completely missing; cannot verify hard requirements without additional information.",
+      "reason": "Medium is available but listing does not specify wheel size for Medium (may be 29\"), and Rampar is an unknown budget brand with unspecified drivetrain/brake details that cannot be verified\u2014too many critical unknowns to recommend.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:15:44.071736+00:00",
+      "cached_at": "2026-12-25T18:18:41.361218+00:00",
       "eval_version": 2
     },
     "https://www.bikemart.com/products/roll-30-ship-to-your-door": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Hybrid bike, not a hardtail mountain bike \u2014 fails hard requirement for MTB category and use case.",
+      "reason": "Specialized Roll 3.0 is a hybrid/commuter bike with flat handlebars and upright geometry, not a mountain bike; this listing does not meet the hardtail mountain bike requirement for neighborhood/bike paths/light trails riding.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-11T05:15:59.925932+00:00",
+      "cached_at": "2026-12-25T18:18:56.062743+00:00",
       "eval_version": 2
     },
     "https://www.bikemart.com/products/rockhopper-1": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Only XL (29\") size available; rider is 5'5\" requiring Small/Medium with 27.5\" wheels\u2014this configuration is too large and has wrong wheel size.",
+      "reason": "Only XL (29\") available; rider needs Small or Medium with 27.5\" wheels, and this listing fails both hard requirements.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-11T05:15:59.925932+00:00",
+      "cached_at": "2026-12-25T18:18:56.062743+00:00",
       "eval_version": 2
     },
     "https://www.bikemart.com/products/2026-rove-4-active-bike": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Rove is a hybrid bike, not a hardtail mountain bike; fails hard requirement for hardtail-only specification.",
+      "reason": "Hybrid bike, not a mountain bike hardtail\u2014fails core requirement.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-11T05:15:59.925932+00:00",
+      "cached_at": "2026-12-25T18:18:56.062743+00:00",
       "eval_version": 2
     },
     "https://www.bikemart.com/products/2027-talon-2-hardtail-mountain-bike": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Only XL (29\") and XS (27.5\") available; XL is too large for a 5'5\" rider and XS is too small, leaving no suitable size in stock.",
+      "reason": "Only XL (29\") available; rider at 5'5\" requires Small or Medium frame with 27.5\" wheels, not XL with 29\" wheels.",
       "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:15:59.925932+00:00",
+      "size_confirmed": true,
+      "cached_at": "2026-12-25T18:18:56.062743+00:00",
       "eval_version": 2
     },
     "https://www.bikemart.com/products/2026-quick-3-hybrid-bike": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Hybrid bike, not a hardtail mountain bike \u2014 fails core requirement for this rider's intended use case (neighborhood/bike paths/light trails).",
+      "reason": "Hybrid bike (not hardtail MTB) fails the hard requirement for a mountain bike suitable for light trails; wrong category entirely.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-11T05:15:59.925932+00:00",
-      "eval_version": 2
-    },
-    "https://www.bikemart.com/products/2026-quick-4-hybrid-bike": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Hybrid bike with V-brakes and 2x7 drivetrain fails multiple hard requirements: not a hardtail MTB, rim brakes not disc brakes, and 2x drivetrain is outdated three-speed variant.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-12-11T05:15:59.925932+00:00",
+      "cached_at": "2026-12-25T18:18:56.062743+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/377674147331": {
@@ -5675,7 +5504,7 @@
       "reason": "pickup-only item in Orlando, Florida (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/206729557212": {
@@ -5684,7 +5513,7 @@
       "reason": "pickup-only item in Corona, New York (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.pinkbike.com/buysell/4065274/": {
@@ -5957,85 +5786,13 @@
       "cached_at": "2026-12-24T18:19:36.723836+00:00",
       "eval_version": 2
     },
-    "https://www.ebay.com/itm/820464857517": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Newmarket, Ontario (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/820464813922": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Newmarket, Ontario (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/820464747639": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Newmarket, Ontario (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/820464501967": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Newmarket, Ontario (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/820464446644": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Newmarket, Ontario (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/820464440673": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Newmarket, Ontario (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/820464416002": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Newmarket, Ontario (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
-      "eval_version": 2
-    },
-    "https://www.ebay.com/itm/820464392653": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "pickup-only item in Newmarket, Ontario (too far)",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
-      "eval_version": 2
-    },
     "https://www.ebay.com/itm/920241642833": {
       "score": 0,
       "verdict": "reject",
       "reason": "pickup-only item in Kuna, Idaho (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ebay.com/itm/198858063666": {
@@ -6044,7 +5801,7 @@
       "reason": "pickup-only item in Vancouver, Washington (too far)",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-11T05:16:43.309932+00:00",
+      "cached_at": "2026-12-25T18:19:33.403682+00:00",
       "eval_version": 2
     },
     "https://www.ddbicyclesandhockey.com/product/giant-atx-407247-1.htm": {

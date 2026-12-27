@@ -300,7 +300,7 @@
     "https://www.ebay.com/itm/287803250865",
     "https://www.ebay.com/itm/287805597080"
   ],
-  "last_run": "2026-12-27T01:12:51.293263+00:00",
+  "last_run": "2026-12-27T17:49:23.327840+00:00",
   "deals_found": [
     {
       "title": "Talon 4 (2026)",
@@ -3212,10 +3212,10 @@
   ],
   "source_checks": {
     "The Pro's Closet": {
-      "last_checked": "2026-12-27T01:10:30.486950+00:00",
+      "last_checked": "2026-12-27T17:46:33.834578+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 26,
+      "zero_streak": 27,
       "error": null
     },
     "Jenson USA": {
@@ -3224,42 +3224,42 @@
       "status": "ok"
     },
     "Worldwide Cyclery": {
-      "last_checked": "2026-12-27T01:10:46.562180+00:00",
+      "last_checked": "2026-12-27T17:46:44.144784+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 26,
+      "zero_streak": 27,
       "error": null
     },
     "Fanatik Bike": {
-      "last_checked": "2026-12-27T01:10:47.363331+00:00",
+      "last_checked": "2026-12-27T17:46:44.756388+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 26,
+      "zero_streak": 27,
       "error": null
     },
     "Cambria Bike": {
-      "last_checked": "2026-12-27T01:10:47.992542+00:00",
+      "last_checked": "2026-12-27T17:46:45.282374+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 26,
+      "zero_streak": 27,
       "error": null
     },
     "Bicycle Warehouse": {
-      "last_checked": "2026-12-27T01:10:33.343640+00:00",
+      "last_checked": "2026-12-27T17:46:36.504907+00:00",
       "count_evaluated": 109,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Mike's Bikes": {
-      "last_checked": "2026-12-27T01:10:49.280573+00:00",
+      "last_checked": "2026-12-27T17:46:47.808697+00:00",
       "count_evaluated": 8,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "ERIK'S Bike Shop": {
-      "last_checked": "2026-12-27T01:10:50.225809+00:00",
+      "last_checked": "2026-12-27T17:46:48.443138+00:00",
       "count_evaluated": 10,
       "status": "ok",
       "zero_streak": 0,
@@ -3271,10 +3271,10 @@
       "status": "ok"
     },
     "Velomine": {
-      "last_checked": "2026-12-27T01:10:51.142567+00:00",
+      "last_checked": "2026-12-27T17:46:49.122546+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 26,
+      "zero_streak": 27,
       "error": null
     },
     "Bicycle Blue Book": {
@@ -3293,56 +3293,56 @@
       "status": "ok"
     },
     "Incycle": {
-      "last_checked": "2026-12-27T01:10:38.524431+00:00",
+      "last_checked": "2026-12-27T17:46:38.326438+00:00",
       "count_evaluated": 37,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Colorado Cyclist": {
-      "last_checked": "2026-12-27T01:10:39.853033+00:00",
+      "last_checked": "2026-12-27T17:46:39.262556+00:00",
       "count_evaluated": 22,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "BikesOnline": {
-      "last_checked": "2026-12-27T01:10:41.244130+00:00",
+      "last_checked": "2026-12-27T17:46:40.280316+00:00",
       "count_evaluated": 8,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Kona (Direct)": {
-      "last_checked": "2026-12-27T01:10:42.927314+00:00",
+      "last_checked": "2026-12-27T17:46:41.485745+00:00",
       "count_evaluated": 9,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Fuji (Direct)": {
-      "last_checked": "2026-12-27T01:10:43.050292+00:00",
+      "last_checked": "2026-12-27T17:46:41.620696+00:00",
       "count_evaluated": 0,
       "status": "error",
       "zero_streak": 0,
       "error": "no working Shopify collection found"
     },
     "GT Bicycles (Direct)": {
-      "last_checked": "2026-12-27T01:10:44.813416+00:00",
+      "last_checked": "2026-12-27T17:46:42.753675+00:00",
       "count_evaluated": 2,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Diamondback (Direct)": {
-      "last_checked": "2026-12-27T01:10:45.936613+00:00",
+      "last_checked": "2026-12-27T17:46:43.672200+00:00",
       "count_evaluated": 17,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Ari Bikes": {
-      "last_checked": "2026-12-27T01:10:52.295240+00:00",
+      "last_checked": "2026-12-27T17:46:50.003786+00:00",
       "count_evaluated": 1,
       "status": "ok",
       "zero_streak": 0,
@@ -3364,7 +3364,7 @@
       "status": "ok"
     },
     "Marin": {
-      "last_checked": "2026-12-27T01:11:00.368163+00:00",
+      "last_checked": "2026-12-27T17:47:07.249743+00:00",
       "count_evaluated": 10,
       "status": "ok",
       "zero_streak": 0,
@@ -3383,10 +3383,10 @@
       "status": "error"
     },
     "Pinkbike Deals": {
-      "last_checked": "2026-12-27T01:12:03.447008+00:00",
+      "last_checked": "2026-12-27T17:48:12.256891+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 10,
+      "zero_streak": 11,
       "error": null
     },
     "Pinkbike Buy/Sell": {
@@ -3402,14 +3402,14 @@
       "error": null
     },
     "Trailhead Cycling": {
-      "last_checked": "2026-12-27T01:12:14.309881+00:00",
+      "last_checked": "2026-12-27T17:48:29.189573+00:00",
       "count_evaluated": 30,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "88 Cycling": {
-      "last_checked": "2026-12-27T01:12:24.849037+00:00",
+      "last_checked": "2026-12-27T17:48:39.113278+00:00",
       "count_evaluated": 30,
       "status": "ok",
       "zero_streak": 0,
@@ -3423,7 +3423,7 @@
       "error": null
     },
     "Batch Bicycles": {
-      "last_checked": "2026-12-27T01:11:02.010510+00:00",
+      "last_checked": "2026-12-27T17:47:12.455023+00:00",
       "count_evaluated": 12,
       "status": "ok",
       "zero_streak": 0,
@@ -3442,14 +3442,14 @@
       "error": null
     },
     "Giant Clearance": {
-      "last_checked": "2026-12-27T01:11:51.280853+00:00",
+      "last_checked": "2026-12-27T17:47:59.988676+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 9,
+      "zero_streak": 10,
       "error": null
     },
     "Specialized Sale": {
-      "last_checked": "2026-12-27T01:11:57.470058+00:00",
+      "last_checked": "2026-12-27T17:48:06.257910+00:00",
       "count_evaluated": 4,
       "status": "ok",
       "zero_streak": 0,
@@ -3466,8 +3466,8 @@
       "status": "ok"
     },
     "Bike Mart": {
-      "last_checked": "2026-12-27T01:10:58.553063+00:00",
-      "count_evaluated": 151,
+      "last_checked": "2026-12-27T17:47:06.069598+00:00",
+      "count_evaluated": 150,
       "status": "ok",
       "zero_streak": 0,
       "error": null
@@ -3483,7 +3483,7 @@
       "status": "ok"
     },
     "Slickdeals": {
-      "last_checked": "2026-12-27T01:12:51.293146+00:00",
+      "last_checked": "2026-12-27T17:49:23.327751+00:00",
       "count_evaluated": 26,
       "status": "ok",
       "zero_streak": 0,
@@ -3532,31 +3532,31 @@
       "error": null
     },
     "Craigslist (hardtail)": {
-      "last_checked": "2026-12-27T01:12:33.939117+00:00",
+      "last_checked": "2026-12-27T17:48:46.105972+00:00",
       "count_evaluated": 61,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Craigslist (27.5)": {
-      "last_checked": "2026-12-27T01:12:40.929223+00:00",
+      "last_checked": "2026-12-27T17:49:00.264421+00:00",
       "count_evaluated": 23,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Trek Mountain": {
-      "last_checked": "2026-12-27T01:11:45.941301+00:00",
+      "last_checked": "2026-12-27T17:47:55.380820+00:00",
       "count_evaluated": 0,
       "status": "stale",
-      "zero_streak": 87,
+      "zero_streak": 88,
       "error": null
     },
     "Pinkbike Buy/Sell (hardtail 27.5)": {
-      "last_checked": "2026-12-27T01:12:09.523857+00:00",
-      "count_evaluated": 0,
+      "last_checked": "2026-12-27T17:48:22.837974+00:00",
+      "count_evaluated": 20,
       "status": "ok",
-      "zero_streak": 3,
+      "zero_streak": 0,
       "error": null
     },
     "Pinkbike Buy/Sell (marlin)": {
@@ -3588,29 +3588,29 @@
       "error": null
     },
     "Craigslist (models)": {
-      "last_checked": "2026-12-27T01:12:47.945480+00:00",
+      "last_checked": "2026-12-27T17:49:13.026748+00:00",
       "count_evaluated": 23,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "D&D Bicycles & Hockey": {
-      "last_checked": "2026-12-27T01:11:14.964856+00:00",
+      "last_checked": "2026-12-27T17:47:24.918773+00:00",
       "count_evaluated": 13,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "Village Bike Shop": {
-      "last_checked": "2026-12-27T01:11:27.329866+00:00",
+      "last_checked": "2026-12-27T17:47:36.674249+00:00",
       "count_evaluated": 4,
       "status": "ok",
       "zero_streak": 0,
       "error": null
     },
     "eBay API": {
-      "last_checked": "2026-12-27T01:11:30.077935+00:00",
-      "count_evaluated": 341,
+      "last_checked": "2026-12-27T17:47:39.382169+00:00",
+      "count_evaluated": 342,
       "status": "ok",
       "zero_streak": 0,
       "error": null
@@ -6059,64 +6059,55 @@
     "https://www.bikemart.com/products/unified-bike-co-racello-deore-12-ship-to-your-door-hardtail": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Racello is not a recognized reputable brand; unknown manufacturer fails Tier 1\u20133 criteria and cannot be verified as legitimate hardtail MTB brand.",
+      "reason": "Racello is an unknown/unverifiable brand not listed in any reputable brand tier; cannot confirm it meets quality standards for a beginner-intermediate rider despite decent-looking component spec.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-13T03:53:59.709835+00:00",
+      "cached_at": "2026-12-27T17:46:55.661673+00:00",
       "eval_version": 2
     },
     "https://www.bikemart.com/products/2025-sirrus-x-3-0-st-km": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Sirrus X is a hybrid (flat-bar comfort bike), not a hardtail mountain bike; this listing does not meet the hard requirement for a hardtail MTB.",
+      "reason": "Sirrus X is a hybrid commuter bike, not a hardtail mountain bike; this model is designed for pavement/light paths with flat bars and does not meet the hardtail mountain bike requirement for neighborhood/light trails riding.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-13T03:53:59.709835+00:00",
-      "eval_version": 2
-    },
-    "https://www.bikemart.com/products/2027-talon-4-hardtail-mountain-bike": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Only Large (29\") available; rider at 5'5\" requires Small (27.5\") or Medium (27.5\") for proper fit\u2014this size is too large.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-12-13T03:53:59.709835+00:00",
+      "cached_at": "2026-12-27T17:46:55.661673+00:00",
       "eval_version": 2
     },
     "https://www.bikemart.com/products/2026-quick-4-stepthru-hybrid-bike": {
       "score": 0,
       "verdict": "reject",
-      "reason": "This is a hybrid bike with V-brakes and 2x7-speed drivetrain; fails hard requirements (hardtail MTB with disc brakes required, not hybrid with rim brakes).",
+      "reason": "Hybrid bike with V-brakes and 2x7 drivetrain fails hard requirements: not a hardtail MTB, rim brakes not disc, and outdated 2x drivetrain; intended for commuting/fitness, not suitable for trails.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-13T03:53:59.709835+00:00",
+      "cached_at": "2026-12-27T17:46:55.661673+00:00",
       "eval_version": 2
     },
     "https://www.bikemart.com/products/2027-tempt-4-hardtail-mountain-bike": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Small frame (S) comes with 29\" wheels, not 27.5\"/650b as required; only XS offers 27.5\" but XS is too small for a 5'5\" rider.",
+      "reason": "Small frame is 27.5\" but Medium/Large are 29\"; rider is 5'5\" and needs 27.5\", making only XS available at this price, which is too small\u2014reject.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-13T03:53:59.709835+00:00",
+      "cached_at": "2026-12-27T17:46:55.661673+00:00",
       "eval_version": 2
     },
     "https://www.bikemart.com/products/2027-tempt-2-hardtail-mountain-bike": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Small frame is 29\" wheels, not 27.5\"/650b as required; only XS offers 27.5\" and that frame is too small for a 5'5\" rider.",
+      "reason": "Liv Tempt 2 in Small (S) comes with 29\" wheels, not the required 27.5\"/650b; only XS offers 27.5\" which is too small for a 5'5\" rider at the border.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-13T03:53:59.709835+00:00",
+      "cached_at": "2026-12-27T17:46:55.661673+00:00",
       "eval_version": 2
     },
     "https://www.bikemart.com/products/2026-quick-3-stepthru-hybrid-bike": {
       "score": 0,
       "verdict": "reject",
-      "reason": "This is a hybrid bike, not a mountain bike; the buyer explicitly requires a hardtail MTB for trails and neighborhood riding, and hybrids lack the suspension, geometry, and tire clearance needed for even light off-road use.",
+      "reason": "Hybrid bike, not a mountain bike hardtail\u2014fails core requirement for intended use case (neighborhood/trails).",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-13T03:53:59.709835+00:00",
+      "cached_at": "2026-12-27T17:46:55.661673+00:00",
       "eval_version": 2
     },
     "https://www.bikemart.com/products/2026-quick-2-hybrid-bike": {
@@ -6124,296 +6115,170 @@
       "verdict": "reject",
       "reason": "Hybrid bike, not hardtail mountain bike; fails core requirement for the rider's intended use (neighborhood/bike paths/light trails on a mountain bike).",
       "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-12-13T03:53:59.709835+00:00",
+      "size_confirmed": false,
+      "cached_at": "2026-12-27T17:46:55.661673+00:00",
       "eval_version": 2
     },
     "https://www.bikemart.com/products/2026-quick-2-stepthru-hybrid-bike": {
       "score": 0,
       "verdict": "reject",
-      "reason": "This is a hybrid bike (flat-bar fitness/commute), not a mountain bike; the buyer explicitly seeks a hardtail MTB for trails and neighborhood riding, and hybrid geometry/components do not meet those needs.",
+      "reason": "This is a hybrid bike (flat-bar, comfort-oriented), not a mountain bike; the rider needs a hardtail MTB for trail/light off-road riding.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-13T03:53:59.709835+00:00",
+      "cached_at": "2026-12-27T17:46:55.661673+00:00",
       "eval_version": 2
     },
     "https://batchbicycles.com/products/bb1-mens": {
       "score": 0,
       "verdict": "reject",
-      "reason": "This is a 26\" cruiser bike with coaster brakes, not a mountain bike; fails wheel size (26\" rejected), brake type (coaster brake rejected), and bike category requirements entirely.",
+      "reason": "This is a 26\" cruiser bike with coaster brakes, not a mountain bike; it fails multiple hard requirements (wheel size, brake type, bike category).",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-13T03:54:14.914437+00:00",
+      "cached_at": "2026-12-27T17:47:08.227202+00:00",
       "eval_version": 2
     },
     "https://batchbicycles.com/products/cb1-mens": {
       "score": 0,
       "verdict": "reject",
-      "reason": "This is a comfort/cruiser bike with 26\" wheels, 7-speed drivetrain, and rim brakes (linear pull)\u2014it fails hard requirements for wheel size (needs 27.5\"), drivetrain type (3x/7-speed is outdated), and brake type (needs disc brakes); it is not a mountain bike.",
+      "reason": "This is a comfort/cruiser bike with 26\" wheels, 7-speed drivetrain, and rim brakes (linear pull)\u2014fails multiple hard requirements (wheel size, drivetrain type, brake type); not a mountain bike.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-13T03:54:14.914437+00:00",
+      "cached_at": "2026-12-27T17:47:08.227202+00:00",
       "eval_version": 2
     },
     "https://batchbicycles.com/products/cb1-womens": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Fails multiple hard requirements: 26\" wheels (not 27.5\"), comfort/flat-bar bike not a hardtail MTB, 7-speed drivetrain (not 1x), and linear pull rim brakes (not disc brakes).",
+      "reason": "Fails multiple hard requirements: comfort/cruiser bike (not hardtail MTB), 26\" wheels (not 27.5\"), rim brakes/linear pull (not disc), and 7-speed drivetrain (outdated); wrong category entirely for the rider's intended use.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-13T03:54:14.914437+00:00",
-      "eval_version": 2
-    },
-    "https://88cycling.com/products/giant-talon-2-dried-matcha-m": {
-      "score": 7,
-      "verdict": "good_deal",
-      "reason": "Giant Talon 2 is Tier 1 hardtail, Medium frame fits 5'5\" rider (verify fit before purchase), 27.5\" wheels, hydraulic disc brakes, Deore 1x10 drivetrain; $720 is at the sweet spot of ideal budget and represents genuine 10% discount from MSRP.",
-      "reject": false,
-      "size_confirmed": true,
-      "cached_at": "2026-12-13T03:55:40.507481+00:00",
-      "eval_version": 2
-    },
-    "https://88cycling.com/products/uma-gt-jersey-s11-small-white-series": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "This is a cycling jersey, not a mountain bike\u2014it fails the fundamental requirement of being a bicycle.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-13T03:55:40.507481+00:00",
-      "eval_version": 2
-    },
-    "https://88cycling.com/products/uma-gt-jersey-s11-s-future-dusk": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "This is a cycling jersey, not a mountain bike \u2014 it fails the fundamental requirement of being a bike.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-13T03:55:40.507481+00:00",
-      "eval_version": 2
-    },
-    "https://www.craigslist.org/view/d/eaton-rapids-trek-3700-bike/iEh9sD6jCeTt9RG6HHbuu7": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Trek 3700 is a hybrid/comfort bike with rim brakes and 3x drivetrain, not a mountain bike; fails hard requirements for hardtail MTB, disc brakes, and modern drivetrain.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-13T03:55:52.457877+00:00",
-      "eval_version": 2
-    },
-    "https://www.craigslist.org/view/d/eastpointe-like-new-giant-boulder-se-mt/dEHkUtKnzCrrDf4tfWLmWS": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Giant Boulder SE is a full-suspension mountain bike, not a hardtail; hardtail-only requirement fails.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-13T03:55:52.457877+00:00",
+      "cached_at": "2026-12-27T17:47:08.227202+00:00",
       "eval_version": 2
     },
     "https://www.craigslist.org/view/d/royal-oak-dbr-diamondback-wcf-shimano/eVyviM7aDuTGxDvtKzQom5": {
       "score": 2,
-      "verdict": "skip",
-      "reason": "Diamondback WCF is a full-suspension bike (not hardtail), frame size and wheel size are unconfirmed, and listing lacks essential specs; location (Royal Oak, Oakland County, MI) is approximately 90-100 miles from East Lansing (borderline but acceptable), but the hardtail requirement fails.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-13T03:55:52.457877+00:00",
-      "eval_version": 2
-    },
-    "https://www.craigslist.org/view/d/harper-woods-1997-cannondale-silk-path/5cAWeKkpYnQRXC3bcK8EQL": {
-      "score": 0,
       "verdict": "reject",
-      "reason": "1997 Cannondale Silk Path 700 is a 700c hybrid/road bike with rim brakes, not a 27.5\" hardtail mountain bike; fails multiple hard requirements (wheel size, bike type, brakes).",
+      "reason": "Listing is too vague to confirm hard requirements (frame size, wheel size, brake type unknown); 'DBR Diamondback WCF' does not match any recognized current hardtail model, and Oakland County, MI is ~150+ miles from East Lansing (outside 100-mile travel radius).",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-13T03:55:52.457877+00:00",
-      "eval_version": 2
-    },
-    "https://www.craigslist.org/view/d/roseville-mens-diamondback-axis-xe/vk9bbZVvTYeAcv68xLTQgz": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Listing is essentially empty with no specifications provided (drivetrain, wheel size, brakes, frame size, condition); cannot verify hard requirements; Diamondback Axis XE is typically a cross-country/hardtail model but without specs or size confirmation this is too risky, and it is a men's bike frame which may not fit a 5'5\" female rider well.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-13T03:55:52.457877+00:00",
+      "cached_at": "2026-12-27T17:48:46.108369+00:00",
       "eval_version": 2
     },
     "https://www.craigslist.org/view/d/stevensville-specialized-stumpjumper/j4AdZpMpoUraDKiDBfEDzV": {
       "score": 0,
       "verdict": "reject",
-      "reason": "21\" frame size is too large for a 5'5\" rider (Medium/Large territory); Specialized StumpJumper Comp is a full-suspension bike, not a hardtail as required.",
+      "reason": "21\" frame size is too large for a 5'5\" rider (Medium/Large crossover at minimum); Specialized StumpJumper Comp is a full-suspension bike, not a hardtail as required.",
       "reject": true,
       "size_confirmed": true,
-      "cached_at": "2026-12-13T03:55:52.457877+00:00",
+      "cached_at": "2026-12-27T17:48:46.108369+00:00",
       "eval_version": 2
     },
     "https://www.craigslist.org/view/d/london-radius-21-speed-hardtail/t9ECgGH9TmwLEe9Pj6S6ZT": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Radius is not a reputable brand (unknown manufacturer), and 21-speed drivetrain is a 3x setup (outdated and explicitly rejected); listing also lacks size, wheel size, and brake type information critical for verification.",
+      "reason": "Radius is not a reputable brand (reject outright tier), and the 21-speed drivetrain indicates an outdated 3x setup which is explicitly rejected; location (London) is also unconfirmed as within 100 miles of East Lansing, MI.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-13T03:55:52.457877+00:00",
+      "cached_at": "2026-12-27T17:48:46.108369+00:00",
       "eval_version": 2
     },
     "https://www.craigslist.org/view/d/london-roadmaster-mt-sport-hardtail-18/qnsmhWELGxyYyQgW8MVnVD": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Roadmaster is a Walmart/junk brand (reject outright per guidelines); 18-speed drivetrain indicates outdated 3x system; size and wheel size unconfirmed but brand disqualifies the bike.",
+      "reason": "Roadmaster is a Walmart/Target house brand (reject outright per requirements); 18-speed drivetrain indicates 3x setup (outdated, fails requirement); location (London) appears to be London, Ontario, far outside 100-mile radius from East Lansing, MI.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-13T03:55:52.457877+00:00",
-      "eval_version": 2
-    },
-    "https://www.craigslist.org/view/d/evanston-trek-6500sl/tBA39EJf6w5Fg9kby7cszS": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Trek 6500SL is a 1990s steel hardtail with outdated 3x drivetrain and rim brakes; does not meet frame material, drivetrain, or brake requirements for this buyer.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-13T03:55:52.457877+00:00",
+      "cached_at": "2026-12-27T17:48:46.108369+00:00",
       "eval_version": 2
     },
     "https://www.craigslist.org/view/d/ann-arbor-cannondale-275-mountain-bike/kjw7c5AutYQgNaZvYeKitC": {
-      "score": 2,
+      "score": 3,
       "verdict": "skip",
-      "reason": "Cannondale is Tier 2 and 27.5\" is correct, but listing lacks critical details (frame size in S/M, drivetrain, brakes, condition), appears to be a bare-bones post, and $250 seems suspiciously low for even a used hardtail\u2014verify condition and full spec before engaging.",
+      "reason": "Cannondale is Tier 2 and 27.5\" is correct, but listing lacks critical details (frame size, component spec, condition, model) making it impossible to verify fit or value; at $250 it may be used/damaged\u2014contact seller to confirm size (Small/Medium preferred), drivetrain (1x, not 3x), disc brakes, and condition before proceeding.",
       "reject": false,
       "size_confirmed": false,
-      "cached_at": "2026-12-13T03:56:13.430112+00:00",
-      "eval_version": 2
-    },
-    "https://www.craigslist.org/view/d/ann-arbor-rei-drt-12/eKLrgg3mC3bTECYeE4NJiP": {
-      "score": 7,
-      "verdict": "good_deal",
-      "reason": "REI Co-op Cycles DRT 1.2 is a Tier 2 hardtail with Deore 1x10 and hydraulic brakes; $400 is excellent value (well below $699 MSRP); located in Ann Arbor (~40 miles from East Lansing, within range); verify frame size (Small vs. Medium) before committing, as size is not stated in listing.",
-      "reject": false,
-      "size_confirmed": false,
-      "cached_at": "2026-12-13T03:56:13.430112+00:00",
+      "cached_at": "2026-12-27T17:49:00.266299+00:00",
       "eval_version": 2
     },
     "https://www.craigslist.org/view/d/cleveland-fuji-mx-650-bicycle/iByonjMfomfTgXyDgg9EMv": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Fuji MX 650 is a cruiser/comfort bike, not a mountain bike; listing lacks critical specs (frame size, drivetrain, brakes, wheel size); Cleveland is ~350 miles from East Lansing, well outside 100-mile travel radius.",
+      "reason": "Fuji MX 650 is a cruiser/comfort bike, not a mountain bike; listing is in Cleveland, OH (~300+ miles from East Lansing, MI), exceeding the 100-mile pickup radius.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-13T03:56:13.430112+00:00",
+      "cached_at": "2026-12-27T17:49:00.266299+00:00",
       "eval_version": 2
     },
     "https://www.craigslist.org/view/d/crown-point-gt-pantera-mountain-bike/pVuh8tdxUWh9ycrk6TyQpY": {
-      "score": 2,
-      "verdict": "skip",
-      "reason": "GT Pantera is a full-suspension bike (not hardtail), fails hard requirement; insufficient specs listed (size, wheels, brakes unknown); location Crown Point, IN is ~150+ miles from East Lansing, exceeds 100-mile travel radius.",
+      "score": 0,
+      "verdict": "reject",
+      "reason": "GT Pantera is a full-suspension mountain bike, not a hardtail; fails hard requirement for hardtail-only spec.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-13T03:56:13.430112+00:00",
+      "cached_at": "2026-12-27T17:48:46.108369+00:00",
       "eval_version": 2
     },
     "https://www.craigslist.org/view/d/macedonia-diamondback-ladies-mountain/aVE435LLTo2AigwqAxLpKB": {
       "score": 0,
       "verdict": "reject",
-      "reason": "21-speed drivetrain is a 3x system (outdated, violates drivetrain requirement); no frame size, wheel size, or brake type confirmed; listing is too vague to verify hard requirements.",
+      "reason": "21-speed drivetrain (3x) is outdated and explicitly rejected per requirements; size unknown; likely steel frame typical of older Diamondback ladies bikes at this price point.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-13T03:56:13.430112+00:00",
-      "eval_version": 2
-    },
-    "https://www.craigslist.org/view/d/maineville-rei-co-op-drt-11-l-like-new/taJpi1tCfJJkEWMxvNcHMA": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Maineville, OH is approximately 280+ miles from East Lansing, MI, far exceeding the 100-mile travel radius specified by the buyer.",
-      "reject": true,
-      "size_confirmed": true,
-      "cached_at": "2026-12-13T03:56:13.430112+00:00",
+      "cached_at": "2026-12-27T17:49:00.266299+00:00",
       "eval_version": 2
     },
     "https://www.craigslist.org/view/d/cincinnati-275-ozark-trail-vibe-speed/o67eMh3siUVUhoXQxnNEia": {
       "score": 0,
       "verdict": "reject",
-      "reason": "Ozark Trail is a Walmart house brand (reject tier); hybrid designation suggests compromised MTB geometry; 8-speed drivetrain is outdated; location (Cincinnati) is ~200 miles from East Lansing, exceeding 100-mile travel radius.",
+      "reason": "Ozark Trail is a Walmart house brand (reject tier); hybrid designation suggests wrong geometry and potentially rim brakes or inadequate spec for a mountain bike; location (Cincinnati) is ~350+ miles from East Lansing, exceeding 100-mile travel radius.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-13T03:56:13.430112+00:00",
-      "eval_version": 2
-    },
-    "https://www.craigslist.org/search/city/east-lansing-mi?cat=sss&max_price=950&min_price=150&postal=48823&purveyor=owner&query=marlin%7Ctalon%7Crockhopper%7Cbobcat%7Chardrock%7Ckahuna%7Caggressor&radius=100&sort=date": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "This is a Craigslist search results page, not an actual bike listing \u2014 no specific model, specs, condition, or location details are provided; cannot evaluate.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-13T03:56:32.255278+00:00",
+      "cached_at": "2026-12-27T17:49:00.266299+00:00",
       "eval_version": 2
     },
     "https://www.craigslist.org/view/d/ann-arbor-trek-3500/9iUbeLhUASCKNbm84wYHLj": {
-      "score": 2,
+      "score": 3,
       "verdict": "skip",
-      "reason": "Trek 3500 is an older budget model with likely 3x drivetrain and mechanical brakes, insufficient specs are listed to confirm it meets requirements, and the vague listing suggests poor condition or incomplete information\u2014verify drivetrain/brakes/size/condition before considering.",
-      "reject": false,
+      "reason": "Trek 3500 is an older steel-frame hardtail with outdated 3x drivetrain and rim brakes\u2014does not meet aluminum/carbon or disc brake requirements; size and condition unknown; price alone cannot overcome spec deficiencies.",
+      "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-13T03:56:32.255278+00:00",
+      "cached_at": "2026-12-27T17:49:13.028811+00:00",
       "eval_version": 2
     },
     "https://www.craigslist.org/view/d/royal-oak-michigan-bobcat/83ieSADkiYToBFjFzxNQMm": {
       "score": 2,
       "verdict": "skip",
-      "reason": "Listing is too sparse (no specs, brakes, drivetrain, wheel size, or frame size stated); cannot verify any hard requirements; Royal Oak to East Lansing is ~40 miles (acceptable travel), but insufficient detail to evaluate.",
+      "reason": "Listing is too vague to confirm hard requirements (frame size, wheel size, drivetrain, brakes not stated); 'MICHIGAN BOBCAT' is not a recognized bike model\u2014verify this is actually a Marin Bobcat Trail hardtail before engaging, and confirm Small/27.5\" spec and condition at $400 asking price.",
       "reject": false,
       "size_confirmed": false,
-      "cached_at": "2026-12-13T03:56:32.255278+00:00",
-      "eval_version": 2
-    },
-    "https://www.craigslist.org/view/d/oxford-miller-bobcat-250/x91m7qjrhfqUZCGx6JMvRa": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Miller is not a recognized mountain bike brand; listing lacks all spec details (drivetrain, brakes, wheel size, frame size) necessary to verify hard requirements.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-13T03:56:32.255278+00:00",
-      "eval_version": 2
-    },
-    "https://www.craigslist.org/view/d/oxford-miller-bobcat-250/qb5W1VE24DM1NgEa2VNmac": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Miller is not a recognized MTB brand (appears to be a no-name or Walmart-tier brand); listing lacks critical specs (frame size, wheel size, drivetrain, brakes) and cannot be verified as a legitimate hardtail.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-13T03:56:32.255278+00:00",
-      "eval_version": 2
-    },
-    "https://www.craigslist.org/view/d/oxford-miller-bobcat-250/sGsBtPeKHvUFZvAdT4q2aS": {
-      "score": 0,
-      "verdict": "reject",
-      "reason": "Miller is not a recognized mountain bike brand; \"Bobcat 250\" appears to be either a misspelling of Marin Bobcat or a non-existent model, and listing lacks essential specs (frame size, wheel size, drivetrain, brakes) to verify hard requirements.",
-      "reject": true,
-      "size_confirmed": false,
-      "cached_at": "2026-12-13T03:56:32.255278+00:00",
+      "cached_at": "2026-12-27T17:49:13.028811+00:00",
       "eval_version": 2
     },
     "https://www.craigslist.org/view/d/willis-tracks-loegering/6hQm5PkzJQ3FCBfLtDiuo4": {
       "score": 0,
       "verdict": "reject",
-      "reason": "This listing is for tire tracks/accessories (Loegering Trailblazers 10x16.5), not a complete mountain bike\u2014it does not meet the hard requirement of being a bike.",
+      "reason": "This is not a mountain bike \u2014 it appears to be ATV/UTV tracks (Loegering Trailblazers are track systems), not a bicycle, and therefore fails the core requirement of being a suitable mountain bike for the rider.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-13T03:56:32.255278+00:00",
+      "cached_at": "2026-12-27T17:49:13.028811+00:00",
       "eval_version": 2
     },
     "https://www.craigslist.org/view/d/detroit-used-bobcat-solid-rubber-tires/k1XXqVPZpK1rDt6HGkudmi": {
       "score": 0,
       "verdict": "reject",
-      "reason": "This is not a mountain bike \u2014 it is a listing for Bobcat equipment tires, not a Marin Bobcat Trail bicycle.",
+      "reason": "This is not a bike\u2014it is a listing for 4 used bobcat solid rubber tires (heavy equipment), not a mountain bike.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-13T03:56:32.255278+00:00",
+      "cached_at": "2026-12-27T17:49:13.028811+00:00",
       "eval_version": 2
     },
     "https://www.craigslist.org/view/d/detroit-used-solid-rubber-bobcat-tires/aMTzyKzQwDT9ckywP3A5PL": {
       "score": 0,
       "verdict": "reject",
-      "reason": "This listing is for Bobcat skid-steer loader tires, not a mountain bike\u2014it fails the fundamental requirement of being a bicycle.",
+      "reason": "This is a listing for tires, not a bicycle\u2014it does not meet the core requirement of being a mountain bike.",
       "reject": true,
       "size_confirmed": false,
-      "cached_at": "2026-12-13T03:56:32.255278+00:00",
+      "cached_at": "2026-12-27T17:49:13.028811+00:00",
       "eval_version": 2
     },
     "https://www.bikesonline.com/products/superior-xc-899-mtb-hardtail": {
@@ -6909,6 +6774,24 @@
       "reject": true,
       "size_confirmed": false,
       "cached_at": "2026-12-27T01:12:24.855408+00:00",
+      "eval_version": 2
+    },
+    "https://www.mikesbikes.com/products/giant-talon-4-2027": {
+      "score": 0,
+      "verdict": "reject",
+      "reason": "Only Large and X-Small sizes available; rider at 5'5\" requires Small or Medium, and X-Small is too small while Large is too big.",
+      "reject": true,
+      "size_confirmed": false,
+      "cached_at": "2026-12-27T17:46:46.181763+00:00",
+      "eval_version": 2
+    },
+    "https://www.pinkbike.com/buysell/4248831/": {
+      "score": 0,
+      "verdict": "reject",
+      "reason": "Listing is located in Coatesville, Pennsylvania, which is approximately 500+ miles from East Lansing, MI\u2014far exceeding the 100-mile travel limit.",
+      "reject": true,
+      "size_confirmed": true,
+      "cached_at": "2026-12-27T17:48:22.839541+00:00",
       "eval_version": 2
     }
   }
